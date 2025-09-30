@@ -1,7 +1,7 @@
 # 📘 MEXE Electives 2 — Midterm Project: Data Preprocessing
 
 ## 🔹 Project Overview
-Each pair will take the assigned **theme**(excel file of your themes is attached to this repository), find a real-world dataset, preprocess it, and produce **10 meaningful visualizations** using Python in **Google Colab**.  
+Each pair will take the assigned **theme** (**excel file of your themes is attached to this repository**), find a real-world dataset, preprocess it, and produce **10 meaningful visualizations** using Python in **Google Colab**.  
 
 - Work must be uploaded in this **central GitHub repository**.  
 - Each group will have their own folder named:  
@@ -44,22 +44,22 @@ MEXE_E2_Midterm/
 
 ### Step 1. Topic Submission
 By the deadline, send to the instructor:
-- Group name & members  
-- Assigned theme  
+- Pair names or Individual name if no partner
+- Topic
 - Dataset (title + source link)  
 - Planned 10 visualizations (list + short purpose)  
 - Planned preprocessing tasks (at least 3)  
 
 ### Step 2. Project Work
-- Preprocess the dataset (handle missing values, duplicates, data types, outliers, etc.).  
+- Preprocess the dataset step bystep, please see attached Ch9 notebook (handle missing values, duplicates, data types, outliers, etc.).  
 - Generate at least **10 visualizations** that provide real insights.  
 - Add short captions for each visualization.  
 
 ### Step 3. Upload to GitHub
-- Create your group folder: `<GroupName>_<Theme>`  
+- Create your pair folder: `<Pair1Surname>_<Pair2Surname>_<Topic>`  
 - Include:
   - **Notebook** in `notebooks/`  
-  - **Cleaned dataset** in `data/`  
+  - **Dataset** in `data/`  
   - **README.md** using the template below  
   - **requirements.txt** listing libraries (pandas, numpy, seaborn, matplotlib, etc.)  
 
@@ -84,11 +84,11 @@ At least **10 plots**, including:
 ---
 
 ## ✅ Grading (100 pts)
-- Preprocessing — 35 pts  
-- Visualizations — 35 pts  
+- Preprocessing — 25 pts  
+- Visualizations — 25 pts  
 - Code & reproducibility — 15 pts  
 - Documentation — 10 pts  
-- Presentation & deadlines — 5 pts  
+- Presentation & deadlines — 25 pts  
 
 ---
 
@@ -99,7 +99,8 @@ Each group must include a `README.md` file inside their folder. Use this format:
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**  
-- **Assigned Theme:**  
+- **Assigned Theme:**
+- **Topic:**
 
 ## 2. Project Overview
 - **Dataset Title:**  
@@ -108,7 +109,7 @@ Each group must include a `README.md` file inside their folder. Use this format:
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
 ## 3. Preprocessing Summary
-- List 3–5 key preprocessing steps you applied.  
+- List preprocessing steps you applied.  
 
 ## 4. Visualizations
 - Total: **10**  
