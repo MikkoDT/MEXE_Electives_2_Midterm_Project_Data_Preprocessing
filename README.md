@@ -6,7 +6,7 @@ Each pair will take the assigned **theme**(excel file of your themes is attached
 - Work must be uploaded in this **central GitHub repository**.  
 - Each group will have their own folder named:  
   ```
-  <GroupName>_<Theme>
+  <Pairname1>_<Pairname2>_<Topic>
   ```
 - Inside the folder, include your **Google Colab notebook**, **cleaned dataset**, and a **README.md** (use the template provided).  
 
