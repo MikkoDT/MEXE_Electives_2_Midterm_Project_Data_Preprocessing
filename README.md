@@ -1,7 +1,7 @@
 # 📘 MEXE Electives 2 — Midterm Project: Data Preprocessing
 
 ## 🔹 Project Overview
-Each group will take the assigned **theme**, find a real-world dataset, preprocess it, and produce **10 meaningful visualizations** using Python in **Google Colab**.  
+Each pair will take the assigned **theme**, find a real-world dataset, preprocess it, and produce **10 meaningful visualizations** using Python in **Google Colab**.  
 
 - Work must be uploaded in this **central GitHub repository**.  
 - Each group will have their own folder named:  
