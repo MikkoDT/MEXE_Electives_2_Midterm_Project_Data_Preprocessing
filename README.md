@@ -16,7 +16,7 @@ Each pair will take the assigned **theme** (**excel file of your themes is attac
 - **Topic Submission (to Instructor):** Sunday, **October 5, 2025, until 12:00 AM**  
   - Submit pair name, dataset (title + source), planned 10 visualizations, and preprocessing steps (at least 3).  
 
-- **Final Submission (GitHub):** During the **midterm presentation week** (date to be announced).  
+- **Final Submission (GitHub):** During the **October 12, 2025, until 12:00 AM**.  
 
 ---
 
