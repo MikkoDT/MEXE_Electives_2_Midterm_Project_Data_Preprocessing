@@ -13,8 +13,8 @@ Each pair will take the assigned **theme**(excel file of your themes is attached
 ---
 
 ## 📅 Deadlines
-- **Topic Submission (to Instructor):** Sunday, **October 5, 2025, 12:00 AM**  
-  - Submit group name, dataset (title + source), planned 10 visualizations, and preprocessing steps (at least 3).  
+- **Topic Submission (to Instructor):** Sunday, **October 5, 2025, until 12:00 AM**  
+  - Submit pair name, dataset (title + source), planned 10 visualizations, and preprocessing steps (at least 3).  
 
 - **Final Submission (GitHub):** During the **midterm presentation week** (date to be announced).  
 
