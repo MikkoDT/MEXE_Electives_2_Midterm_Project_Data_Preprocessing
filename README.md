@@ -32,7 +32,7 @@ MEXE_E2_Midterm/
 │   ├── README.md             # pair project summary
 │   └── requirements.txt
 │
-├── Group2_ThemeB/
+├── Pair1Surname_Pair2Surname_Topic/
 │   └── ...
 │
 └── presentation/ (optional slides or PDFs per group)
