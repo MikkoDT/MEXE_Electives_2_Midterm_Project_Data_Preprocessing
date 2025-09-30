@@ -6,7 +6,7 @@ Each pair will take the assigned **theme**(excel file of your themes is attached
 - Work must be uploaded in this **central GitHub repository**.  
 - Each group will have their own folder named:  
   ```
-  <Pairname1>_<Pairname2>_<Topic>
+  <Pair1Surname>_<Pair2Surname>_<Topic>
   ```
 - Inside the folder, include your **Google Colab notebook**, **cleaned dataset**, and a **README.md** (use the template provided).  
 
@@ -24,13 +24,12 @@ Each pair will take the assigned **theme**(excel file of your themes is attached
 ```
 MEXE_E2_Midterm/
 │
-├── Group1_ThemeA/
+├── Pair1Surname_Pair2Surname_Topic/
 │   ├── notebooks/
-│   │   └── MEXE_E2_Midterm_Group1.ipynb
-│   ├── data/
-│   │   ├── cleaned_data.csv
+│   │   └── Topic_Midterm_Pair1Surname_Pair2Surname.ipynb
+│   ├── data
 │   │   └── DATA_SOURCE.txt   # if dataset too large
-│   ├── README.md             # group project summary
+│   ├── README.md             # pair project summary
 │   └── requirements.txt
 │
 ├── Group2_ThemeB/
