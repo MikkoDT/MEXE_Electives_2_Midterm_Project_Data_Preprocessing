@@ -120,4 +120,4 @@ Each group must include a `README.md` file inside their folder. Use this format:
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`.  
+- Install dependencies from `requirements.txt`. 
