@@ -1,8 +1,9 @@
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**
- de Gracia, Terrance Mae,
- Pasicaran, John Marlowe
+ -de Gracia, Terrance Mae
+  
+ -Pasicaran, John Marlowe
 - **Assigned Theme:**
  Plants
 - **Topic:**
