@@ -1,21 +1,24 @@
-# 📑 Group README Template
-
-Each group must include a `README.md` file inside their folder. Use this format:
-
 ## 1. Group Information
-- **Group Name:**  
-- **Members:**  
+- **Group Name:**
+- Zeitt
+- **Member:**
+- Florendo, Karlo S.
 - **Assigned Theme:**
+- Animals
 - **Topic:**
+- Dire Wolf vs. Wolf
 
 ## 2. Project Overview
-- **Dataset Title:**  
-- **Source (URL or reference):**  
+- **Dataset Title:**
+- Dire Wolf Vs Wolf  
+- **Source (URL or reference):**
+- https://www.kaggle.com/datasets/aishutarnalle/dire-wolf-vs-wolf 
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+- List preprocessing steps you applied.
+- Feature Engineering
 
 ## 4. Visualizations
 - Total: **10**  
