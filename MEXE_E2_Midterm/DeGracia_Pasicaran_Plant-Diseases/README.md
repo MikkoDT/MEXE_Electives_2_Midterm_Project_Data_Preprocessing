@@ -1,13 +1,12 @@
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**
- -de Gracia, Terrance Mae
-  
- -Pasicaran, John Marlowe
+- de Gracia, Terrance Mae
+- Pasicaran, John Marlowe
 - **Assigned Theme:**
- Plants
+- Plants
 - **Topic:**
-Plant Disease
+- Plant Disease
 
 ## 2. Project Overview
 - **Dataset Title:**  
