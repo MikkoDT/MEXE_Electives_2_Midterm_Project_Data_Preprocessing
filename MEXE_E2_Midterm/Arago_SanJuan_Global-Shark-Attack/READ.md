@@ -8,7 +8,7 @@
 
 ## 2. Project Overview
 - **Dataset Title:**  Global Shark Attack
-- **Source (URL or reference):**  
+- **Source (URL or reference):**  https://www.kaggle.com/datasets/mexwell/global-shark-attack
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
