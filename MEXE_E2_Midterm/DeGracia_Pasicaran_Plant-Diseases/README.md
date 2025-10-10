@@ -23,7 +23,7 @@
 
 ## 4. Visualizations
 - Total: **10**  
-- Short description + insight for each plot.  
+  - Histogram indicates that the plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature. 
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
