@@ -31,7 +31,8 @@
   - Missingness plot shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
   - Count plot shows a strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
   - Box plot shows the rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence.
-  - 
+  - Violin plot shows how soil pH varies between healthy and infected plants, revealing its relationship with disease presence.
+  - Clustering grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters.
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
