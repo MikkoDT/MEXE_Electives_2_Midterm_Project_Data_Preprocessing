@@ -29,6 +29,7 @@
   - Pair plot indicates that humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
   - Correlation heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
   - Missingness plot shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
+  - Count plot shows a strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
   - 
 
 ## 5. Key Insights
