@@ -25,6 +25,8 @@
 - Total: **10**  
   - Histogram indicates that the plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature.
   - KDE plot shows that humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels.
+  - The scatter plot shows how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection.
+  - 
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
