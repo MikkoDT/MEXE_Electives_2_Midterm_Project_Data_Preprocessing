@@ -1,8 +1,8 @@
-# 🏫 Masterlist of Schools Dataset (SY 2020–2021)
+#  Masterlist of Schools Dataset (SY 2020–2021)
 
 The *Masterlist of Schools Dataset* provides comprehensive information on public schools across various regions, divisions, and districts in the Philippines for the School Year 2020-2021. This dataset is an essential resource for educational researchers, policymakers, geospatial analysts, and infrastructure planners, offering insights into school distribution, classification, and regional educational infrastructure.
 
-📋 *Key Features*
+*Key Features*
 
 - Attributes such as Region, Division, District, School ID, School Name, Street Address, Municipality, Barangay, Sector, and Urban/Rural Classification.
 - Each record uniquely identifies a public school within the DepEd system.
@@ -10,7 +10,7 @@ The *Masterlist of Schools Dataset* provides comprehensive information on public
 - Includes sector classification (Public/Private) and management types.
 - Supports investigations into educational accessibility, regional distribution, and infrastructure development.
 
-💡 *What You Can Do With It*
+ *What You Can Do With It*
 
 - *Geographic Mapping*: Visualize school distribution across regions, municipalities, and barangays.
 - *Educational Accessibility Analysis*: Identify underserved areas with low school density.
@@ -21,7 +21,7 @@ The *Masterlist of Schools Dataset* provides comprehensive information on public
 
 ---
 
-## 📅 Dataset Details
+##  Dataset Details
 
 - *Number of Rows*: 9,500+ records
 - *Number of Columns*: 14 key attributes
@@ -30,7 +30,7 @@ The *Masterlist of Schools Dataset* provides comprehensive information on public
 
 ---
 
-## 📂 Sample Data Attributes
+## Sample Data Attributes
 
 | Attribute | Description |
 |--------------|--------------|
@@ -51,7 +51,7 @@ The *Masterlist of Schools Dataset* provides comprehensive information on public
 
 ---
 
-## 🔍 Potential Analyses & Applications
+##  Potential Analyses & Applications
 
 - *Mapping School Density*: Use GIS tools to identify school clusters and gaps.
 - *Accessibility Studies*: Analyze distance and travel time to schools in various regions.
