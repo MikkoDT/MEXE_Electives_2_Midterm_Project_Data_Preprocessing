@@ -1,6 +1,6 @@
 # 🏫 Masterlist of Schools Dataset (SY 2020–2021)
 
-The *Masterlist of Schools Dataset* provides comprehensive information on public schools across various regions, divisions, and districts in the Philippines for the School Year 2020–2021. This dataset is an essential resource for educational researchers, policymakers, geospatial analysts, and infrastructure planners, offering insights into school distribution, classification, and regional educational infrastructure.
+The *Masterlist of Schools Dataset* provides comprehensive information on public schools across various regions, divisions, and districts in the Philippines for the School Year 2020-2021. This dataset is an essential resource for educational researchers, policymakers, geospatial analysts, and infrastructure planners, offering insights into school distribution, classification, and regional educational infrastructure.
 
 📋 *Key Features*
 
