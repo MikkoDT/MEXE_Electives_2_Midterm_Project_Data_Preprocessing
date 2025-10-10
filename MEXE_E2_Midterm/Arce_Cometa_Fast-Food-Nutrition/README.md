@@ -19,8 +19,8 @@
 
 ## 🎯 Objective
 
-  Analyze and visualize nutritional content of menu items from leading fast food chains to identify trends in calories, fats, carbs, and proteins.  
-This project aims to determine which brands and food categories offer healthier or higher-calorie options.
+* Analyze and visualize nutritional content of menu items from leading fast food chains to identify trends in calories, fats, carbs, and proteins.  
+* This project aims to determine which brands and food categories offer healthier or higher-calorie options.
 
 ---
 
