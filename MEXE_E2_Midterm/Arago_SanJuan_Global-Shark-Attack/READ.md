@@ -1,28 +1,59 @@
-## 1. Group Information
-- **Group Name:**  
-- **Members:**
-  - Arago, Allan Jhasper P.
-  - San Juan, John Christian C.
-- **Assigned Theme:** Animals
-- **Topic:** Global Shark Attack
+# 🦈 Global Shark Attack Data Analysis
 
-## 2. Project Overview
-- **Dataset Title:**  Global Shark Attack
-- **Source (URL or reference):**  https://www.kaggle.com/datasets/mexwell/global-shark-attack
-- **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+---
 
-## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+## 1️⃣ Group Information
+**👥 Group Name:**  
+*—*  
 
-## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+**👩‍💻 Members:**
+- Arago, Allan Jhasper P.  
+- San Juan, John Christian C.  
 
-## 5. Key Insights
-- 3–5 main findings from your data.  
+**🎯 Assigned Theme:** Animals  
+**📘 Topic:** Global Shark Attack  
 
-## 6. How to Run
-- Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`. 
+---
 
+## 2️⃣ Project Overview
+**📊 Dataset Title:** *Global Shark Attack*  
+**🔗 Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/mexwell/global-shark-attack)  
+**📄 License / Attribution:** *—*  
+
+**🎯 Objective:**  
+To explore and visualize global shark attack data from the following century, identifying patterns, hotspots, and risk factors that influence the frequency and nature of incidents.  
+
+---
+
+## 3️⃣ Preprocessing Summary
+**🧹 Data Cleaning Steps Applied:**
+- Handled missing and inconsistent values.  
+- Removed duplicates and irrelevant columns.  
+- Standardized categorical values (e.g., country names, activity types).  
+- Converted date and year columns into proper data formats.  
+- Filtered dataset to include only the most relevant features for analysis.  
+
+---
+
+## 4️⃣ Visualizations
+**📈 Total Visualizations:** **10**
+
+**Each plot includes:**
+- **Description:** Explains what the graph represents.  
+- **Insight:** Key takeaway or observation derived from the visualization.  
+
+---
+
+## 5️⃣ Key Insights
+**💡 Major Findings:**
+1. 
+
+---
+
+## 6️⃣ How to Run
+**▶️ Instructions:**
+1. Open the notebook in **Google Colab**.  
+2. Upload the dataset (or connect via Kaggle API).  
+3. Install dependencies using:
+   ```bash
+   pip install -r requirements.txt
