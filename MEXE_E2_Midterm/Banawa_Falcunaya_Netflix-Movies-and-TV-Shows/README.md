@@ -22,9 +22,12 @@
 ## 2. Project Overview
 - **Dataset Title:**  
 
-Netflix Movies and TV Shows
+    Netflix Movies and TV Shows
 
 - **Source (URL or reference):**  
+
+    https://www.kaggle.com/datasets/shivamb/netflix-shows
+
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
