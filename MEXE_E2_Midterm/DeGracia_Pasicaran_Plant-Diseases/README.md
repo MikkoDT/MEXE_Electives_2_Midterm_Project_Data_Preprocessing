@@ -27,9 +27,10 @@
   - KDE plot shows that humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels.
   - Scatter plot shows how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection.
   - Pair plot indicates that humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
-  - Correlation heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
+  - Correlation Heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
   - Missingness plot shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
   - Count plot shows a strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
+  - Box plot shows the rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence.
   - 
 
 ## 5. Key Insights
