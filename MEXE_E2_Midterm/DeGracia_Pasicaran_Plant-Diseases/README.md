@@ -17,7 +17,8 @@
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+  - Handling Missing Values
+  - 
 
 ## 4. Visualizations
 - Total: **10**  
