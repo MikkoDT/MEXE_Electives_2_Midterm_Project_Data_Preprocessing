@@ -36,9 +36,8 @@ To explore and visualize global shark attack data from the following century, id
 ---
 
 ## 4️⃣ Visualizations
-**📈 Total Visualizations:** **10**
 
-**Each plot includes:**
+**Visualization 1:**
 - **Description:** Explains what the graph represents.  
 - **Insight:** Key takeaway or observation derived from the visualization.  
 
@@ -46,7 +45,7 @@ To explore and visualize global shark attack data from the following century, id
 
 ## 5️⃣ Key Insights
 **💡 Major Findings:**
-1. 
+1. blah blah blah
 
 ---
 
