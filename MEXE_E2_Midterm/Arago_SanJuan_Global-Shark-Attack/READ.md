@@ -7,7 +7,7 @@
 - **Topic:** Global Shark Attack
 
 ## 2. Project Overview
-- **Dataset Title:**  
+- **Dataset Title:**  Global Shark Attack
 - **Source (URL or reference):**  
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
