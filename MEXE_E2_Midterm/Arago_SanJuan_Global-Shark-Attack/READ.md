@@ -1,8 +1,8 @@
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**  
-- **Assigned Theme:**
-- **Topic:**
+- **Assigned Theme:** Animals
+- **Topic:** Global shark Attack
 
 ## 2. Project Overview
 - **Dataset Title:**  
