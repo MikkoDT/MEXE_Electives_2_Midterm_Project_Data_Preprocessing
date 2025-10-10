@@ -9,8 +9,10 @@
   - Plant Disease
 
 ## 2. Project Overview
-- **Dataset Title:**  
-- **Source (URL or reference):**  
+- **Dataset Title:**
+  - Plant Diseases
+- **Source (URL or reference):**
+  - 
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
