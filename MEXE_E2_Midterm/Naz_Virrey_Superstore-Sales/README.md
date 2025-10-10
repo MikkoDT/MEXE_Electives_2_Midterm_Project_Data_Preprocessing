@@ -1,8 +1,6 @@
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**
-  Naz, Jhann-rey L.
-  Virrey, Beaver Freud
 - **Assigned Theme:**
 - **Topic:**
 
