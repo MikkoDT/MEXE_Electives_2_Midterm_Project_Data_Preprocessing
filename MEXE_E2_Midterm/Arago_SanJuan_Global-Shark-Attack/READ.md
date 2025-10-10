@@ -18,7 +18,7 @@
 ## 2️⃣ Project Overview
 **📊 Dataset Title:** *Global Shark Attack*  
 **🔗 Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/mexwell/global-shark-attack)  
-**📄 License / Attribution:** *—*  
+**📄 License / Attribution:** “Other (specified in description)” as listed by Kaggle when referencing the dataset.
 
 **🎯 Objective:**  
 To explore and visualize global shark attack data from the following century, identifying patterns, hotspots, and risk factors that influence the frequency and nature of incidents.  
