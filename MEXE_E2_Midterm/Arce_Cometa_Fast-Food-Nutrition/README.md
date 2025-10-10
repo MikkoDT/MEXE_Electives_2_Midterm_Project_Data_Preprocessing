@@ -17,13 +17,10 @@
 
 <p>License/Attribution : Database Contents License (DbCL) v1.0</p>
 
-## 🎯 Objective
+## 🎯 Objectives
 
-* Analyze and visualize nutritional content of menu items from leading fast food chains to identify trends in calories, fats, carbs, and proteins.  
-* This project aims to determine which brands and food categories offer healthier or higher-calorie options.
-
----
-
+* To analyze and visualize nutritional content of menu items from leading fast food chains to identify trends in calories, fats, carbs, and proteins.  
+* To determine which brands and food categories offer healthier or higher-calorie options.
 
 ---
 
