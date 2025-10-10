@@ -18,7 +18,8 @@
 
 ## 3. Preprocessing Summary
    - Handling Missing Values
-   - Encoding 
+   - Encoding
+   - Data Reduction
 
 ## 4. Visualizations
 - Total: **10**  
