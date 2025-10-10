@@ -28,6 +28,8 @@
   - Scatter plot shows how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection.
   - Pair plot indicates that humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
   - Correlation heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
+  - Missingness plot shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
+  - 
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
