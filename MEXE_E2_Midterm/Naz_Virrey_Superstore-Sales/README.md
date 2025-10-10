@@ -1,12 +1,18 @@
 ## 1. Group Information
-- **Group Name:**  
+- **Group Name:**
 - **Members:**
+  - Jhann-rey Naz
+  - Beaver Freud Virrey
 - **Assigned Theme:**
+  - Business
 - **Topic:**
+  - Superstore Sales
 
 ## 2. Project Overview
-- **Dataset Title:**  
-- **Source (URL or reference):**  
+- **Dataset Title:**
+  - Superstore Sales Dataset
+- **Source (URL or reference):**
+  - https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting 
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
