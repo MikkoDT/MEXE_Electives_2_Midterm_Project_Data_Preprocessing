@@ -1,8 +1,10 @@
 ## 1. Group Information
 - **Group Name:**  
-- **Members:**  
+- **Members:**
+  - Arago, Allan Jhasper P.
+  - San Juan, John Christian C.
 - **Assigned Theme:** Animals
-- **Topic:** Global shark Attack
+- **Topic:** Global Shark Attack
 
 ## 2. Project Overview
 - **Dataset Title:**  
