@@ -94,7 +94,8 @@ Based on the plot, there appear to be no missing or incomplete values — indica
 ### Visualization 7: Typhoon Counts per Season (Wet vs Dry)
 This bar plot compares the total number of typhoons that occurred during the wet and dry seasons. It allows us to see which season experiences more typhoon activity in the Philippines.
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4790561b-1a83-46da-b348-acc657caf829" width="800">
 
 
 
