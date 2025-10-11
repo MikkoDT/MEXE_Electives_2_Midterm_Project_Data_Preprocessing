@@ -54,6 +54,9 @@ The pair decided on integrating these preprocessing techniques:
 *Compares the number of movies produced by each country over different decades, highlighting regional trends in film production.*
 
 <img width="1188" height="590" alt="image" src="https://github.com/user-attachments/assets/d2efb57f-4fd6-49f8-8c8d-2dfc77d3bdb2" />  <!-- Stacked Bar Plot-->
+#### Observation on analysing Stacked Bar Chart:
+-The graph showed how United States peaked in producing movies, contributing to releasing entertainment movies globally and even those produced got included to the Top 100.  However, upon reading the 2000s, it displayed the increased participation of Europe and Asia, highlighting the globalization of cinema.
+
 
 <h3 align="center"> Area Chart – Number of Movies Released per Year </h3>
   
@@ -62,7 +65,8 @@ The pair decided on integrating these preprocessing techniques:
 <img width="1105" height="440" alt="image" src="https://github.com/user-attachments/assets/3396329f-68e1-4598-bd3c-ccbf895c838e" /> <!-- Area Chart Plot-->
 
 <img width="1068" height="417" alt="image" src="https://github.com/user-attachments/assets/b52ae67c-d3f4-4999-8cf7-9518354a1e06" /> <!-- Area Chart Plot.1-->
-
+#### Observation on analysing Area Chart:
+-The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
 
 
 
