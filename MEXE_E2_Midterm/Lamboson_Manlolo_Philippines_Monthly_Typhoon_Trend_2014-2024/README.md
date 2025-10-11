@@ -97,7 +97,7 @@ This bar plot compares the total number of typhoons that occurred during the wet
 <p align="center">
 <img src="https://github.com/user-attachments/assets/4790561b-1a83-46da-b348-acc657caf829" width="800">
 
-
+The wet season shows a significantly higher number of typhoons compared to the dry season, which aligns with the country’s typical climate pattern from June to November.
 
 
 
