@@ -91,8 +91,6 @@ Illustrates the ranked trend of school counts across regions, showing relative d
 Scatter Plot (PCA) – Clustering of Schools by Sector
 Shows a 2D projection of encoded categorical variables using PCA to visualize clustering patterns by sector.
 
-- Short description + insight for each plot.  
-
 ## 5. Key Insights
 - Most schools are concentrated in urbanized and densely populated regions such as NCR and Region IV-A.
 - Public schools dominate nationwide, but private schools are clustered in major cities.
