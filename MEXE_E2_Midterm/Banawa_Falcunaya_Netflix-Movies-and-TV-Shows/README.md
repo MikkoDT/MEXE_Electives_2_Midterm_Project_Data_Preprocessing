@@ -46,6 +46,15 @@ The number of Netflix titles surged in the 2010s, showing rapid content growth d
 
 ---
 
+### Visualization 2: KDE Plot Distribution of Netflix Movie Durations
+A kernel density plot visualizing the distribution of movie durations.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+Most Netflix movies tend to run between 90 and 120 minutes, indicating a focus on standard-length films appealing to broad audiences.
+
+---
 
 
 
