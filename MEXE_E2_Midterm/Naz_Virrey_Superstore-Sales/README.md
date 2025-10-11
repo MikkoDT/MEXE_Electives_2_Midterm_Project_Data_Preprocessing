@@ -9,7 +9,7 @@
 ## 2. Project Overview
 - **Dataset Title:** Superstore Sales Dataset
 - **Source (URL or reference):** https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting 
-- **License/Attribution:**  
+- **License/Attribution:** GPL 2 
 - **Objective:** The objective of this activity is to analyze the Superstore Sales dataset to uncover key insights about sales performance, trends, and customer purchasing behavior across different regions, categories, and time periods.  
 
 ## 3. Preprocessing Summary
