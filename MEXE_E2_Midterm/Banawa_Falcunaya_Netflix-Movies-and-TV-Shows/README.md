@@ -3,26 +3,26 @@
 ## 1. Group Information
 - **Group Name:**  
 
-    none
+    **none**
 
 - **Members:**  
 
-    Banawa<br>
-    Falcunaya
+    **Banawa, Kian Isaac P.**<br>
+    **Falcunaya, Vince Ian F.**
 
 
 - **Assigned Theme:**
 
-    Entertainment
+    **Entertainment**
 
 - **Topic:**
 
-    Netflix Movies and TV Shows
+    **Netflix Movies and TV Shows**
 
 ## 2. Project Overview
 - **Dataset Title:**  
 
-    Netflix Movies and TV Shows
+    **Netflix Movies and TV Shows**
 
 - **Source (URL or reference):**  
 
@@ -35,8 +35,7 @@
 - List preprocessing steps you applied.  
 
 ## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
