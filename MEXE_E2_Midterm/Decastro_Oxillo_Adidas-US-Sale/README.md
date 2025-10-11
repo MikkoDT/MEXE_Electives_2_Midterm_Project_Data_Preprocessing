@@ -125,7 +125,14 @@ Insight: The PCA scatter plot shows some degree of separation and clustering amo
 
 ## 5️ Key Insights
 **💡 Major Findings:**
-1. blah blah blah
+- Sales and Profit Distribution: The distributions of 'Total Sales' and 'Operating Profit' appear to be right-skewed, indicating that a few sales or operations contribute significantly more to the totals.
+- Price vs. Units Sold: The scatter plot of 'Price per Unit' vs 'Units Sold' doesn't show a strong linear correlation, suggesting that the number of units sold is not directly proportional to the price per unit. Other factors likely influence sales volume.
+- Correlation of Business Metrics: The heatmap reveals the correlation between 'Total Sales', 'Operating Profit', 'Price per Unit', and 'Units Sold'. We can observe strong positive correlations between 'Total Sales' and 'Units Sold', and between 'Total Sales' and 'Operating Profit', which is expected. 'Operating Profit' and 'Units Sold' also show a strong positive correlation.
+- Regional Sales Performance: The bar plot of average sales by region shows variations in sales performance across different regions. The Northeast region appears to have higher average sales compared to other regions.
+Profitability by Sales Method: The box plot of 'Operating Profit' by 'Sales Method' provides insights into the profitability of different sales channels. It seems that 'Online' and 'Outlet' sales methods might have different profit distributions compared to 'In-store' sales.
+- Weekly Sales Trend: The line plot of weekly sales trend shows the overall pattern of sales over time, which can help identify seasonality or other temporal trends in the data.
+- Missing Values: The missingness matrix shows that there are no missing values in the original data, which simplifies the data cleaning process.
+- PCA Analysis: The PCA plot of numerical features by region shows that the first two principal components capture a significant portion of the variance in the numerical data. The different regions are somewhat separated in the PCA space, suggesting that regional differences in numerical features are captured by these components.
 
 ---
 
