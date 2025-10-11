@@ -87,7 +87,9 @@ This plot helps us identify if there are missing or incomplete data points in th
 <p align="center">
 <img src="https://github.com/user-attachments/assets/289f6fed-1471-4aab-bbd4-4ad32564c265" width="800">
 
+Based on the plot, there appear to be no missing or incomplete values — indicating that the dataset is clean and ready for analysis.
 
+---
 
 
 
