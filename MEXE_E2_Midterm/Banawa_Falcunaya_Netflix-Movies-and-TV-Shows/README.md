@@ -69,6 +69,27 @@ Older titles often have longer durations, while modern releases (especially show
 
 ----
 
+### Visualization 4: Pairplot: Year Added, Duration, Release Year (by Type)
+Shows pairwise relationships between numeric variables for both Movies and TV Shows.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+There’s a clustering effect suggesting consistent production durations for each content type, with TV shows added more recently.
+
+----
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
