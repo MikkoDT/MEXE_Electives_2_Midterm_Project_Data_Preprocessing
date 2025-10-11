@@ -32,6 +32,8 @@ The pair decided on integrating these preprocessing techniques:
 *Identifies which movie genres have the highest average IMDb ratings (50%), Rotten Tomatoes (30%) and Metacritic reviews (20%) among the Top 100 movies.*
 
 <img width="990" height="590" alt="image" src="https://github.com/user-attachments/assets/58ba22d2-1381-4257-8c6c-280e1d872586" /> <!-- Plot for Top 10 Genres -->
+#### Observation on analysing Bar Chart:
+- Genres like Music, Sport, and Biography rank the highest in combined IMDb, Rotten Tomatoes, and Metacritic ratings. THis could suggest that audiences and critics favor real-life stories and artistic themes. Meanwhile, popular genres like Action and Sci-Fi score slightly lower, implying greater variability in quality within blockbuster-driven genres.
 
 <h3 align="center"> Scatter Plot - Performance of Actors in the top 100 based on their IMDb ratings,Rotten Tomatoes and Movie Count </h3>
 
@@ -40,6 +42,9 @@ The pair decided on integrating these preprocessing techniques:
 <img width="1169" height="473" alt="image" src="https://github.com/user-attachments/assets/1f2c3e6d-6765-4fd5-9a8f-ebaf1939cbbc" /> <!-- Scatter plot -->
 
 <img width="1163" height="473" alt="image" src="https://github.com/user-attachments/assets/0bf039f8-57c8-4c2b-949c-43a018602b9c" /> <!-- Scatter Plot  -->
+
+#### Observation on analysing Scatter Plot:
+- Most actors appear on the left side (1–2 movies in the top 100), yet many of them still achieve high IMDb ratings (8.5–9.2). This suggests that even with fewer films in the top list, actors can maintain strong performance quality, indicating a “quality over quantity” pattern in top-rated films.
 
 <h3 align="center">Line Chart – Average Ratings Over Years</h3>
 
