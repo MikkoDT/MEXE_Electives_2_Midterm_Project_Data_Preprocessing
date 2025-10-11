@@ -11,8 +11,8 @@
 👩🏻‍🎓: Dianne Mae Q. Vinegas
 
   
-- **Assigned Theme:**
-- **Topic:**
+- **🤖Assigned Theme:Robotics**
+- **Topic:Robot Navigation in Dynamic 3D Envirnments**
 
 --- 
 
