@@ -114,7 +114,8 @@ Months like June to October tend to have higher median values and more outliers,
 ### Visualization 9: Monthly Typhoon Counts Across 2014–2024
 This line plot displays how the number of typhoons has changed over time. It highlights upward or downward trends in typhoon frequency throughout the years.
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a3720e7b-4621-4594-aa03-e5ab6cd50679" width="800">
 
 
 
