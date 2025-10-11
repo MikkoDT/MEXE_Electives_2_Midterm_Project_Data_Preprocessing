@@ -25,7 +25,18 @@
 ---
 
 ## 🪜 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+- List preprocessing steps you applied.
+- Feature Engineering:
+Transformed raw coordinates (start and destination positions) into meaningful metrics like Shortest Possible Path and Pathfinding Efficiency (%) to better assess navigation performance.
+
+- Outlier Removal:
+Removed invalid cases where the actual Path Length is shorter than the Shortest Possible Path, ensuring geometric consistency and reliable performance data.
+
+- Data Normalization:
+Scaled all numerical features (coordinates, distances, counts, timings) to a common range for balanced model input and fair comparison.
+
+- Encoding:
+Applied one-hot encoding to categorical variables such as Pathfinding Algorithm and Pathfinding Success for model compatibility.  
 
 ---
 
