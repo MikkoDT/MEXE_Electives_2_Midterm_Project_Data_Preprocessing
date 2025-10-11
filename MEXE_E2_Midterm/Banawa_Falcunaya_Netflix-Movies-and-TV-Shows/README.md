@@ -29,7 +29,7 @@
     https://www.kaggle.com/datasets/shivamb/netflix-shows
 
 - **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **Objective:** The objective of this analysis is to explore how Netflix’s content library has evolved over time by examining trends in release years, genres, and content types. The dataset aims to uncover insights into Netflix’s catalog, including the balance between movies and TV shows, dominant genres, and shifting patterns in content production and additions over the years.
 
 ## 3. Preprocessing Summary
 The preprocessing techniques that were used are:
