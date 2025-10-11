@@ -33,7 +33,13 @@
 </pre>
    
 ## 5. Key Insights
-- 3–5 main findings from your data.  
+- (3–5 main findings from your data.)  
+- Stable growing circumstances, with pH and temperature remaining within specific ideal parameters.
+- Wide variations in humidity suggest setup or natural variations.
+- Plant growth most likely depends on multi-factor interactions because there is no strong single-variable association with growth days.
+- Data that is balanced but a little off—some plants have more records than others.
+- Clusters display discrete condition groups, which may be helpful for optimizing growth in specific areas.
+
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
