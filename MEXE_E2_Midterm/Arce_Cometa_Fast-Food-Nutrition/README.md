@@ -41,5 +41,7 @@
 ---
 
 ## 6. How to Run
-<p>Open the notebook in Google Colab.</p>
-<p>Install dependencies from requirements.txt.</p>
+<p>1. Download then open the notebook in Google Colab</p>
+<p>2. Install dependencies from requirements.txt.</p>
+<p>3. Run All cells</p>
+<p>4. Upload Data Set named 'FastFoodNutritionMenuV2.csv' found in the data folder</p>
