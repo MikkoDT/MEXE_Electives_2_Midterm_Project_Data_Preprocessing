@@ -26,10 +26,9 @@
 - Short description + insight for each plot.  
 
  <h2 align="center">KDE Plot: Humidity</h2>
-**Description:** Kernel Density Estimate (KDE) plot visualizes the distribution of humidity 
-  values in the processed lettuce dataset. The filled blue area shows where humidity values are concentrated.
+- Kernel Density Estimate (KDE) plot visualizes the distribution of humidity values in the processed lettuce dataset. The filled blue area shows where humidity values are concentrated.
 <pre>
-  <img width="918" height="712" alt="image" src="https://github.com/user-attachments/assets/224199e8-057c-4d38-909a-5abf401ae165" />
+  <<img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
 </pre>
    
 ## 5. Key Insights
