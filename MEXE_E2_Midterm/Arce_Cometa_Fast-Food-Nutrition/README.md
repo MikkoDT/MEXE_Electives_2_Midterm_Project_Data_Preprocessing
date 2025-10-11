@@ -125,16 +125,19 @@
 
 ## 5. Key Insights
 ### <p>1. Nutritional Composition</p>
-### Most fast-food items cluster around high calorie and high fat content, with relatively low protein-per-calorie ratios.
+#### Most fast-food items cluster around high calorie and high fat content, with relatively low protein-per-calorie ratios.
 
 ### <p>2. Company Comparison</p>
-### The average calorie and sodium levels vary significantly by company some brands consistently offer lower-calorie options, while others prioritize flavor at the cost of sodium content.
+#### The average calorie and sodium levels vary significantly by company some brands consistently offer lower-calorie options, while others prioritize flavor at the cost of sodium content.
 
 ### <p>3. Nutrient Correlation</p>
-### The correlation heatmap shows strong positive relationships between calories, total fat, and carbohydrates, suggesting that high-calorie items generally contain more fat and carbs.
+#### The correlation heatmap shows strong positive relationships between calories, total fat, and carbohydrates, suggesting that high-calorie items generally contain more fat and carbs.
 
 ### <p>4. Nutrient Ratio Insights</p>
-### Derived features like Protein_per_Calorie and Fat_per_Calorie highlight that only a few menu items provide efficient protein sources, while most are fat-dense relative to calories.
+#### Derived features like Protein_per_Calorie and Fat_per_Calorie highlight that only a few menu items provide efficient protein sources, while most are fat-dense relative to calories.
+
+### <p>5. Clustering Analysis</p>
+#### The clustering reveals three distinct nutritional groups based on protein and fat content. These include low-fat/low-protein snacks, moderately balanced meals, and high-fat/high-protein items such as burgers and fried entrées.
 
 ---
 
