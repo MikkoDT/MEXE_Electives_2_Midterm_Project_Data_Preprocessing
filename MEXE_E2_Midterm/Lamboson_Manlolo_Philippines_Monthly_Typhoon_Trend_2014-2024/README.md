@@ -131,6 +131,8 @@ The clusters show clear distinctions among years with low, moderate, and high ty
 
 ---
 
+## 5. Key Insights
+
 
 
 
