@@ -1,30 +1,58 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0a8b0c7d-98f1-4e8d-870f-70f0d6dfaf57" alt="Adidas Sales Analysis GIF 1" width="1100" height="290"/>
-</p>
+# Adidas US Sale Dataset
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/01e89d1d-4d44-4141-b5b4-9a716ef5f475" alt="Adidas Sales Analysis GIF 2" width="1100" height="290"/>
-</p>
+---
 
+## 1️⃣ Group Information
+**👥 Group Name:**  
+*—*  
 
+**👩‍💻 Members:**
+- De Castro, Rod Andrei N.  
+- Oxillo, Ivan Russ D.  
 
-<h2 align="center">📊 Adidas Sales Dataset</h2>
+**🎯 Assigned Theme:** Business  
+**📘 Topic:** Adidas US Sale
 
-An **Adidas Sales Dataset** serves as a vital resource for comprehensive **Sales Analysis** and **Business Strategy optimization**. This collection of data, often encompassing details such as the number of units sold, total sales revenue, product type, sales location (Region, State, City), and sales method, allows for a deep dive into the factors driving commercial success.
+---
 
-Analyzing this rich sales data is essential for business intelligence, enabling the identification of key sales trends and the performance of various products and marketing campaigns. By examining the relationships between different variables—such as price per unit, units sold, location, and total sales—analysts can gain valuable insights into market dynamics.
+## 2️⃣ Project Overview
+**📊 Dataset Title:** *Adidas US Sale*  
+**🔗 Source:** [[Kaggle Dataset](https://www.kaggle.com/datasets/mexwell/global-shark-attack)](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset)  
+**📄 License / Attribution:** “Other (specified in description)” as listed by Kaggle.com
 
-This dataset is crucial for tasks like:</h3>
+**🎯 Objective:**  
+To analyze historical sales performance to identify key trends, measure product and regional performance, and derive actionable insights for inventory and marketing optimization.
 
-- Forecasting **future sales and revenue** (a continuous outcome).  
-- Determining the **most effective sales channels** (a categorical outcome).  
-- Pinpointing **top-performing geographical regions and products**.  
-- Evaluating **profitability and operational efficiency** (e.g., Operating Profit).  
+---
 
-<h3 align="center">🚀 Why It Matters</h3>
+## 3️⃣ Preprocessing Summary
+Preprocessing Summary
 
-Leveraging this dataset allows researchers and practitioners to make **data-driven decisions**, develop effective **sales strategies**, and maintain a **competitive edge** in the fast-paced sportswear industry. The ability to model outcomes like **Total Sales** based on various independent factors makes this an indispensable tool for both **descriptive** and **predictive analytics** in a commercial context.
+- Handling Missing Values: Although the initial check showed no missing values, the code included steps to handle potential missing data by filling numerical columns with the median and categorical columns with the mode. This ensures robustness in case missing values appear in future iterations of the dataset.
+- Feature Scaling / Normalization: Numerical features were identified and a pipeline was created to impute any missing values with the median and then apply StandardScaler to standardize their range. This is crucial for algorithms sensitive to the scale of features.
+- Encoding Categorical Features: Categorical columns were identified and a pipeline was created to impute missing values with a constant value ('missing') and then apply OneHotEncoder to convert them into a numerical format suitable for machine learning models.
+- Combining Preprocessing Steps: A ColumnTransformer was used to apply the defined numerical and categorical transformations to the appropriate columns in a single step.
+- Data Transformation: The 'Total Sales' column was cleaned by removing '$' and ',' characters and converting it to a float type. It was then discretized into 5 bins to create a new categorical feature, 'Total_Sales_Bin'. The 'Operating Profit', 'Price per Unit', and 'Units Sold' columns were also cleaned and converted to float types for numerical analysis and visualization. The 'Invoice Date' column was converted to datetime objects and set as the index for time series analysis.
+---
 
-## 📚 Dataset Source
+## 4️⃣ Visualizations
 
-[Kaggle – Adidas Sales Dataset](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset)
+**Visualization 1:**
+- **Description:** Explains what the graph represents.  
+- **Insight:** Key takeaway or observation derived from the visualization.  
+
+---
+
+## 5️⃣ Key Insights
+**💡 Major Findings:**
+1. blah blah blah
+
+---
+
+## 6️⃣ How to Run
+**▶️ Instructions:**
+1. Open the notebook in **Google Colab**.  
+2. Upload the dataset (or connect via Kaggle API).  
+3. Install dependencies using:
+   ```bash
+   pip install -r requirements.txt
