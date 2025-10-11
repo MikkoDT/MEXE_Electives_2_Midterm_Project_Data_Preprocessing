@@ -30,4 +30,10 @@
  
    
 ## 5. Key Insights
+  
 - 3–5 main findings from your data.  
+   1️⃣ Sub-Saharan Africa remains the region with the highest HIV prevalence and number of people living with HIV, showing consistent trends across years.,
+   2️⃣ Many countries have shown a gradual decline in adult prevalence rates since the early 2000s, reflecting the impact of global intervention programs.,
+   3️⃣ Deaths due to HIV/AIDS are strongly correlated with prevalence rates — regions with higher infection rates tend to have higher mortality.,
+   4️⃣ The PCA plot indicates that certain countries cluster together due to similar HIV statistics, implying shared socioeconomic or healthcare characteristics.,
+   5️⃣ Time-series analysis shows that global HIV-related deaths peaked around the early 2000s and have since declined due to improved access to antiretroviral therapy.
