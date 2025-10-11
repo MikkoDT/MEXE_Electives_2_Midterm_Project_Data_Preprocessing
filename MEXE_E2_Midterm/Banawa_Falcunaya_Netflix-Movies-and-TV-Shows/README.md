@@ -47,7 +47,7 @@ This plot shows how many titles were released each year, categorized by type (Mo
 
 The number of Netflix titles surged in the 2010s, showing rapid content growth during that decade.
 
---
+----
 
 ### Visualization 2: KDE Plot Distribution of Netflix Movie Durations
 A kernel density plot visualizing the distribution of movie durations.
@@ -57,7 +57,7 @@ A kernel density plot visualizing the distribution of movie durations.
 
 Most Netflix movies tend to run between 90 and 120 minutes, indicating a focus on standard-length films appealing to broad audiences.
 
---
+----
 
 ### Visualization 3: Scatter Plot of Release Year vs Duration by Type
 Displays the relationship between a title’s release year and its duration, separated by content type.
@@ -67,7 +67,7 @@ Displays the relationship between a title’s release year and its duration, sep
 
 Older titles often have longer durations, while modern releases (especially shows) tend to be shorter and more concise.
 
---
+----
 
 
 
