@@ -22,3 +22,9 @@
 <p align="justify">
 To analyze the Philippines’ monthly typhoon data from 2014 to 2024 and reveal patterns in typhoon frequency across months and years. This dataset aims to show seasonal trends, peak typhoon months, and variations in annual typhoon activity.
 </p>
+
+## 3. Preprocessing Summary
+The preprocessing techniques that was use are:
+1. Data Cleaning
+2. Data Transformation
+3. Data Reduction
