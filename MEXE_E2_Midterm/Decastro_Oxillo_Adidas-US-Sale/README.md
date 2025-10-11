@@ -40,14 +40,86 @@ Preprocessing Summary
 ## 4️⃣ Visualizations
 
 **Visualization 1:**
-
-***Plot a histogram for the distribution of 'Total Sales'***
+<h3 align="center">Plot a histogram for the distribution of 'Total Sales'
+</h3>
 
 <img width="1167" height="675" alt="Screenshot 2025-10-12 013401" src="https://github.com/user-attachments/assets/0be4aabe-5e78-410b-9d5c-1cd3545aa4e7" />
 
 Description: This histogram visualizes the distribution of 'Total Sales' in the dataset. The x-axis represents the range of total sales values, and the y-axis represents the frequency or count of sales within each range (bin). The KDE line overlaid on the histogram shows the estimated probability density function of the data.
 
 Insight: The histogram reveals that the majority of sales fall into the lower total sales ranges, indicated by the tall bars on the left side of the plot. There are fewer sales as the total sales amount increases, creating a long tail to the right. This suggests that while there are many transactions with smaller total sales, there are also a few transactions with significantly higher total sales. The KDE line confirms this observation by showing a high density at lower values and a gradual decrease in density as sales values increase.
+
+<h3 align="center">Plot a KDE plot for the distribution of 'Operating Profit'
+</h3>
+
+<img width="1171" height="687" alt="Screenshot 2025-10-12 014630" src="https://github.com/user-attachments/assets/07862f68-c4f4-45f0-a73c-0363af799c1f" />
+
+Description: This KDE plot visualizes the probability density function of the 'Operating Profit' in the dataset. It shows the distribution of operating profit values, highlighting where the data is most concentrated and the overall shape of the distribution.
+
+Insight: The plot indicates that the majority of operating profits are clustered around lower values, with a long tail extending towards higher profits. This suggests that while many sales result in smaller operating profits, there are a significant number of sales with considerably higher profit margins.
+
+<h3 align="center">Scatter plot of Price per Unit vs Units Sold
+</h3>
+
+<img width="1163" height="688" alt="Screenshot 2025-10-12 014920" src="https://github.com/user-attachments/assets/3789b420-ce63-4b49-aa1b-820c003f1ed8" />
+
+Description: This scatter plot visualizes the relationship between 'Price per Unit' and 'Units Sold'. Each point represents a sale, with its position determined by the price per unit and the number of units sold. This plot helps to identify if there is a correlation between the price of a product and the quantity sold.
+
+Insight: The scatter plot shows a general trend where as the 'Price per Unit' increases, the 'Units Sold' tends to decrease. This suggests an inverse relationship between price and the number of units sold, which is expected in many sales scenarios. However, there are variations, indicating that other factors might also influence the number of units sold.
+
+<h3 align="center">Pairplot – Sales, Profit, Price, Units
+</h3>
+
+<img width="1310" height="625" alt="Screenshot 2025-10-12 015232" src="https://github.com/user-attachments/assets/f8426065-15e9-4a8e-8a5f-b7cf7382b183" />
+<img width="1303" height="639" alt="Screenshot 2025-10-12 015253" src="https://github.com/user-attachments/assets/fa46e746-15c4-4a23-8a52-b1775592e6b6" />
+
+Description: This pairplot shows pairwise relationships between 'Total Sales', 'Operating Profit', 'Price per Unit', and 'Units Sold'. Each scatter plot in the grid displays the relationship between two of these variables, while the histograms on the diagonal show the distribution of each individual variable.
+
+Insight: The pairplot reveals several interesting relationships:
+
+'Total Sales' and 'Operating Profit' show a strong positive correlation, indicating that higher sales generally lead to higher profits.
+'Price per Unit' and 'Units Sold' show a negative correlation, as observed in the scatter plot, suggesting that as price increases, the number of units sold tends to decrease.
+The histograms on the diagonal provide insights into the distribution of each variable, confirming the skewness in 'Total Sales' and 'Operating Profit' distributions with a long tail towards higher values.
+
+<h3 align="center">Correlation Heatmap – Business Metrics
+</h3>
+
+
+<h3 align="center"><img width="843" height="662" alt="image" src="https://github.com/user-attachments/assets/5ae70f21-af7c-41ce-bc6b-9dd31d54beac" /></h3>
+
+Description: This heatmap visualizes the correlation matrix of 'Total Sales', 'Operating Profit', 'Price per Unit', and 'Units Sold'. The color intensity and the numerical annotations in each cell represent the strength and direction of the linear relationship between the two corresponding variables. A value close to 1 indicates a strong positive correlation, a value close to -1 indicates a strong negative correlation, and a value close to 0 indicates a weak or no linear correlation.
+
+Insight: The heatmap confirms the strong positive correlation between 'Total Sales' and 'Operating Profit' (close to 1), as well as the strong positive correlation between 'Total Sales' and 'Units Sold' (close to 1). It also shows a moderate negative correlation between 'Price per Unit' and 'Units Sold', supporting the observation from the scatter plot. The correlations between 'Price per Unit' and 'Total Sales' and 'Operating Profit' are positive but weaker, suggesting that while price has some influence, other factors like the number of units sold are more strongly related to total sales and profit.
+
+<h3 align="center">Missingness Plot – Data Quality Check</h3>
+
+Description: This missingness matrix visualizes the presence of missing values in the dataset. Each row represents an observation (a row in the DataFrame), and each column represents a feature. A filled bar indicates that the value is present, while a blank space indicates a missing value. This plot helps to quickly identify columns with missing data and observe any patterns in missingness across different features.
+
+Insight: Based on the missingness matrix, it appears that there are no missing values in this dataset as all the bars are filled. This indicates that the data is complete and no further imputation or handling of missing values is required for this dataset.
+
+<h3 align="center"> Bar Plot – Average Sales by Region</h3>
+
+Description: This bar plot visualizes the average 'Total Sales' for each region in the dataset. The x-axis represents the different regions, and the y-axis represents the average total sales amount. The bars are sorted in descending order of average sales, making it easy to compare sales performance across regions.
+
+Insight: The bar plot clearly shows that the Southeast region has the highest average total sales, followed by the West region. The Midwest region has the lowest average total sales. This insight can be valuable for strategic planning, marketing efforts, and resource allocation, highlighting regions with high performance and those that may require more attention.
+
+<h3 align="center">Box Plot – Profit by Sales Method</h3>
+
+Description: This box plot visualizes the distribution of 'Operating Profit' for different 'Sales Method' categories. Each box represents a sales method, showing the median, quartiles, and potential outliers of operating profit for that method. This plot helps to compare the profitability across different sales channels.
+
+Insight: The box plot reveals that the 'Online' sales method generally has a higher median operating profit compared to 'In-store' and 'Outlet' sales. It also appears to have a wider range of profits, indicated by the larger box and whiskers. 'In-store' and 'Outlet' sales have lower median profits and less variability. This suggests that online sales are on average more profitable, although there is more variability in the profit generated from individual online sales.
+
+<h3 align="center">Temporal Plot (Line Chart) – Weekly Sales Trend</h3>
+
+Description: This line plot visualizes the trend of 'Total Sales' over time, aggregated at a weekly frequency. The x-axis represents the time (Invoice Date), and the y-axis represents the sum of 'Total Sales' for each week. This plot helps to identify patterns, seasonality, or overall trends in sales performance over the observed period.
+
+Insight: The temporal plot reveals fluctuations in weekly sales over time. There appear to be periods of higher and lower sales, suggesting potential seasonality or other time-based factors influencing sales performance. Analyzing specific peaks and troughs in the plot could provide further insights into the drivers of sales variations.
+
+<h3 align="center">PCA Scatter – Regional Sales Clustering</h3>
+
+Description: This scatter plot displays the first two principal components derived from a Principal Component Analysis of the numerical features, with each point colored according to its corresponding sales region. The plot aims to visualize if sales data from different regions tend to cluster together in the reduced-dimensional space.
+
+Insight: The PCA scatter plot shows some degree of separation and clustering among the different regions based on the first two principal components. This suggests that there are underlying patterns in the numerical sales data that differentiate the regions. However, there is also overlap between some regions, indicating that while there are regional differences, they are not entirely distinct based on these components alone. Further analysis or different dimensionality reduction techniques might provide clearer separation if desired.
 
 ---
 
