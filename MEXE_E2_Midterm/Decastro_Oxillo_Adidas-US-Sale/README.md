@@ -1,4 +1,6 @@
-# Adidas US Sale Dataset
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=📊+Adidas+US+Sale;" />
+</h1>
 
 ---
 
@@ -38,8 +40,14 @@ Preprocessing Summary
 ## 4️⃣ Visualizations
 
 **Visualization 1:**
-- **Description:** Explains what the graph represents.  
-- **Insight:** Key takeaway or observation derived from the visualization.  
+
+***Plot a histogram for the distribution of 'Total Sales'***
+
+<img width="1167" height="675" alt="Screenshot 2025-10-12 013401" src="https://github.com/user-attachments/assets/0be4aabe-5e78-410b-9d5c-1cd3545aa4e7" />
+
+Description: This histogram visualizes the distribution of 'Total Sales' in the dataset. The x-axis represents the range of total sales values, and the y-axis represents the frequency or count of sales within each range (bin). The KDE line overlaid on the histogram shows the estimated probability density function of the data.
+
+Insight: The histogram reveals that the majority of sales fall into the lower total sales ranges, indicated by the tall bars on the left side of the plot. There are fewer sales as the total sales amount increases, creating a long tail to the right. This suggests that while there are many transactions with smaller total sales, there are also a few transactions with significantly higher total sales. The KDE line confirms this observation by showing a high density at lower values and a gradual decrease in density as sales values increase.
 
 ---
 
