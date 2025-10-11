@@ -17,9 +17,9 @@
 - **Objective:** The dataset aims to investigate the environmental factors that affect lettuce plant growth rate over time, including temperature, humidity, TDS, and pH level. Analyzing trends and connections between growth days and environmental factors is its goal in order to maximize lettuce production.
 
 ## 3. Preprocessing Summary
-   - Handling Missing Values 
-   - Data Type Conversion 
-   - Outliner Removal
+   - Handling Missing Values it is essential because incomplete data can create bias and distort statistical relationships. By filling or removing missing entries, the dataset becomes consistent and usable for downstream analysis without introducing artificial patterns.
+   - Data Type Conversion ensures that each variable behaves according to its nature: numerical values can be processed mathematically, dates can be sorted chronologically, and categorical values can be grouped meaningfully. Without proper conversion, even simple analyses like correlations or plots could yield misleading interpretation
+   - Outliner Removal focuses on data pieces that don't fit within the typical range of environmental or biological plausibility. These points may be the consequence of infrequent patterns, data input errors, or sensor problems. Eliminating them fixes the statistical distribution, improves trend clarity, and keeps models from being distorted by high but non-representative data.
 
 ## 4. Visualizations
 - Total: **10**  
