@@ -42,13 +42,53 @@
 
 **Description**
 
-This pairplot displays histograms for the distribution of each variable and scatterplots for pairwise relationships, comparing all numerical aspects against one another.
+  This pairplot displays histograms for the distribution of each variable and scatterplots for pairwise relationships, comparing all numerical aspects against one another.
+  
 <pre><img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/ad28d767-4ddf-4b36-ada9-9d8d79c7ab76" />
 </pre>
 
 **Insight:**
 
   Given how spread the scatterplots seem, it appears that most variable pairings do not have a strong linear relationship. This implies that factors like pH, TDS, temperature, and humidity might not be significantly influenced by one another.
+
+<h2 align="center">Missingness Plot: All Dataset Variables</h2>
+
+**Description:**
+
+  The dataset's missing values are displayed in this figure. Each column represents a variable, while blue regions reflect available data.
+  
+<pre><img width="523" height="282" alt="image" src="https://github.com/user-attachments/assets/8ad7c9ee-89b8-48c8-8267-f451b07646da" />
+</pre> 
+
+**Insight:**
+
+  The graph is entirely filled in blue, suggesting that the dataset has no missing values. This indicates that there is no need for imputation and the dataset is clean and prepared for analysis.
+
+<h2 align="center">Box Plot: Growth Days per Plant IDs</h2>
+
+**Description:**
+
+  With the help of medians, quartiles, and any outliers, this box plot illustrates the distribution of "Growth Days" for every plant ID.
+
+<pre><img width="585" height="341" alt="image" src="https://github.com/user-attachments/assets/3d91fed8-221d-4984-87aa-a7cb6336a6ae" />
+</pre>
+
+**Insight:**
+
+  The medians and ranges of the distributions for the various plant IDs are fairly comparable. This implies that there is little variation or outlier in the length of time that plants grow.
+
+<h2 align="center">Clustering: Temperature, Humidity, TDS, pH</h2>
+
+**Description:**
+
+  The results of applying a clustering algorithm (likely K-Means) to temperature and humidity are displayed in this scatterplot. A distinct cluster is represented by each color.
+
+<pre><img width="436" height="340" alt="image" src="https://github.com/user-attachments/assets/4c841656-be6f-47a1-ac47-9eb0dcae36d7" />
+</pre>
+
+**Insight:**
+
+  The medians and ranges of the distributions for the various plant IDs are fairly comparable. This implies that there is little variation or outlier in the length of time that plants grow.
 
 ## 5. Key Insights
 - (3–5 main findings from your data.)  
