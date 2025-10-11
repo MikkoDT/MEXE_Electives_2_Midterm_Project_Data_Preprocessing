@@ -34,9 +34,21 @@
   <<img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
 </pre>
 
-**Insights:** 
+**Insight:** 
   
   With the majority of humidity values dispersed equally over the range, the distribution seems to be quite symmetrical and homogeneous, suggesting that there are no notable peaks or skewness in the humidity levels.
+
+<h2 align="center">Pairplot: Temperature, Humidity, TDS, pH, Growth Days</h2>
+
+**Description**
+
+This pairplot displays histograms for the distribution of each variable and scatterplots for pairwise relationships, comparing all numerical aspects against one another.
+<pre><img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/ad28d767-4ddf-4b36-ada9-9d8d79c7ab76" />
+</pre>
+
+**Insight:**
+
+  Given how spread the scatterplots seem, it appears that most variable pairings do not have a strong linear relationship. This implies that factors like pH, TDS, temperature, and humidity might not be significantly influenced by one another.
 
 ## 5. Key Insights
 - (3–5 main findings from your data.)  
