@@ -10,8 +10,7 @@
   - Lettuce Growth Days Analysis
 
 ## 2. Project Overview
-- **Dataset Title:**
-  - Lettuce Growth Days Analysis
+- **Dataset Title:** Lettuce Growth Days Analysis
 - **Source (URL or reference):** [https://www.kaggle.com/datasets/cvronao/covid19-philippine-dataset](https://www.kaggle.com/datasets/jurijsruko/lettuce)
   
 - **License/Attribution:**  Apache 2.0
