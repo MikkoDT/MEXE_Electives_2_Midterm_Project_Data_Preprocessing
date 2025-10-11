@@ -137,15 +137,15 @@
 
 **Description:**
   
-  content
-
+ The line plot displays temperature trends over time for a number of plants, with the majority maintaining temperatures between 18 and 24°C and a small number (such as Plant IDs 15, 30, 45, and 60) maintaining higher temperatures between 30 and 33°C.
+ 
   <p align="center">
   <img width="1237" height="722" alt="Screenshot 2025-10-12 030713" src="https://github.com/user-attachments/assets/969b100e-dedc-41c3-9997-51280e813145" />
   </p>
 
 **Insight:** 
   
-  content
+  Some plants were exposed to different environmental circumstances or controlled setups, as shown by the variations.  Monitoring these fluctuations makes it easier to determine how particular temperature ranges impact plant performance over time.
   
 <h2 align="center">Clustering: Temperature, Humidity, TDS, pH</h2>
 
