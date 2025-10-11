@@ -26,20 +26,29 @@ The pair decided on integrating these preprocessing techniques:
 - *Split genres, actors and countries by '|' and strip whitespace.*
 
 ## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.
 
+<h3 align="center"> Bar Chart – Top 10 Genres by IMDb Rating, Rotten Tomatoes and Metacritic </h3>
+
+*Identifies which movie genres have the highest average IMDb ratings (50%), Rotten Tomatoes (30%) and Metacritic reviews (20%) among the Top 100 movies.*
 
 <img width="990" height="590" alt="image" src="https://github.com/user-attachments/assets/58ba22d2-1381-4257-8c6c-280e1d872586" /> <!-- Plot for Top 10 Genres -->
+
+<h3 align="center"> Scatter Plot - Performance of Actors in the top 100 based on their IMDb ratings,Rotten Tomatoes and Movie Count </h3>
+
+*Shows actors mentioned in the top 100 the rate of their performance based on the IMDb ratings and rotten tomatoes of the movie they are starred in* 
 
 <img width="1169" height="473" alt="image" src="https://github.com/user-attachments/assets/1f2c3e6d-6765-4fd5-9a8f-ebaf1939cbbc" /> <!-- Scatter plot -->
 
 <img width="1163" height="473" alt="image" src="https://github.com/user-attachments/assets/0bf039f8-57c8-4c2b-949c-43a018602b9c" /> <!-- Scatter Plot  -->
 
+<h3 align="center">Line Chart – Average Ratings Over Years</h3>
+
+*Tracks movie trends or box office growth over time*
 <img width="1101" height="454" alt="image" src="https://github.com/user-attachments/assets/fc1a4134-3dd2-4aae-8bd8-952cf89a7ff5" /> <!-- Line Plot  -->
 
 <img width="1099" height="436" alt="image" src="https://github.com/user-attachments/assets/69491bee-afb0-49cc-a5ab-e02567eb3519" /> <!-- Line Plot 2 -->
 <img width="1060" height="480" alt="image" src="https://github.com/user-attachments/assets/3181037a-7c87-47cc-92e4-7fa7b586a602" /> <!-- Line Plot 2.1 -->
+
 
 <img width="1188" height="590" alt="image" src="https://github.com/user-attachments/assets/d2efb57f-4fd6-49f8-8c8d-2dfc77d3bdb2" />  <!-- Stacked Bar Plot-->
 
