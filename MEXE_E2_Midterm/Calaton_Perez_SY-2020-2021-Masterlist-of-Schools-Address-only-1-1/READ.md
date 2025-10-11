@@ -64,8 +64,11 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 - Short description + insight for each plot.  
 
 ## 5. Key Insights
-- 3–5 main findings from your data.  
-
+- Most schools are concentrated in urbanized and densely populated regions such as NCR and Region IV-A.
+- Public schools dominate nationwide, but private schools are clustered in major cities.
+- Rural education access remains present but comparatively limited.
+- Data completeness varies—some fields like District and Subclassification are inconsistently reported.
+- Categorical data diversity supports cluster differentiation, as seen in PCA projections.
 ## 6. How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`
