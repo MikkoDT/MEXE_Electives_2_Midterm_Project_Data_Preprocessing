@@ -21,7 +21,7 @@ The pair decided on integrating these preprocessing techniques:
 - *Removes spaces and inconsistencies like " USA " vs "USA".*
 - *Convert columns that should be numeric and columns that should be text.*
 4. Handling Missing Values
-  - *Removing NaN values into 0*
+  - *Replacing NaN values into 0*
 5. One-Hot Encoding
 - *Split genres, actors and countries by '|' and strip whitespace.*
 
