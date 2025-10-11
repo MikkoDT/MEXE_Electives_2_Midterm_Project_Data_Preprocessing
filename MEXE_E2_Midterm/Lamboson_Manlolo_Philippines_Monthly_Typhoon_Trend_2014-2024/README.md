@@ -57,7 +57,9 @@ This scatter plot displays the relationship between months and the number of typ
 <p align="center">
 <img src="https://github.com/user-attachments/assets/3b125742-0b81-4174-b7e4-2efe929d819a" width="800">
 
+The plot clearly shows clustering around the mid-year months, suggesting that most typhoons occur between June and November.
 
+---
 
 
 
