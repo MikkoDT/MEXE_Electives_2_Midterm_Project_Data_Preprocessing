@@ -2,8 +2,8 @@
 - **Group Name:**  
 - Baldomero, Danielle Genly C.
 - Name 2
-**Assigned Theme: Entertainment**
-**Topic: Analysing Top 100 IMDb Movies till 2020**
+- **Assigned Theme: Entertainment**
+- **Topic: Analysing Top 100 IMDb Movies till 2020**
 
 ## 2. Project Overview
 - **Dataset Title: top_100_movies_full_best_effort**  
