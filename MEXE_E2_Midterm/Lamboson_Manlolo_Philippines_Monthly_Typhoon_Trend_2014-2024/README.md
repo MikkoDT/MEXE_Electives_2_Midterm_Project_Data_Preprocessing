@@ -127,9 +127,9 @@ This clustering visualization groups years based on their total typhoon counts u
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a1c4d3b0-1fc3-436c-b973-2e813ebb8433" width="800">
 
+The clusters show clear distinctions among years with low, moderate, and high typhoon activity — indicating that some periods were more active than others in terms of storm frequency.
 
-
-
+---
 
 
 
