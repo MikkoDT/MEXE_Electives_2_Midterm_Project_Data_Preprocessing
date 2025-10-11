@@ -3,7 +3,7 @@
 ## 1. Group Information
 - Group Name:
 
-   Weathering with sir Mikko
+   **Cloud 9**
 
 - Members:
 
