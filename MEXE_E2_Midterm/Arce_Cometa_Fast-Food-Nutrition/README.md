@@ -25,7 +25,15 @@
 ---
 
 ## 3. Preprocessing Summary
-<p>List preprocessing steps you applied.</p>
+<p> 1.Handling Missing Values:</p>
+* <p>Numeric : filled with median values.</p>
+* <p>Categorical : filled with most frequent values.</p>
+<p>2. Feature Engineering</p>
+* <p>Added Ratios:</p>
+  * <p>Protein/Calorie, Fat/Calorie, Carbs/Calorie</p>
+*<p>Shows nutrient density per calorie.</p>
+<p>3. Aggregation</p>
+* <p>Calculated mean/median nutrients per company.</p>
 
 ---
 
