@@ -14,7 +14,7 @@
 - **Source (URL or reference):** [https://www.kaggle.com/datasets/cvronao/covid19-philippine-dataset](https://www.kaggle.com/datasets/jurijsruko/lettuce)
   
 - **License/Attribution:**  Apache 2.0
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **Objective:** The dataset aims to investigate the environmental factors that affect lettuce plant growth rate over time, including temperature, humidity, TDS, and pH level. Analyzing trends and connections between growth days and environmental factors is its goal in order to maximize lettuce production.
 
 ## 3. Preprocessing Summary
    - Handling Missing Values 
