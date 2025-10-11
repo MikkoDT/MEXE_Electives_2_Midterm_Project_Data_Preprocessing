@@ -82,7 +82,7 @@
 
 **Description:**
   
-  content
+  Variables with low correlation coefficients, including temperature, humidity, pH, plant ID, tds value, and growth days, are shown in the heatmap.  Temperature and Plant_ID had the strongest inverse relationship (-0.67).
 
 <p align="center">
 <img width="798" height="684" alt="Screenshot 2025-10-12 030610" src="https://github.com/user-attachments/assets/87fd0e85-3e4e-42ab-a807-d94ea331d171" />
@@ -90,7 +90,7 @@
 
 **Insight:** 
   
-  content
+   Low direct linear relationships between the variables are shown by poor correlations.  Rather than being the result of causal effects, the negative correlation between plant ID and temperature may be due to variations in plant batches or environmental grouping.
   
 <h2 align="center">Missingness Plot: All Dataset Variables</h2>
 
