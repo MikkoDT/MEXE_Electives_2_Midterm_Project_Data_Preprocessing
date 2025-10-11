@@ -2,7 +2,7 @@
 
 ## 1. Group Information
 - **Group Name:**  
-  Engineering Graduate Salary Analysis  
+  Jhoneil Bacay
 - **Members:**  
   - Hernandez, Jhonas  
   - Ogayon, Neil John M.  
