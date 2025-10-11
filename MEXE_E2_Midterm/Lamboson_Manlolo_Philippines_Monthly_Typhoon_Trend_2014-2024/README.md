@@ -84,6 +84,33 @@ The correlation values show that month and typhoon count are somewhat related du
 ### Visualization 6: Missingness Plot
 This plot helps us identify if there are missing or incomplete data points in the dataset. By visualizing the presence of null values, we can determine whether the dataset is complete or needs cleaning before analysis.
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/289f6fed-1471-4aab-bbd4-4ad32564c265" width="800">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
