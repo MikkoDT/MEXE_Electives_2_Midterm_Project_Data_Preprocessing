@@ -3,7 +3,7 @@
 ## 1. Group Information
 - **Group Name:**  
 
-    **none**
+    ***none***
 
 - **Members:**  
 
