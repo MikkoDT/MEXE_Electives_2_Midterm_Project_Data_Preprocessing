@@ -30,7 +30,13 @@
 <img width="1101" height="454" alt="image" src="https://github.com/user-attachments/assets/fc1a4134-3dd2-4aae-8bd8-952cf89a7ff5" /> <!-- Line Plot  -->
 
 <img width="1099" height="436" alt="image" src="https://github.com/user-attachments/assets/69491bee-afb0-49cc-a5ab-e02567eb3519" /> <!-- Line Plot 2 -->
+<img width="1060" height="480" alt="image" src="https://github.com/user-attachments/assets/3181037a-7c87-47cc-92e4-7fa7b586a602" /> <!-- Line Plot 2.1 -->
 
+<img width="1188" height="590" alt="image" src="https://github.com/user-attachments/assets/d2efb57f-4fd6-49f8-8c8d-2dfc77d3bdb2" />  <!-- Stacked Bar Plot-->
+
+<img width="1105" height="440" alt="image" src="https://github.com/user-attachments/assets/3396329f-68e1-4598-bd3c-ccbf895c838e" /> <!-- Area Chart Plot-->
+
+<img width="1068" height="417" alt="image" src="https://github.com/user-attachments/assets/b52ae67c-d3f4-4999-8cf7-9518354a1e06" /> <!-- Area Chart Plot.1-->
 
 
 
