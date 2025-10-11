@@ -3,8 +3,8 @@
 ---
 
 ## 📰 1. Group Information
-- **Group Name:**  
-- **Members:**  
+- **✍️Group Name:**  
+- **👩🏻‍🎓👨🏻‍🎓Members:**  
 - **Assigned Theme:**
 - **Topic:**
 
