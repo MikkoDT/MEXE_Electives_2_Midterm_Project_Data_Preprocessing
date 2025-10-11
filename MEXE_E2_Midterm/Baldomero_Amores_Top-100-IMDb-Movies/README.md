@@ -86,5 +86,7 @@ The pair decided on integrating these preprocessing techniques:
 - 3–5 main findings from your data.  
 
 ## 6. How to Run
-- Open the notebook in Google Colab.  
+- Open the notebook in Google Colab.
 - Install dependencies from `requirements.txt`.
+- Run All cells
+- Upload Data Set: 'top_100_movies_full_best_effort.csv'
