@@ -10,11 +10,10 @@ A midterm project focusing on data cleaning, preprocessing, and visualization us
 - **Topic:** Data Visualization of Flood Prediction in NCR from 2026-2020
 
 ## 2️⃣ Project Overview
-- **Dataset Title:** `<Dataset Name>`
-- **Source:** `<URL or Reference>`
-- **License/Attribution:** `<Dataset License or Permission>`
+- **Dataset Title:** `Metro Manila Flood Prediction (2016–2020, Daily)`
+- **Source:** `[<URL or Reference>](https://www.kaggle.com/datasets/denvermagtibay/metro-manila-flood-prediction-20162020-daily)`
 - **Objective:**  
-  > *State your goal briefly (e.g., "To analyze how weather affects crop yield.")*
+  > *The objective of this project is to analyze the relationships between rainfall, water level, soil moisture, elevation, and flood occurrences from 2016 to 2020. Through systematic data preprocessing and visualization, the study aims to identify patterns and correlations that influence flooding events, evaluate the impact of rainfall and terrain on water accumulation, and provide data-driven insights that can support early warning systems and flood risk assessment.*
 
 ## 3️⃣ Preprocessing Summary
 List and describe all your preprocessing steps clearly.
