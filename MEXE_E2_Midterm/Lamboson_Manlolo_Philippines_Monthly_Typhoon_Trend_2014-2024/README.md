@@ -74,7 +74,8 @@ The scatter relationships indicate that typhoon counts vary seasonally but remai
 ### Visualization 5: Correlation Matrix of Numeric Variables
 This heatmap displays correlations among numeric variables such as year, month, and number of typhoons. It helps determine which variables are most related to one another.
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b83e5625-9eb3-4680-a886-e46678c4428d" width="800">
 
 
 
