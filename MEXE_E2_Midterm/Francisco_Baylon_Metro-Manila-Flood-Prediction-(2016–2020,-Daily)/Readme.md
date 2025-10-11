@@ -36,8 +36,19 @@ List your 10 required visualizations and include short insights for each.
 Use this structure to stay consistent:
 
 Summarization:
-| # | Plot Type | Description | Insight |
-|---|------------|--------------|----------|
+| # | Plot Type | Description |
+|---|------------|-------------|
+| 1 | **Histogram** | Distribution of Daily Rainfall (2016–2020) |
+| 2 | **KDE Plot** | Water Level Distribution Across All Locations |
+| 3 | **Scatter Plot** | Rainfall vs. Waterlevel (colored by FloodOccurrence) |
+| 4 | **Pairplot** | Rainfall, SoilMoisture, Waterlevel |
+| 5 | **Heatmap** | Correlation Between Rainfall, Waterlevel, SoilMoisture, Elevation, and FloodOccurrence |
+| 6 | **Missing Data Matrix/Heatmap** | Daily Records |
+| 7 | **Bar Plot** | FloodOccurrence Count by Location |
+| 8 | **Boxplot** | Rainfall Distribution by FloodOccurrence |
+| 9 | **Time Series Plot** | Daily Rainfall and FloodOccurrence (2016–2020) |
+| 10 | **PCA Plot** | Rainfall, SoilMoisture, Waterlevel, Elevation (colored by FloodOccurrence) |
+
 
 ## 5️⃣ Key Insights
 Summarize the 3–5 most important things you discovered from the data.
