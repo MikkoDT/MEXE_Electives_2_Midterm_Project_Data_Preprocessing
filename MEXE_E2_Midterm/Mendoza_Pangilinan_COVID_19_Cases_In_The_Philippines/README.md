@@ -13,13 +13,13 @@
   - Covid 19 Cases In The Philippines
 - **Source (URL or reference):** https://www.kaggle.com/datasets/cvronao/covid19-philippine-dataset
   
-- **License/Attribution:**Data files © Original Authors  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **License/Attribution:** Data files © Original Authors  
+- **Objective:** The objective of this analysis is to explore COVID-19 case trends in the Philippines by examining confirmed cases, deaths, and recoveries across regions and time. This aims to provide meaningful insights into the spread, impact, and progression of the pandemic within the country. 
 
 ## 3. Preprocessing Summary
-   -<p align="justify"> Data Cleaning - The dataset was checked for inconsistencies and unnecessary information. Duplicate entries and irrelevant records were removed to ensure that only valid COVID-19 case data were retained for analysis.
-   - Feature Selection – Only the most relevant columns such as date, location, confirmed cases, deaths, and recoveries were kept. This reduction eliminated unrelated variables and simplified the dataset for clearer insights. 
-   - Handling Missing Data – Missing or incomplete values were addressed by either filling them with appropriate defaults  or removing rows with insufficient data. This ensured accuracy and consistency throughout the dataset.
+  <p align="justify"> Data Cleaning - The dataset was checked for inconsistencies and unnecessary information. Duplicate entries and irrelevant records were removed to ensure that only valid COVID-19 case data were retained for analysis.
+   Feature Selection – Only the most relevant columns such as date, location, confirmed cases, deaths, and recoveries were kept. This reduction eliminated unrelated variables and simplified the dataset for clearer insights. 
+   Handling Missing Data – Missing or incomplete values were addressed by either filling them with appropriate defaults  or removing rows with insufficient data. This ensured accuracy and consistency throughout the dataset.
 </p>
 
 ## 4. Visualizations
@@ -31,7 +31,7 @@
 The dataset shows that most COVID-19 cases were concentrated in highly urbanized regions, particularly the National Capital Region (NCR). This indicates a strong link between population density and the spread of the virus.  
 
 2. **Mortality and Recovery Trends**  
-- While the number of deaths remained significantly lower than confirmed cases, recovery rates steadily improved over time. This suggests that healthcare response and patient management measures became more effective as the pandemic progressed.  
+ While the number of deaths remained significantly lower than confirmed cases, recovery rates steadily improved over time. This suggests that healthcare response and patient management measures became more effective as the pandemic progressed.  
 
 3. **Peak Case Periods**  
 A major spike in reported cases occurred during the mid-2021 Delta variant wave, marking the highest surge compared to previous months. This reflects the impact of more transmissible variants on case acceleration.  
