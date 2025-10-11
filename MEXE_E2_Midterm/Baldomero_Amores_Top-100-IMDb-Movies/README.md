@@ -12,7 +12,10 @@
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+- List preprocessing steps you applied.
+  
+  <img width="2045" height="1001" alt="image" src="https://github.com/user-attachments/assets/8e794a4f-1912-4b22-aba8-9431e0921e72" />
+
 
 ## 4. Visualizations
 - Total: **10**  
