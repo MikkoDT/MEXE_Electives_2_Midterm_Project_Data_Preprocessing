@@ -54,7 +54,6 @@
 
 **Description:**
   
-  Description:
   The scatter plot shows that growth days are evenly distributed at temperatures below 25°C but become more scattered and less frequent at higher temperatures. There is a visible decrease in data density as temperature increases.
 
 <p align="center">
@@ -111,15 +110,15 @@
 
 **Description:**
   
-  content
-
+ The number of records for each plant at pH values between 6.0 and 6.8 is shown in the bar chart.  The majority of plants have several entries for various pH values, indicating a range of observations for each plant.
+ 
   <p align="center">
   <img width="1723" height="410" alt="Screenshot 2025-10-12 030633" src="https://github.com/user-attachments/assets/14c22ab1-ca2c-40bb-8a33-d3b9a09174c8" />
   </p>
 
 **Insight:** 
-  
-  content
+
+  Consistent sampling and data gathering for every plant under various pH conditions is indicated by the balanced pattern.  This facilitates accurate pH effect analysis for the entire plant set.
   
 <h2 align="center">Box Plot: Growth Days per Plant IDs</h2>
 
