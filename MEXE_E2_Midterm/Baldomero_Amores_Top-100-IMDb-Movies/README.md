@@ -13,15 +13,23 @@
 - **Objective: To analyze the Top 100 IMDb movies with different visualizations or comparison plots and determine how each detailed information of a movie under the top 100 correlate to each other and what such information contributes to the movie.**
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.
+With the missing values presented below:
   
   <img width="2045" height="1001" alt="image" src="https://github.com/user-attachments/assets/8e794a4f-1912-4b22-aba8-9431e0921e72" /> <!-- MIssingness Plot -->
-
+The pair decided on integrating these preprocessing techniques:
+1. Standerizing Categorical and Numerical Data
+- *Removes spaces and inconsistencies like " USA " vs "USA".*
+- *Convert columns that should be numeric and columns that should be text.*
+4. Handling Missing Values
+  - *Removing NaN values into 0*
+5. One-Hot Encoding
+- *Split genres, actors and countries by '|' and strip whitespace.*
 
 ## 4. Visualizations
 - Total: **10**  
 - Short description + insight for each plot.
-  
+
+
 <img width="990" height="590" alt="image" src="https://github.com/user-attachments/assets/58ba22d2-1381-4257-8c6c-280e1d872586" /> <!-- Plot for Top 10 Genres -->
 
 <img width="1169" height="473" alt="image" src="https://github.com/user-attachments/assets/1f2c3e6d-6765-4fd5-9a8f-ebaf1939cbbc" /> <!-- Scatter plot -->
