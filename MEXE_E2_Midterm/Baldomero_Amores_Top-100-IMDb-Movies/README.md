@@ -80,7 +80,13 @@ The pair decided on integrating these preprocessing techniques:
 - The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
 
 
+<h3 align="center">  Cluster – Number of Movies Released per Year </h3>
+  
+*Creating a clean subset of movie numerical features for further pattern or group analysis.*
+<img width="1168" height="477" alt="image" src="https://github.com/user-attachments/assets/65efc425-c18f-444c-96fd-e79ab28be327" />
 
+#### Observation on analysing Area Chart:
+- The graph clusters: Cluster 0 - High Performers / Critically Acclaimed ; Cluster 1 - Commercial Hits / Box Office Leaders (but mid average ratings ; Cluster 2 - Average or Balanced Movies ; Cluster 3 - Low Performers / Underrated or Niche Films.
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
