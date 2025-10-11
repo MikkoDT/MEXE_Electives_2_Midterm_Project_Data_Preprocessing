@@ -61,34 +61,34 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 
 ## 4. Visualizations
 
-Bar Chart – Distribution of Schools per Region
+Bar Chart - Distribution of Schools per Region
 Shows how many schools exist in each region across the Philippines.
 
-Bar Chart – Urban vs Rural School Distribution
+Bar Chart - Urban vs Rural School Distribution
 Compares the number of schools located in urban and rural areas.
 
-Grouped Bar Chart – Sector (Public/Private) by Region
+Grouped Bar Chart - Sector (Public/Private) by Region
 Displays the distribution of public and private schools within each region.
 
-Grouped Bar Chart – Urban/Rural Classification in Top 10 Municipalities
+Grouped Bar Chart - Urban/Rural Classification in Top 10 Municipalities
 Highlights the top municipalities with the most schools, separated by urban and rural classification.
 
-Heatmap – Correlation Between Numerical Features
+Heatmap - Correlation Between Numerical Features
 Shows the correlation between available numerical features (e.g., school IDs or other numeric attributes).
 
-Missingness Plot – Missing Data per Column (Data Quality Check)
+Missingness Plot - Missing Data per Column (Data Quality Check)
 Visualizes missing data across all columns to assess data completeness.
 
-Bar Chart – Top 10 Divisions by Number of Schools
+Bar Chart - Top 10 Divisions by Number of Schools
 Highlights the divisions with the highest number of schools.
 
-Box Plot – School Distribution per Region by Urban/Rural Classification
+Box Plot - School Distribution per Region by Urban/Rural Classification
 Displays school distribution across regions, grouped by urban/rural classification (using index counts as a proxy).
 
-Line Plot – Trend of Schools by Region (Ranked)
+Line Plot - Trend of Schools by Region (Ranked)
 Illustrates the ranked trend of school counts across regions, showing relative differences.
 
-Scatter Plot (PCA) – Clustering of Schools by Sector
+Scatter Plot (PCA) - Clustering of Schools by Sector
 Shows a 2D projection of encoded categorical variables using PCA to visualize clustering patterns by sector.
 
 ## 5. Key Insights
