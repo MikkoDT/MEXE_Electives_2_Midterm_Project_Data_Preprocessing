@@ -3,10 +3,8 @@
 - **Members:**
   - Jhann-rey Naz
   - Beaver Freud Virrey
-- **Assigned Theme:**
-  - Business
-- **Topic:**
-  - Superstore Sales
+- **Assigned Theme:** Business
+- **Topic:** Superstore Sales
 
 ## 2. Project Overview
 - **Dataset Title:** Superstore Sales Dataset
@@ -27,7 +25,23 @@
 - Short description + insight for each plot.  
 
 ## 5. Key Insights
-- 3–5 main findings from your data.  
+
+**1. Sales Distribution Analysis**
+
+The histogram and KDE plot show that most sales are below ₱1,000, indicating a right-skewed distribution with frequent low-value transactions and few high-value ones. This means the store relies mainly on small, consistent sales, suggesting that increasing purchase volume or upselling low-cost items could boost overall revenue.
+
+**2. Category and Sub-Category Sales Trends**
+
+Across the product categories, Technology and Office Supplies generate higher profit margins compared to Furniture. While Furniture contributes to large sales, it often yields lower or inconsistent profit due to higher shipping and production costs. Among sub-categories, products like Phones, Accessories, and Binders are among the most profitable, implying strong market demand for office and tech-related items.
+
+**3. Regional Sales Behavior**
+
+Sales distribution across regions appears fairly even, but the South region shows greater variability in sales amounts. Office Supplies dominate in all regions, especially in the West, suggesting broad and stable customer demand.
+
+**4. Temporal Sales Trends**
+
+Sales fluctuate over time with clear peaks during specific months, pointing to seasonal patterns or promotional sales periods. Technology products often drive these spikes, highlighting their responsiveness to demand cycles.
+
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
