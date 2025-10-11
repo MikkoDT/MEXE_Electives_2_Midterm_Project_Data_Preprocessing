@@ -20,11 +20,11 @@ List and describe all your preprocessing steps clearly.
 
 | Step No. | Task | Description / Purpose |
 |-----------|------|------------------------|
-| 1 | Handle Missing Values | Replaced nulls using median imputation |
-| 2 | Remove Duplicates | Ensured unique entries |
-| 3 | Data Type Conversion | Converted columns to numeric types |
-| 4 | Outlier Treatment | Applied IQR filtering |
-| 5 | Normalization | Scaled data for analysis |
+| 1 | Handle Missing Values | Filled gaps in rainfall and water level data using interpolation |
+| 2 | Remove Duplicates | Ensured unique daily entries per location |
+| 3 | Data Type Conversion | Converted all numeric columns to float |
+| 4 | Outlier Detection | Removed extreme rainfall spikes using IQR |
+| 5 | Normalization | Scaled continuous variables for PCA |
 
 > 🧩 *Add or remove rows as needed.*
 
