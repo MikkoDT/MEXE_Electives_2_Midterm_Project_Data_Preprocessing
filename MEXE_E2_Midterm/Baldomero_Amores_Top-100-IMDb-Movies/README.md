@@ -77,7 +77,7 @@ The pair decided on integrating these preprocessing techniques:
 
 <img width="1068" height="417" alt="image" src="https://github.com/user-attachments/assets/b52ae67c-d3f4-4999-8cf7-9518354a1e06" /> <!-- Area Chart Plot.1-->
 #### Observation on analysing Area Chart:
--The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
+- The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
 
 
 
