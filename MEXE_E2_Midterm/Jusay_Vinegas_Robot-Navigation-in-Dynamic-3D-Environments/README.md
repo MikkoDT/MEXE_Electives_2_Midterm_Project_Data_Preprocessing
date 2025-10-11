@@ -1,6 +1,6 @@
-# 🦾Jusay_Vinegas_Robot-Navigation-in-Dynamic-3D-Environments
+# 🦾 Jusay_Vinegas_Robot-Navigation-in-Dynamic-3D-Environments
 
-## 📰1. Group Information
+## 📰 1. Group Information
 - **Group Name:**  
 - **Members:**  
 - **Assigned Theme:**
