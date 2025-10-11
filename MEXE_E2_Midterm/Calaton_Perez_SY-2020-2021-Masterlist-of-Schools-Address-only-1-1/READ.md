@@ -3,16 +3,16 @@
 Each group must include a `README.md` file inside their folder. Use this format:
 
 ## 1. Group Information
-- **Group Name:**  
-- **Members:**  
-- **Assigned Theme:**
-- **Topic:**
+- **Group Name:**
+- **Members:**  Calaton and Perez
+- **Assigned Theme:** School
+- **Topic:** SY-2020-2021-Masterlist-of-Schools-Address-only-1-1
 
 ## 2. Project Overview
-- **Dataset Title:**  
-- **Source (URL or reference):**  
-- **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **Dataset Title:**   SY-2020-2021-Masterlist-of-Schools-Address-only-1-1
+- **Source (URL or reference):**  https://www.kaggle.com/datasets/bwandowando/deped-philippine-school-masterlist-2020-21
+- **License/Attribution:**  CC0: Public Domain
+- **Objective:** To analyze and visualize the distribution, classification, and characteristics of Schools across different regions, divisions, and municipalities in the Philippines. This project aims to uncover patterns in location types, sector classification, and regional educational presence  
 
 ## 3. Preprocessing Summary
 - List preprocessing steps you applied.  
