@@ -4,20 +4,20 @@
 
 ---
 
-## 1️⃣ Group Information
-**👥 Group Name:**  
+## 1 Group Information
+**Group Name:**  
 *—*  
 
-**👩‍💻 Members:**
+**Members:**
 - De Castro, Rod Andrei N.  
 - Oxillo, Ivan Russ D.  
 
-**🎯 Assigned Theme:** Business  
-**📘 Topic:** Adidas US Sale
+**Assigned Theme:** Business  
+**Topic:** Adidas US Sale
 
 ---
 
-## 2️⃣ Project Overview
+## 2  Project Overview
 **📊 Dataset Title:** *Adidas US Sale*  
 **🔗 Source:** [[Kaggle Dataset](https://www.kaggle.com/datasets/mexwell/global-shark-attack)](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset)  
 **📄 License / Attribution:** “Other (specified in description)” as listed by Kaggle.com
@@ -27,7 +27,7 @@ To analyze historical sales performance to identify key trends, measure product 
 
 ---
 
-## 3️⃣ Preprocessing Summary
+## 3 Preprocessing Summary
 Preprocessing Summary
 
 - Handling Missing Values: Although the initial check showed no missing values, the code included steps to handle potential missing data by filling numerical columns with the median and categorical columns with the mode. This ensures robustness in case missing values appear in future iterations of the dataset.
@@ -37,7 +37,7 @@ Preprocessing Summary
 - Data Transformation: The 'Total Sales' column was cleaned by removing '$' and ',' characters and converting it to a float type. It was then discretized into 5 bins to create a new categorical feature, 'Total_Sales_Bin'. The 'Operating Profit', 'Price per Unit', and 'Units Sold' columns were also cleaned and converted to float types for numerical analysis and visualization. The 'Invoice Date' column was converted to datetime objects and set as the index for time series analysis.
 ---
 
-## 4️⃣ Visualizations
+## 4 Visualizations
 
 **Visualization 1:**
 <h3 align="center">Plot a histogram for the distribution of 'Total Sales'
@@ -123,13 +123,13 @@ Insight: The PCA scatter plot shows some degree of separation and clustering amo
 
 ---
 
-## 5️⃣ Key Insights
+## 5️ Key Insights
 **💡 Major Findings:**
 1. blah blah blah
 
 ---
 
-## 6️⃣ How to Run
+## 6️ How to Run
 **▶️ Instructions:**
 1. Open the notebook in **Google Colab**.  
 2. Upload the dataset (or connect via Kaggle API).  
