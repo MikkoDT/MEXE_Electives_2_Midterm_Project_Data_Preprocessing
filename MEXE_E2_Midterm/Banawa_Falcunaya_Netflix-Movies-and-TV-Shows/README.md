@@ -53,7 +53,7 @@ The number of Netflix titles surged in the 2010s, showing rapid content growth d
 A kernel density plot visualizing the distribution of movie durations.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/215388c8-8f4b-4d8f-b123-c4b73ac22b9e" width="800">
 
 Most Netflix movies tend to run between 90 and 120 minutes, indicating a focus on standard-length films appealing to broad audiences.
 
@@ -63,7 +63,7 @@ Most Netflix movies tend to run between 90 and 120 minutes, indicating a focus o
 Displays the relationship between a title’s release year and its duration, separated by content type.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/27a41dfa-48f7-4850-99eb-4bd85112b0ed" width="800">
 
 Older titles often have longer durations, while modern releases (especially shows) tend to be shorter and more concise.
 
@@ -73,7 +73,7 @@ Older titles often have longer durations, while modern releases (especially show
 Shows pairwise relationships between numeric variables for both Movies and TV Shows.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/6f91d92c-7dfa-4a9e-a5e1-023619f72126" width="800">
 
 There’s a clustering effect suggesting consistent production durations for each content type, with TV shows added more recently.
 
@@ -83,7 +83,7 @@ There’s a clustering effect suggesting consistent production durations for eac
 A heatmap showing correlations between numerical attributes like release year, duration, and seasons.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/e6d8d6c0-090d-47c5-965f-2d412d4a773a" width="800">
 
 Duration correlates weakly with release year, indicating Netflix offers both short and long content across all eras.
 
@@ -93,7 +93,7 @@ Duration correlates weakly with release year, indicating Netflix offers both sho
 Visualizes missing values in the dataset.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/d621be41-28f6-4ad4-9cf7-3d0ca094f2ef" width="800">
 
 Some metadata fields (like director or cast) have significant missing data, which can impact deeper trend analysis.
 
@@ -103,7 +103,7 @@ Some metadata fields (like director or cast) have significant missing data, whic
 Compares the total number of Movies and TV Shows on Netflix.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/f6ba507e-f26e-406a-99bc-3a77117c7710" width="800">
 
 Movies dominate the catalog, though TV shows are steadily increasing in share.
 
@@ -113,7 +113,7 @@ Movies dominate the catalog, though TV shows are steadily increasing in share.
 Displays how durations differ between Movies and TV Shows.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/b820a1b1-03ce-47a4-aad5-814369361da8" width="800">
 
 Movies have fixed durations while TV shows cluster around shorter per-episode lengths.
 
@@ -123,7 +123,7 @@ Movies have fixed durations while TV shows cluster around shorter per-episode le
 Shows how many titles were added each year to the Netflix library.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/e2637d06-291c-4541-8450-7e33b80878a7" width="800">
 
 There’s a sharp increase in content additions from 2015 to 2019, highlighting Netflix’s expansion phase.
 
@@ -133,7 +133,7 @@ There’s a sharp increase in content additions from 2015 to 2019, highlighting 
 Visualizes how genres are distributed between Movies and TV Shows.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+<img src="https://github.com/user-attachments/assets/4180a082-facb-4bfc-8718-0de5a1543c3f" width="800">
 
 Genres like “Drama” and “Comedy” dominate both types, but “Documentaries” and “Reality TV” appear mostly under shows.
 
