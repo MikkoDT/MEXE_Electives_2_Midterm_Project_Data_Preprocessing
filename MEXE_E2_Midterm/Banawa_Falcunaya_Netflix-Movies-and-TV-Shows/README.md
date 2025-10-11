@@ -32,7 +32,10 @@
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+The preprocessing techniques that were used are:
+- Data Cleaning
+- Handling Missing Values
+- Outlier Handling  
 
 ## 4. Visualizations
 
@@ -56,6 +59,15 @@ Most Netflix movies tend to run between 90 and 120 minutes, indicating a focus o
 
 ---
 
+### Visualization 3: Scatter Plot of Release Year vs Duration by Type
+Displays the relationship between a title’s release year and its duration, separated by content type.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+Older titles often have longer durations, while modern releases (especially shows) tend to be shorter and more concise.
+
+---
 
 
 
