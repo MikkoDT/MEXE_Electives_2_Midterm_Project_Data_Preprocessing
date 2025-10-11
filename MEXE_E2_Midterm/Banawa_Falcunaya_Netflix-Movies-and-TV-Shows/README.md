@@ -79,12 +79,65 @@ There’s a clustering effect suggesting consistent production durations for eac
 
 ----
 
+### Visualization 5: Correlation Matrix: Netflix Numeric Features
+A heatmap showing correlations between numerical attributes like release year, duration, and seasons.
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
 
+Duration correlates weakly with release year, indicating Netflix offers both short and long content across all eras.
 
+----
 
+### Visualization 6: Missing Data Overview
+Visualizes missing values in the dataset.
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
 
+Some metadata fields (like director or cast) have significant missing data, which can impact deeper trend analysis.
+
+----
+
+### Visualization 7: Count of Movies vs TV Shows
+Compares the total number of Movies and TV Shows on Netflix.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+Movies dominate the catalog, though TV shows are steadily increasing in share.
+
+----
+
+### Visualization 8: Duration Distribution by Type
+Displays how durations differ between Movies and TV Shows.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+Movies have fixed durations while TV shows cluster around shorter per-episode lengths.
+
+----
+
+### Visualization 9: Titles Added to Netflix per Year
+Shows how many titles were added each year to the Netflix library.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+There’s a sharp increase in content additions from 2015 to 2019, highlighting Netflix’s expansion phase.
+
+----
+
+### Visualization 10: Genre vs Type Heatmap
+Visualizes how genres are distributed between Movies and TV Shows.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+Genres like “Drama” and “Comedy” dominate both types, but “Documentaries” and “Reality TV” appear mostly under shows.
+
+----
 
 
 
