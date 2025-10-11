@@ -36,6 +36,20 @@
 
 ## 4. Visualizations
 
+### Visualization 1: Histogram Distribution of Netflix Titles by Release Dates
+This plot shows how many titles were released each year, categorized by type (Movies or TV Shows).
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0" width="800">
+
+The number of Netflix titles surged in the 2010s, showing rapid content growth during that decade.
+
+---
+
+
+
+
+
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
