@@ -24,7 +24,7 @@ To analyze the Philippines’ monthly typhoon data from 2014 to 2024 and reveal 
 </p>
 
 ## 3. Preprocessing Summary
-The preprocessing techniques that was use are:
+The preprocessing techniques that were used are:
 1. Data Cleaning
 2. Data Transformation
 3. Data Reduction
