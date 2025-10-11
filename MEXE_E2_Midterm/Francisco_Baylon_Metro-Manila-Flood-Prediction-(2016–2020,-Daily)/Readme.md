@@ -37,16 +37,6 @@ Use this structure to stay consistent:
 
 | # | Plot Type | Description | Insight |
 |---|------------|--------------|----------|
-| 1 | Histogram | Distribution of ages | Most users are aged 20–25 |
-| 2 | KDE Plot | Income density | Right-skewed distribution |
-| 3 | Scatter Plot | Age vs Spending | Positive relationship |
-| 4 | Pairplot | Correlation overview | Spending & income are linked |
-| 5 | Heatmap | Correlation Matrix | Highlights main relationships |
-| 6 | Missingness Plot | Data completeness | Minimal missing data |
-| 7 | Bar Chart | Category counts | Category A is most common |
-| 8 | Box Plot | Outliers per category | Detected several outliers |
-| 9 | Line Plot | Time series trend | Increasing sales trend |
-| 10 | PCA Plot | Dimensionality reduction | Two clusters visible |
 
 > 🖼️ *Optional: Add image links of your visualizations under each plot if you want.*
 > ```markdown
