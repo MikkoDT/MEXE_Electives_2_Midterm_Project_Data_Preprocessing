@@ -7,7 +7,7 @@ A midterm project focusing on data cleaning, preprocessing, and visualization us
 - **Members:** Francisco, Franz Deo G. and Aron James M. Baylon
 
 - **Assigned Theme:** Weather Data
-- **Topic:** Data Visualization of Flood Prediction in NCR from 2026-2020
+- **Topic:** Data Visualization of Flood Prediction in NCR from 2016-2020
 
 ## 2️⃣ Project Overview
 - **Dataset Title:** `Metro Manila Flood Prediction (2016–2020, Daily)`
