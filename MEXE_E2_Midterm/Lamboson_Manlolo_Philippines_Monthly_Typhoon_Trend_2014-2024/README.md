@@ -43,3 +43,8 @@ The distribution indicates that most years experience a moderate number of typho
 
 ### Visualization 2: KDE Plot of Monthly Typhoon Frequency
 This Kernel Density Estimate (KDE) plot highlights the distribution of monthly typhoon occurrences. It helps identify months with the highest likelihood of typhoon activity.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/49824b4d-b3fd-4852-89a2-7da8d610f412" width="800">
+
+
