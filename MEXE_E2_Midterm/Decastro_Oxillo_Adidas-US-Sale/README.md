@@ -20,7 +20,7 @@
 ## 2  Project Overview
 **📊 Dataset Title:** *Adidas US Sale*  
 **🔗 Source:** [[Kaggle Dataset](https://www.kaggle.com/datasets/mexwell/global-shark-attack)](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset)  
-**📄 License / Attribution:** “Other (specified in description)” as listed by Kaggle.com
+**📄 License / Attribution:** CC0: Public Domain / The dataset was uploaded by Heemali Chaudhari.
 
 **🎯 Objective:**  
 To analyze historical sales performance to identify key trends, measure product and regional performance, and derive actionable insights for inventory and marketing optimization.
