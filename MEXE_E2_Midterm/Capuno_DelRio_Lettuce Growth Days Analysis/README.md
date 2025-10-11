@@ -54,7 +54,8 @@
 
 **Description:**
   
-  content
+  Description:
+  The scatter plot shows that growth days are evenly distributed at temperatures below 25°C but become more scattered and less frequent at higher temperatures. There is a visible decrease in data density as temperature increases.
 
 <p align="center">
 <img width="711" height="577" alt="Screenshot 2025-10-12 030544" src="https://github.com/user-attachments/assets/78338626-3d34-4df1-839e-ac8f28dd7a88" />
@@ -62,7 +63,7 @@
 
 **Insight:** 
   
-  content
+  According to this pattern, the number of plants exposed to high temperatures decreased, and the duration of their growth grew less predictable. Higher temperatures have the potential to cause instability or stress, which could impact the steady growth of plants.
   
 <h2 align="center">Pairplot: Temperature, Humidity, TDS, pH, Growth Days</h2>
 
