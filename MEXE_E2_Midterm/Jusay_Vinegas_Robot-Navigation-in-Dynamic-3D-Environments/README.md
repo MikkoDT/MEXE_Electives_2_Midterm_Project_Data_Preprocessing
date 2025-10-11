@@ -30,13 +30,14 @@
 Transformed raw coordinates (start and destination positions) into meaningful metrics like Shortest Possible Path and Pathfinding Efficiency (%) to better assess navigation performance.
 
 - Outlier Removal:
-Removed invalid cases where the actual Path Length is shorter than the Shortest Possible Path, ensuring geometric consistency and reliable performance data.
+Path Length (m) represents the actual distance traveled by the robot during navigation, while the Shortest Possible Path indicates the ideal minimum distance between the start and destination points. Unrealistic cases where the actual path length is shorter than the shortest possible path are considered invalid, as they violate geometric constraints. These entries are removed to ensure the dataset accurately reflects real robot movement and reliable pathfinding performance
+
 
 - Data Normalization:
 Scaled all numerical features (coordinates, distances, counts, timings) to a common range for balanced model input and fair comparison.
 
 - Encoding:
-Applied one-hot encoding to categorical variables such as Pathfinding Algorithm and Pathfinding Success for model compatibility.  
+Applied one-hot encoding to categorical variables such as Pathfinding Algorithm and Pathfinding Success.
 
 ---
 
