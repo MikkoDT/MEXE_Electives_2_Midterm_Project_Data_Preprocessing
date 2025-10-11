@@ -19,7 +19,12 @@
 
 ## 4. Visualizations
 - Total: **10**  
-- Short description + insight for each plot.  
+- Short description + insight for each plot.
+  
+<img width="990" height="590" alt="image" src="https://github.com/user-attachments/assets/58ba22d2-1381-4257-8c6c-280e1d872586" />
+
+
+
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
