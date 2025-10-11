@@ -49,8 +49,15 @@ The pair decided on integrating these preprocessing techniques:
 <img width="1099" height="436" alt="image" src="https://github.com/user-attachments/assets/69491bee-afb0-49cc-a5ab-e02567eb3519" /> <!-- Line Plot 2 -->
 <img width="1060" height="480" alt="image" src="https://github.com/user-attachments/assets/3181037a-7c87-47cc-92e4-7fa7b586a602" /> <!-- Line Plot 2.1 -->
 
+<h3 align="center"> Stacked Bar Chart – Movies per Country by Decade </h3>
+  
+*Compares the number of movies produced by each country over different decades, highlighting regional trends in film production.*
 
 <img width="1188" height="590" alt="image" src="https://github.com/user-attachments/assets/d2efb57f-4fd6-49f8-8c8d-2dfc77d3bdb2" />  <!-- Stacked Bar Plot-->
+
+<h3 align="center"> Area Chart – Number of Movies Released per Year </h3>
+  
+*Shows the trend of how many top-rated movies were released over time, reflecting the growth or decline of the film industry.*
 
 <img width="1105" height="440" alt="image" src="https://github.com/user-attachments/assets/3396329f-68e1-4598-bd3c-ccbf895c838e" /> <!-- Area Chart Plot-->
 
