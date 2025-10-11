@@ -30,7 +30,7 @@ Kernel Density Estimate (KDE) plot visualizes the distribution of humidity value
 <pre>
   <<img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
 </pre>
-
+With the majority of humidity values dispersed equally over the range, the distribution seems to be quite symmetrical and homogeneous, suggesting that there are no notable peaks or skewness in the humidity levels.
 
 ## 5. Key Insights
 - (3–5 main findings from your data.)  
