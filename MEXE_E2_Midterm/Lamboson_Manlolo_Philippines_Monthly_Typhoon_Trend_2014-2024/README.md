@@ -1,7 +1,9 @@
 # Lamboson_Manlolo_Philippines Monthly Typhoon Trend (2014-2024)
 
 ## 1. Group Information
-- Group Name: Weathering with sir Mikko
+- Group Name:
+
+   Weathering with sir Mikko
 
 - Members:
 
