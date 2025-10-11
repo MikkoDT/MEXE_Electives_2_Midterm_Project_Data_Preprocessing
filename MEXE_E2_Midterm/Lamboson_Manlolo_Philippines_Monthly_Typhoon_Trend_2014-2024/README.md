@@ -124,7 +124,8 @@ The plot shows fluctuations in typhoon activity, with 2020 and 2024 experiencing
 ### Visualization 10: Clustering of Years by Typhoon Trends
 This clustering visualization groups years based on their total typhoon counts using K-Means. It helps us identify patterns, such as which years had similar levels of typhoon activity (low, moderate, or high).
 
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a1c4d3b0-1fc3-436c-b973-2e813ebb8433" width="800">
 
 
 
