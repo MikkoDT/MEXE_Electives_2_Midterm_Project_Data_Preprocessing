@@ -10,7 +10,7 @@
 - **Source: [Kaggle](https://www.kaggle.com/datasets/shayanzk/imdb-top-100-movies-dataset-2025-edition)**  
 - **License/Attribution: This data set has Attribution 4.0 International wherein users are free to: Share by copying and redistribute the material in any medium or format for any purpose, even commercially. Adapt wherein user is able to remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as user follows the license terms.**
   
-- **Objective: To analyze the Top 100 IMDb movies with different visualizations or comparison plots and determine how each detailed information of a movie under the top 100 correlate to each other and what such information contributes to the movie.**
+- **Objective: To analyze the Top 100 IMDb movies with different visualizations or comparison plots and determine how each detailed information of a movie under the top 100 correlate to each other and what such information contributes to the movie and how people react to the movie through their ratings.**
 
 ## 3. Preprocessing Summary
 With the missing values presented below:
