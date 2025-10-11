@@ -4,7 +4,7 @@ Each group must include a `README.md` file inside their folder. Use this format:
 
 ## 1. Group Information
 - **Group Name:**
-- **Members:**  Calaton and Perez
+- **Members:**  Marco Calaton and Megildo B. Perez
 - **Assigned Theme:** School
 - **Topic:** SY-2020-2021-Masterlist-of-Schools-Address-only-1-1
 
