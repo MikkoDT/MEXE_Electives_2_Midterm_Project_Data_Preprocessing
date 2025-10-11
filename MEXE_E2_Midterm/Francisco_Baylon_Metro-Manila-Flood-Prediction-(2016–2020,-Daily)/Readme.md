@@ -35,14 +35,9 @@ List and describe all your preprocessing steps clearly.
 List your 10 required visualizations and include short insights for each.  
 Use this structure to stay consistent:
 
+Summarization:
 | # | Plot Type | Description | Insight |
 |---|------------|--------------|----------|
-
-> 🖼️ *Optional: Add image links of your visualizations under each plot if you want.*
-> ```markdown
-
-![Histogram Example](images/histogram.png)
----
 
 ## 5️⃣ Key Insights
 Summarize the 3–5 most important things you discovered from the data.
