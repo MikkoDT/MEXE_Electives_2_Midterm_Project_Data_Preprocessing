@@ -77,6 +77,9 @@ This heatmap displays correlations among numeric variables such as year, month, 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/b83e5625-9eb3-4680-a886-e46678c4428d" width="800">
 
+The correlation values show that month and typhoon count are somewhat related due to seasonality, while year has a weaker correlation, suggesting no clear long-term increase or decrease.
+
+---
 
 
 
