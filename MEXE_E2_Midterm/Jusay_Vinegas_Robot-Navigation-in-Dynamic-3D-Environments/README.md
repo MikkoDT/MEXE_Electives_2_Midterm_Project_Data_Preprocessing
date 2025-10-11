@@ -7,8 +7,8 @@
 
   
 - **✊Members:**
-- 👨🏻‍🎓: Jhun Kenji Jusay
-- 👩🏻‍🎓: Dianne Mae Q. Vinegas
+👨🏻‍🎓: Jhun Kenji Jusay
+👩🏻‍🎓: Dianne Mae Q. Vinegas
 
   
 - **Assigned Theme:**
