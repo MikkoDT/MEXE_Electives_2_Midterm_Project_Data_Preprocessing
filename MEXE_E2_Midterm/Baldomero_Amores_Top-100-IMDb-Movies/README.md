@@ -17,7 +17,7 @@ With the missing values presented below:
   
   <img width="2045" height="1001" alt="image" src="https://github.com/user-attachments/assets/8e794a4f-1912-4b22-aba8-9431e0921e72" /> <!-- MIssingness Plot -->
 The pair decided on integrating these preprocessing techniques:
-1. Standerizing Categorical and Numerical Data
+1. Standardizing Categorical and Numerical Data
 - *Removes spaces and inconsistencies like " USA " vs "USA".*
 - *Convert columns that should be numeric and columns that should be text.*
 4. Handling Missing Values
