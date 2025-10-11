@@ -47,4 +47,4 @@ This Kernel Density Estimate (KDE) plot highlights the distribution of monthly t
 <p align="center">
 <img src="https://github.com/user-attachments/assets/49824b4d-b3fd-4852-89a2-7da8d610f412" width="800">
 
-
+The density curve shows that typhoon frequency increases during mid to late months of the year, aligning with the wet season (around July to October).
