@@ -5,12 +5,12 @@
 ## 📰 1. Group Information
 - **✍️Group Name:**
 
-- 
+  
 - **✊Members:**
 - 👨🏻‍🎓: Jhun Kenji Jusay
-
-- 
 - 👩🏻‍🎓: Dianne Mae Q. Vinegas
+
+  
 - **Assigned Theme:**
 - **Topic:**
 
