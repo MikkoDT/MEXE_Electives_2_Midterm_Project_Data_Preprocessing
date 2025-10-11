@@ -3,7 +3,7 @@
 ---
 
 ## 📰 1. Group Information
-- **✍️Group Name:**
+- **✍️Group Name:N**
 
   
 - **✊Members:**
@@ -12,7 +12,7 @@
 
   
 - **🤖Assigned Theme:Robotics**
-- **🦿Topic:Robot Navigation in Dynamic 3D Envirnments**
+- **🦿Topic:Robot Dynamic**
 
 --- 
 
