@@ -22,7 +22,8 @@ The pair decided on integrating these preprocessing techniques:
 - *Convert columns that should be numeric and columns that should be text.*
 4. Handling Missing Values
   - *Replacing NaN values into 0*
-5. One-Hot Encoding
+5. Imputation 
+6. One-Hot Encoding
 - *Split genres, actors and countries by '|' and strip whitespace.*
 
 ## 4. Visualizations
