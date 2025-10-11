@@ -49,6 +49,11 @@ The pair decided on integrating these preprocessing techniques:
 <img width="1099" height="436" alt="image" src="https://github.com/user-attachments/assets/69491bee-afb0-49cc-a5ab-e02567eb3519" /> <!-- Line Plot 2 -->
 <img width="1060" height="480" alt="image" src="https://github.com/user-attachments/assets/3181037a-7c87-47cc-92e4-7fa7b586a602" /> <!-- Line Plot 2.1 -->
 
+#### Observation on analysing Line Plot:
+- Across nearly a century of film production, the average combined ratings mostly stayed between 7.5 and 9.0, showing that overall movie quality has remained strong and stable throughout the years and the sudden dips might correspond to historical or industrial disruptions, such as the effects of World War II or shifts in cinematic styles and audience expectations during the 1980s.
+
+- The data where Box Office is focused, shows a noticeable surge in box office earnings starting around the 1970s, which continues to fluctuate at much higher levels compared to earlier decades. This rise likely reflects the commercialization of cinema, improvements in global distribution, and the rise of blockbuster filmmaking
+
 <h3 align="center"> Stacked Bar Chart – Movies per Country by Decade </h3>
   
 *Compares the number of movies produced by each country over different decades, highlighting regional trends in film production.*
