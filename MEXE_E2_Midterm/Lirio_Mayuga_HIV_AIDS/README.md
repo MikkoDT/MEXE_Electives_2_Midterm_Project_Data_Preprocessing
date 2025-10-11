@@ -1,10 +1,11 @@
-Group Information
-Group Name:SAH
-Members:
-*Zyrus A. Lirio
-*Kiert Mayuga
-Assigned Theme: Illness
-Topic: HIV/AIDS
+---
+##Group Information
+**Group Name:** SAH
+**Members:**
+- Zyrus A. Lirio
+- Kiert Mayuga
+**Assigned Theme:** Illness
+**Topic:** HIV/AIDS
 
 ---
 2. Project Overview
