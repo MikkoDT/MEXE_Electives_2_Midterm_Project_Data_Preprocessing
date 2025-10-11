@@ -1,0 +1,26 @@
+
+# ==========================================
+# CORE DATA ANALYSIS LIBRARIES
+# ==========================================
+pandas
+numpy
+tqdm
+
+# ==========================================
+# DATA VISUALIZATION LIBRARIES
+# ==========================================
+matplotlib
+seaborn
+plotly
+calmap
+missingno
+
+# ==========================================
+# MACHINE LEARNING / PREPROCESSING
+# ==========================================
+scikit-learn
+
+# ==========================================
+# DEVELOPMENT ENVIRONMENT
+# ==========================================
+jupyterlab
