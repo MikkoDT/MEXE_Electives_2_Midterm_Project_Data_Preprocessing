@@ -1,5 +1,5 @@
 ## 1. Group Information
-- **Group Name:**  
+- **Group Name: Young Stunna**  
 - Baldomero, Danielle Genly C.
 - Name 2
 - **Assigned Theme: Entertainment**
@@ -8,8 +8,9 @@
 ## 2. Project Overview
 - **Dataset Title: top_100_movies_full_best_effort**  
 - **Source: [Kaggle](https://www.kaggle.com/datasets/shayanzk/imdb-top-100-movies-dataset-2025-edition)**  
-- **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **License/Attribution: This data set has Attribution 4.0 International wherein users are free to: Share by copying and redistribute the material in any medium or format for any purpose, even commercially. Adapt wherein user is able to remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as user follows the license terms.**
+- 
+- **Objective: To analyze the Top 100 IMDb movies with different visualizations or comparison plots and determine how each detailed information of a movie under the top 100 correlate to each other and what such information contributes to the movie.  **
 
 ## 3. Preprocessing Summary
 - List preprocessing steps you applied.
