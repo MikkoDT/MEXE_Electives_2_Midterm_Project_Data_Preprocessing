@@ -1,5 +1,6 @@
 ## 1. Group Information
-- **Group Name:**  
+- **Group Name:**
+- Plant and Friends
 - **Members:**
   - de Gracia, Terrance Mae
   - Pasicaran, John Marlowe
