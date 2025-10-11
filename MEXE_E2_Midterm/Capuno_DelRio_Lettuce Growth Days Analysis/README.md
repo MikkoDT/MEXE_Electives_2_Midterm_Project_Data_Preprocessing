@@ -25,7 +25,7 @@
 
 **Description:**
   
-  content
+  Two separate temperature groups can be seen in the histogram: one around 18–25°C and another around 29–33°C.  This shows that temperature measurements were taken in two distinct settings or environmental situations.
   
   <p align="center"> 
   <img width="876" height="597" alt="Screenshot 2025-10-12 030520" src="https://github.com/user-attachments/assets/810c04e3-7b6b-400c-a5ef-bcbd445eb837"/>
@@ -33,8 +33,7 @@
 
 **Insight:** 
   
- content
-
+ The dataset could indicate two distinct growth settings or time periods, according to the dual pattern.  Understanding possible environmental division in the experiment is made easier by identifying these groups.
 
 <h2 align="center">KDE Plot: Humidity</h2>
 
