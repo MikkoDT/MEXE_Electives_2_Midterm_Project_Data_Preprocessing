@@ -15,7 +15,49 @@ Each group must include a `README.md` file inside their folder. Use this format:
 - **Objective:** To analyze and visualize the distribution, classification, and characteristics of Schools across different regions, divisions, and municipalities in the Philippines. This project aims to uncover patterns in location types, sector classification, and regional educational presence  
 
 ## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+#### **Handling Missing Values**
+
+###### To ensure data consistency, missing entries in key columns are replaced using appropriate strategies:
+
+- Street Address → replaced with "missing"
+
+- Barangay → replaced with "missing"
+
+- Other categorical columns (Region, Division, District, Municipality, Legislative District, Sector, Urban/Rural,
+School Subclassification, Modified Curricural Offering Classification) → replaced with "missing"
+
+##### This process ensures no null values remain in the dataset, allowing smoother encoding and analysis later on.
+
+### **Feature Encoding**
+
+##### Categorical features are transformed into numerical form to make them compatible with machine learning models.
+
+- Columns to encode:
+Region, Division, District, Municipality, Legislative District, Barangay, Sector, Urban/Rural,
+School Subclassification, and Modified Curricural Offering Classification
+
+- Encoding Method:
+Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represent each category as a binary vector.
+
+### **Data Cleaning and Standardization**
+
+- Textual Features (School Name, Street Address):
+
+  - Trim extra spaces and convert to proper case (capitalize first letters).
+
+  - These are textual identifiers, so they are not numerically standardized.
+
+- Numerical Feature (BEIS School ID):
+
+  - Retained as an identifier (not scaled).
+
+  - Can be excluded from modeling if not needed.
+
+- Categorical Features:
+
+  - Clean inconsistent capitalization (e.g., “urban” → “Urban”).
+
+  - Ensure uniform formatting across all text-based columns.
 
 ## 4. Visualizations
 - Total: **10**  
