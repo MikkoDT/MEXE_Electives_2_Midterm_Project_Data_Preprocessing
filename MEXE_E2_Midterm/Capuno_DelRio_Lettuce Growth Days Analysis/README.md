@@ -28,7 +28,7 @@
   content
   
   <p align="center"> 
-  <<img width="876" height="597" alt="Screenshot 2025-10-12 030520" src="https://github.com/user-attachments/assets/810c04e3-7b6b-400c-a5ef-bcbd445eb837"/>
+  <img width="876" height="597" alt="Screenshot 2025-10-12 030520" src="https://github.com/user-attachments/assets/810c04e3-7b6b-400c-a5ef-bcbd445eb837"/>
   </p>
 
 **Insight:** 
@@ -43,7 +43,7 @@
   Kernel Density Estimate (KDE) plot visualizes the distribution of humidity values in the processed lettuce dataset. The filled blue area shows where humidity values are concentrated.
   
   <p align="center"> 
-  <<img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
+  <img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
   </p>
 
 **Insight:** 
@@ -57,7 +57,7 @@
   content
 
 <p align="center">
-<<img width="711" height="577" alt="Screenshot 2025-10-12 030544" src="https://github.com/user-attachments/assets/78338626-3d34-4df1-839e-ac8f28dd7a88" />
+<img width="711" height="577" alt="Screenshot 2025-10-12 030544" src="https://github.com/user-attachments/assets/78338626-3d34-4df1-839e-ac8f28dd7a88" />
 </p>
 
 **Insight:** 
@@ -85,7 +85,7 @@
   content
 
 <p align="center">
-<<img width="798" height="684" alt="Screenshot 2025-10-12 030610" src="https://github.com/user-attachments/assets/87fd0e85-3e4e-42ab-a807-d94ea331d171" />
+<img width="798" height="684" alt="Screenshot 2025-10-12 030610" src="https://github.com/user-attachments/assets/87fd0e85-3e4e-42ab-a807-d94ea331d171" />
 </p>
 
 **Insight:** 
@@ -113,7 +113,7 @@
   content
 
   <p align="center">
-  <<img width="1723" height="410" alt="Screenshot 2025-10-12 030633" src="https://github.com/user-attachments/assets/14c22ab1-ca2c-40bb-8a33-d3b9a09174c8" />
+  <img width="1723" height="410" alt="Screenshot 2025-10-12 030633" src="https://github.com/user-attachments/assets/14c22ab1-ca2c-40bb-8a33-d3b9a09174c8" />
   </p>
 
 **Insight:** 
@@ -141,7 +141,7 @@
   content
 
   <p align="center">
-  <<img width="1237" height="722" alt="Screenshot 2025-10-12 030713" src="https://github.com/user-attachments/assets/969b100e-dedc-41c3-9997-51280e813145" />
+  <img width="1237" height="722" alt="Screenshot 2025-10-12 030713" src="https://github.com/user-attachments/assets/969b100e-dedc-41c3-9997-51280e813145" />
   </p>
 
 **Insight:** 
