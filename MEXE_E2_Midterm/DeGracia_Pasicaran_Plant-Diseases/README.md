@@ -15,7 +15,10 @@
 - **Source (URL or reference):**
   - https://www.kaggle.com/datasets/turakut/plant-disease-classification
 - **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)  
+- **Objective:** (1–2 sentences about what you want to show with this dataset)
+- Data Acquisition and Exploration
+- Data Visualization and Relationship Analysis
+- Predictive Modelling 
 
 ## 3. Preprocessing Summary
    - Handling Missing Values
@@ -36,7 +39,12 @@
   - Clustering grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters.
 
 ## 5. Key Insights
-- 3–5 main findings from your data.  
+- for histogram
+    - The analysis overwhelmingly points to high levels of humidity and rainfall as the primary environmental drivers for the presence of this plant disease. The conditions most associated with disease are characterized by wetness and moisture, not by changes in temperature.
+- for pairplot
+    - The analysis confirms that moisture-related factors (Humidity and Rainfall) are the primary predictors of the disease, while Temperature shows the least correlation.
+- for countplot
+    - This imbalance means the healthy class is over three times larger than the infected class. This high disparity presents a major challenge for classification models, as they will naturally become biased toward predicting the majority class (Healthy). To accurately identify true disease cases, the model must be evaluated using robust metrics like Recall and F1-Score rather than simple accuracy, and specialized techniques (like oversampling the minority class) will be necessary during training. 
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
