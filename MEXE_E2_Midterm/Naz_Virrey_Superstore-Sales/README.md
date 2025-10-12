@@ -56,7 +56,7 @@
 
 ---
 
-**4. Pairplot: Sales, Region, and Ship Mode**
+**4. Pairplot: Sales, Postal Code, and Ship Mode**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/80e7d1ab-ef4b-4820-a25a-e9b9307d2823"></p>
