@@ -37,7 +37,6 @@ Preprocessing Summary
 
 ## 4 Visualizations
 
-**Visualization 1:**
 <h3 align="center">Plot a histogram for the distribution of 'Total Sales'
 </h3>
 
