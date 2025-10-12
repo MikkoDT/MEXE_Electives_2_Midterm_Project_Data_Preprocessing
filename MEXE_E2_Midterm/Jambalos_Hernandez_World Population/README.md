@@ -38,37 +38,56 @@ The histogram shows that most countries have populations below 100 million. Only
 2. **BAR PLOT** – Top 10 most populated countries (2022) 
 <img width="752" height="468" alt="image" src="https://github.com/user-attachments/assets/14f17e0b-e1e1-4db6-81c3-5e695f9ffb95" />
 
+**Result:**
+The bar graph highlights China and India as the two most populated countries, followed by the United States, Indonesia, and Pakistan.
 
 3. **LINE PLOT** – Global population growth (1970–2022)
 <img width="677" height="468" alt="image" src="https://github.com/user-attachments/assets/c0f130d3-5c4e-4076-9448-f080f6a358ee" />
 
+**Result:**
+The line plot displays a steady upward trend in total world population from 1970 to 2022.
 
 4. **PIE CHART** – Population share by continent (2022)
 <img width="481" height="502" alt="image" src="https://github.com/user-attachments/assets/d5b8b506-60ae-4b7e-a98d-17ed4606f9e5" />
 
+**Result:**
+The pie chart shows that Asia holds the largest share of the world’s population, followed by Africa, Europe, and the Americas.
 
 5. **BOX PLOT** – Population spread by continent (2022) 
 <img width="688" height="468" alt="image" src="https://github.com/user-attachments/assets/ccde4767-3a70-49de-95a2-52cda2063078" />
 
+**Result:**
+The box plot shows wide variation in population sizes among Asian countries, with several outliers representing very large populations.
 
 6. **SCATTER PLOT** – Area vs Population
 <img width="688" height="468" alt="image" src="https://github.com/user-attachments/assets/7706403f-38f8-4464-9823-8270b51eb095" />
 
+**Result:**
+The scatter plot reveals no strong correlation between land area and population size. Some small countries have high populations, while some large nations have low population densities.
 
 7. **HEATMAP** – Correlation 
 <img width="944" height="790" alt="image" src="https://github.com/user-attachments/assets/c8457e28-6b25-407f-a264-8092308b3a92" />
 
+**Result:**
+The heatmap shows positive correlations between population, density, and growth rate.
 
 8. **VIOLIN PLOT** – Growth Rate by Continent
 <img width="704" height="468" alt="image" src="https://github.com/user-attachments/assets/7af8dfd9-d456-446f-9dfd-a0b7555d640c" />
 
+**Result:**
+The violin plot demonstrates that African countries have the highest population growth rates, while Europe and Asia show lower rates.
 
 9. **PAIRPLOT** – Population, Density, and Growth Rate (2022) 
 <img width="741" height="770" alt="image" src="https://github.com/user-attachments/assets/34e213d9-e831-4ed4-99f6-45e3b919f7bd" />
 
+**Result:**
+The pairplot indicates positive relationships among population, density, and growth rate in several countries.
 
 10. **Temporal Plot** – Population Change Over Time for Selected Countries
 <img width="843" height="545" alt="image" src="https://github.com/user-attachments/assets/70814f0a-80e3-4f80-9c7f-53651ea12864" />
+
+**Result:**
+The temporal plot shows how the populations of China, India, the United States, Indonesia, and Brazil increased from 1970 to 2022.
 
 ---
 
