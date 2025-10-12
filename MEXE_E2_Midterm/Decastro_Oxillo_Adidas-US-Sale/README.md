@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5a4a93a7-aedf-482a-a4b2-1d5ebac4436a" 
-       alt="output-onlinegiftools (9)" 
-      width="1100" height="290"
+  <img src="https://github.com/user-attachments/assets/bd8b6745-6d75-406c-9f91-aff937e43f71" 
+       alt="Grey Green Modern Business Email Header (7)" 
+       width="1100" height="290">
 </p>
 
 
