@@ -60,7 +60,7 @@
 
 - **Insight:** Standard Class dominates in frequency, and higher sales occur across different shipping modes but remain concentrated within specific postal ranges.
 
-**5. Correlation Heatmap: Numerical Data**
+**5. Correlation Heatmap: Sales, Postal Code, Ship Mode, and Segment**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/76867760-9a50-4292-abba-ac5433f16db5"></p>
@@ -81,7 +81,7 @@
 **7. Bar Plot: Total Sales by Category**
 
 <p align="center">
-  <img src="<https://github.com/user-attachments/assets/220fffb7-06c0-4f9d-946b-7e58288f8600"></p>
+  <img src="https://github.com/user-attachments/assets/220fffb7-06c0-4f9d-946b-7e58288f8600"></p>
 
 - **Description:** Compares total sales across product categories.
 
@@ -105,11 +105,14 @@
 
 - **Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
 
-**10. Grouped Heatmap**
+**10. Grouped Heatmap: Region and Categories**
 
-- **Description:**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/110d737d-8a13-45c0-bd08-b1c786affeb1" /></p>
 
-- **Insight:**
+- **Description:** Shows the average sales across different regions and product categories.
+
+- **Insight:** The heatmap reveals that Technology products generate the highest average sales across all regions, particularly in the South and East regions. In contrast, Office Supplies consistently record the lowest sales, while Furniture maintains moderate performance across regions.
 
 
 ## 5. Key Insights
