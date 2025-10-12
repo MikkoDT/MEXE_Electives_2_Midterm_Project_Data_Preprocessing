@@ -48,6 +48,52 @@ Summarization:
 | 9 | **Time Series Plot** | Daily Rainfall and FloodOccurrence (2016–2020) |
 | 10 | **PCA Plot** | Rainfall, SoilMoisture, Waterlevel, Elevation (colored by FloodOccurrence) |
 
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 1: Histogram - Histogram of Daily Rainfall (2016-2020)</h3>
+<img width="850" height="547" alt="download" src="https://github.com/user-attachments/assets/ac6f4cd0-917c-4f71-9dfd-b61d300b1308" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 2: Histogram - KDE Plot of Water Level Distribution Across All Locations</h3>
+<img width="846" height="547" alt="download" src="https://github.com/user-attachments/assets/54b782bd-5c8c-45dc-9166-7efc9a3e171d" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+---
+
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 3: Histogram - Scatter Plot of Rainfall vs. Waterlevel</h3>
+<img width="833" height="547" alt="download" src="https://github.com/user-attachments/assets/188cb682-e056-4fd7-a551-98b23ffaaf59" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 4: Histogram - Pairplot of Rainfall, SoilMoisture, Waterlevel</h3>
+<img width="741" height="770" alt="download" src="https://github.com/user-attachments/assets/8ab63ee2-8a4c-4c42-a11e-226186be8f3d" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
 
 ## 5️⃣ Key Insights
 Summarize the 3–5 most important things you discovered from the data.
