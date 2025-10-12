@@ -158,11 +158,9 @@
 - Higher levels of parental education generally correspond with higher average student performance across all subjects. 
 - Gender differences exist for specific subjects (e.g., reading) but magnitude should be reported with sample statistics (median, IQR) and significance tests.
 - A non-negligible number of students fall below the *passed_all* threshold, indicating potential areas for targeted academic interventions.
-- 
+
 ## 6. How to Run
-- Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`.
-- Place the file **`StudentPerformance.csv`** in the `data/` folder.  
-- If your file is somewhere else, update the file path in the notebook.
-- Go through the cells one by one to see the analysis and results.
-- You’ll find plots, score summaries, and insights right inside the notebook.
+- Open the notebook in Google Colab or your local Jupyter setup.  
+- Install the required libraries using `pip install -r requirements.txt`.  
+- Make sure the file **StudentPerformance.csv** is in the `data/` folder (or update the path if it’s somewhere else).
+
