@@ -66,7 +66,7 @@ The pair decided on integrating these preprocessing techniques:
 
 <img width="1188" height="590" alt="image" src="https://github.com/user-attachments/assets/d2efb57f-4fd6-49f8-8c8d-2dfc77d3bdb2" />  <!-- Stacked Bar Plot-->
 #### Observation on analysing Stacked Bar Chart:
--The graph showed how United States peaked in producing movies, contributing to releasing entertainment movies globally and even those produced got included to the Top 100.  However, upon reading the 2000s, it displayed the increased participation of Europe and Asia, highlighting the globalization of cinema.
+- The graph showed how United States peaked in producing movies, contributing to releasing entertainment movies globally and even those produced got included to the Top 100.  However, upon reading the 2000s, it displayed the increased participation of Europe and Asia, highlighting the globalization of cinema.
 
 
 <h3 align="center"> Area Chart – Number of Movies Released per Year </h3>
