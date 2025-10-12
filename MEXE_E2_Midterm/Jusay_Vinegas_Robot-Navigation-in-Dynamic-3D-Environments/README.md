@@ -52,11 +52,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A histogram comparing the distribution of path lengths for successful vs unsuccessful paths.
+- Description: A histogram that illustrates the distribution of path lengths for successful vs unsuccessful paths.
 
 <div/>
 
-- Insight: Successful pathfinding tends to occur more frequently at shorter path lengths, implying that longer routes increase the chance of failure. 
+- Insight: Shorter path lengths typically produce more successful pathfinding, which indicates that longer routes are more likely to fail.
 
 ---
 
