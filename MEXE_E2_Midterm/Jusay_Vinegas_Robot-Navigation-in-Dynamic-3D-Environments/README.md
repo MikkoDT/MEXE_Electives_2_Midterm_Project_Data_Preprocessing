@@ -88,7 +88,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Insight: The plot shows a negative correlation as path length increases, the  generally decreases pathfinding efficiency. This suggests that when the robot travels a longer distance (i.e., higher path length), its efficiency drops, likely due to taking more detours, turns, or encountering obstacles.
+- Insight: The plot shows a negative correlation, as the path length increases, the pathfinding efficiency generally decreases. This suggests that when the robot travels a longer distance, its efficiency drops, likely due to taking more detours, turns, or encountering obstacles.
 
 ---
 
