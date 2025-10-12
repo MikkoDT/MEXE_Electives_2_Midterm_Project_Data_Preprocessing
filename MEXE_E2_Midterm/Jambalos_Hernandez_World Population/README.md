@@ -11,7 +11,7 @@
 
 ## 2. Project Overview
 - **Dataset Title:** World Population Dataset (1970–2022)  
-- **Source (URL or reference):** [Kaggle - [World Population Dataset](https://www.kaggle.com/datasets](https://www.kaggle.com/datasets/iamsouravbanerjee/world-population-dataset))  
+- **Source (URL or reference):** [Kaggle - [World Population Dataset](https://www.kaggle.com/datasets](https://www.kaggle.com/datasets/iamsouravbanerjee/world-population-dataset)  
 - **License/Attribution:** Open Data Commons Public Domain Dedication and License (PDDL)  
 - **Objective:** To analyze world population trends from 1970 to 2022 and identify key insights such as regional distribution, population growth rates, and major contributing countries.
 
