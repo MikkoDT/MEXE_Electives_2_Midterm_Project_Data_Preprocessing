@@ -28,7 +28,7 @@
   Two separate temperature groups can be seen in the histogram: one around 18–25°C and another around 29–33°C.  This shows that temperature measurements were taken in two distinct settings or environmental situations.
   
   <p align="center"> 
-  <img width="876" height="597" alt="Screenshot 2025-10-12 030520" src="https://github.com/user-attachments/assets/810c04e3-7b6b-400c-a5ef-bcbd445eb837"/>
+  <img width="695" height="470" alt="image" src="https://github.com/user-attachments/assets/83cfffb5-26bf-47d0-a69c-51155260e6fc" />
   </p>
 
 **Insight:** 
@@ -42,7 +42,7 @@
   Kernel Density Estimate (KDE) plot visualizes the distribution of humidity values in the processed lettuce dataset. The filled blue area shows where humidity values are concentrated.
   
   <p align="center"> 
-  <img width="872" height="583" alt="image" src="https://github.com/user-attachments/assets/f2ff678c-6003-4688-9f2f-c258f81fbda7" />
+  <img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/662230b3-c5ac-497e-aecd-64e1f665d177" />
   </p>
 
 **Insight:** 
@@ -56,7 +56,7 @@
   The scatter plot shows that growth days are evenly distributed at temperatures below 25°C but become more scattered and less frequent at higher temperatures. There is a visible decrease in data density as temperature increases.
 
 <p align="center">
-<img width="711" height="577" alt="Screenshot 2025-10-12 030544" src="https://github.com/user-attachments/assets/78338626-3d34-4df1-839e-ac8f28dd7a88" />
+<img width="563" height="455" alt="image" src="https://github.com/user-attachments/assets/b0340c98-2111-4cc1-8686-ac16f542e199" />
 </p>
 
 **Insight:** 
@@ -70,7 +70,7 @@
   This pairplot displays histograms for the distribution of each variable and scatterplots for pairwise relationships, comparing all numerical aspects against one another.
 
 <p align="center">
-<img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/ad28d767-4ddf-4b36-ada9-9d8d79c7ab76" />
+<img width="1243" height="1275" alt="image" src="https://github.com/user-attachments/assets/674bd3dd-225d-48d2-99be-0686d0f784b6" />
 </p>
 
 **Insight:**
@@ -84,7 +84,7 @@
   Variables with low correlation coefficients, including temperature, humidity, pH, plant ID, tds value, and growth days, are shown in the heatmap.  Temperature and Plant_ID had the strongest inverse relationship (-0.67).
 
 <p align="center">
-<img width="798" height="684" alt="Screenshot 2025-10-12 030610" src="https://github.com/user-attachments/assets/87fd0e85-3e4e-42ab-a807-d94ea331d171" />
+<img width="633" height="541" alt="image" src="https://github.com/user-attachments/assets/6a293654-92b6-4e79-8a6c-5ccf11cbc646" />
 </p>
 
 **Insight:** 
@@ -98,7 +98,7 @@
   The dataset's missing values are displayed in this figure. Each column represents a variable, while blue regions reflect available data.
 
 <p align="center">
-<img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/8ad7c9ee-89b8-48c8-8267-f451b07646da" />
+<img width="840" height="451" alt="image" src="https://github.com/user-attachments/assets/b10f1f61-7fe2-4103-a133-b4b16ddf9829" />
 </p>
 
 **Insight:**
@@ -112,7 +112,7 @@
  The number of records for each plant at pH values between 6.0 and 6.8 is shown in the bar chart.  The majority of plants have several entries for various pH values, indicating a range of observations for each plant.
  
   <p align="center">
-  <img width="1723" height="410" alt="Screenshot 2025-10-12 030633" src="https://github.com/user-attachments/assets/14c22ab1-ca2c-40bb-8a33-d3b9a09174c8" />
+  <img width="2505" height="590" alt="image" src="https://github.com/user-attachments/assets/d2be40c0-4655-4b2b-a54e-cf525f002ae8" />
   </p>
 
 **Insight:** 
@@ -126,7 +126,7 @@
   With the help of medians, quartiles, and any outliers, this box plot illustrates the distribution of "Growth Days" for every plant ID.
 
 <p align="center">
-<img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/3d91fed8-221d-4984-87aa-a7cb6336a6ae" />
+<img width="936" height="547" alt="image" src="https://github.com/user-attachments/assets/0a151aa4-342c-4400-9a49-116027d62781" />
 </p>
 
 **Insight:**
@@ -140,7 +140,7 @@
  The line plot displays temperature trends over time for a number of plants, with the majority maintaining temperatures between 18 and 24°C and a small number (such as Plant IDs 15, 30, 45, and 60) maintaining higher temperatures between 30 and 33°C.
  
   <p align="center">
-  <img width="1237" height="722" alt="Screenshot 2025-10-12 030713" src="https://github.com/user-attachments/assets/969b100e-dedc-41c3-9997-51280e813145" />
+  <img width="991" height="590" alt="image" src="https://github.com/user-attachments/assets/b3e9afe9-dfd4-4811-b5fd-94fb0ac4a2a0" />
   </p>
 
 **Insight:** 
@@ -154,8 +154,8 @@
   The results of applying a clustering algorithm (likely K-Means) to temperature and humidity are displayed in this scatterplot. A distinct cluster is represented by each color.
 
 <p align="center">
-<img width="774" height="617" alt="image" src="https://github.com/user-attachments/assets/4c841656-be6f-47a1-ac47-9eb0dcae36d7" />
-<p align="center">
+<img width="702" height="547" alt="image" src="https://github.com/user-attachments/assets/bef07138-3379-4134-947b-173b471328be" />
+</p>
 
 **Insight:**
 
