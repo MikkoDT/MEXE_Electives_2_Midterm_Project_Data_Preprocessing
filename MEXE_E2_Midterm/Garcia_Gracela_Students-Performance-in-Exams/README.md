@@ -97,7 +97,7 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The bar chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees.** |
+| **Description: The count chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees.** |
 | **Insight: Most students come from households with moderate educational backgrounds, possibly reflecting broader population patterns. The smaller share of highly educated parents may impact access to learning resources or academic guidance, emphasizing the need for school-based support systems.** |
 
 ---
@@ -107,9 +107,7 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This heatmap visualizes the average student scores across combinations of parental education levels and ethnicity groups (A–E).
-Each cell represents the mean performance of students in that category, where darker shades indicate higher average scores.
-Students whose parents possess higher education degrees (Master’s or Bachelor’s) tend to achieve higher averages, whereas those from high school or some high school backgrounds display comparatively lower averages.** |
+| **Description: This heatmap shows the average student scores based on parental education and ethnicity (A–E). Darker colors mean higher scores. Students with parents holding college or master’s degrees generally perform better, while those with less educated parents score lower.** |
 | **Insight:The study shows that students with more educated parents perform better in school. Ethnic groups D and E also scored higher, suggesting that culture, family support, resources, and motivation greatly influence student success.** |
 
 ---
@@ -119,8 +117,10 @@ Students whose parents possess higher education degrees (Master’s or Bachelor�
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: This scatter plot shows the relationship between **reading** and **writing scores** of students.  
+Each dot is a student — **orange** means they **completed test prep**, and **blue** means they **did not**.** |
+| **Insight: Students who finished **test prep** usually scored **higher** in both reading and writing.  
+There’s also a clear **positive link** — students good at reading tend to be good at writing too.** |
 
 ---
 
