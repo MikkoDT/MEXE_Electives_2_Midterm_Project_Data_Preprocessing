@@ -55,7 +55,4 @@ Each visualization is accompanied by an interpretation:
 1. Open the notebook file (`Jambalos_Hernandez_World_Population.ipynb`) in **Google Colab**.  
 2. Upload the dataset file (`world_population.csv`).  
 3. Install dependencies from `requirements.txt`:  
-   ```bash
-   pip install -r requirements.txt
-   ```  
 4. Run each cell in order to reproduce the preprocessing, visualizations, and analysis.
