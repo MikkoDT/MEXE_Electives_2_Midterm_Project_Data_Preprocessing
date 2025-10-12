@@ -45,7 +45,7 @@
 
 - **Categorical Encoding**
 
-  Converts non-ordinal variables into numerical format.
+  Encodes non-ordinal categorical data into numerical format for easier processing and modeling.
   
 ## 4. Visualizations
 <div align="center">
