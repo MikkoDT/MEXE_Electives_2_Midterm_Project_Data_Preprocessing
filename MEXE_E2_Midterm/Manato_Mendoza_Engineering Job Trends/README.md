@@ -47,7 +47,7 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
    #### <p align = "center">Shows the distribution of engineering job postings by specialization.</p>
  <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/ae3c3826-bb88-4afd-835d-e8ee29ee8b74" />
 
-   #### <p align = "center">The most frequent job titles indicate high-demand specializations (e.g., Data Engineer, Software Engineer). </p>
+   #### <p align = "center">The most frequent job titles indicate high-demand specializations. </p>
 
 ---
 
