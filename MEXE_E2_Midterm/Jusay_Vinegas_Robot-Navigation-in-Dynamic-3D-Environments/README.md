@@ -19,7 +19,7 @@
 ## 📄 2. Project Overview
 - **📉Dataset Title: Pathfinding Robot Navigation Dataset**  
 - **Source (URL or reference): https://www.kaggle.com/datasets/ziya07/robot-navigation-in-dynamic-3d-environments**  
-- **License/Attribution:**  
+- **License/Attribution: https://creativecommons.org/publicdomain/zero/1.0/**  
 - **Objective:** This dataset evaluates the performance of pathfinding algorithms in robot navigation tasks across varying levels of environmental complexity and obstacle density. The aim is to identify the algorithm that delivers the most efficient, accurate, and reliable navigation performance under diverse conditions.
 ---
 
