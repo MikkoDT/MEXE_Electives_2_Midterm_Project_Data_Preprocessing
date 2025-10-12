@@ -105,7 +105,11 @@
 
 - **Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
 
+**10. Grouped Heatmap**
 
+- **Description:**
+
+- **Insight:**
 
 
 ## 5. Key Insights
