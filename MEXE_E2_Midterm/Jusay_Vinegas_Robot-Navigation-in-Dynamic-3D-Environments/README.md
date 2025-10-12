@@ -115,6 +115,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Violin Plot">
 </p>
 
+--- 
+
 ### 9. Box Plot: Distribution of Collision Avoidance Rate (%) Across Pathfinding Algorithms
 
 <p align="center">
@@ -123,7 +125,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Box Plot">
 </p>
 
-
+--- 
 
 ### 10. Group HeatMap: Pathfinding Efficiency, Energy Efficiency,  Collision Avoidance Rate, Daily Success Rate, Computation Time, Pathfinding Algorithm
 
