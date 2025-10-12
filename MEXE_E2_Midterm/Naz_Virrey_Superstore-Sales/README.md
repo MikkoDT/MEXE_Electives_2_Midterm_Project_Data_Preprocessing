@@ -43,42 +43,49 @@
 
    
 **Description:** Plots sales over time, categorized by product type.
+
 **Insight:** Sales remain steady throughout the years with occasional spikes, mostly from Technology products, suggesting time-based surges.
 
 **4. Pairplot: Sales, Region, Category, and Sub-Category**
 
 
 **Description:** Visualizes relationships between sales and other features like postal code and ship mode.
+
 **Insight:** Standard Class dominates in frequency, and higher sales occur across different shipping modes but remain concentrated within specific postal ranges.
 
 **5. Correlation Heatmap: Numerical Data**
 
 
 **Description:** Displays correlation among numerical and encoded categorical variables.
+
 **Insight:** Sales have weak correlations with other variables, but strong negative links exist among ship modes and segments, showing clear categorical distinctions.
 
 **6.  Missingness Plot: Missing Data**
 
    
 **Description:** Displays missing data count per column.
+
 **Insight:** Only the Postal Code column has missing values, indicating minimal data cleaning required.
 
 **7. Bar Plot: Total Sales by Category**
 
 
 **Description:** Compares total sales across product categories.
+
 **Insight:** Technology has the highest sales, showing stronger customer demand and profitability.
 
 **8. Violin Plot: Sales by Region**
 
 
 **Description:** Shows sales distribution across different regions.
+
 **Insight:** Sales are similarly distributed, but the South region shows greater variability in sales.
 
 **9. Temporal Plot: Sales Trend Over Time**
 
     
 **Description:** Plots total sales across order dates.
+
 **Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
 
 
