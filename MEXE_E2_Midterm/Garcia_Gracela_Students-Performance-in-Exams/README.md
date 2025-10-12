@@ -37,7 +37,7 @@
 ## 3. Preprocessing Summary
 - **Feature Engineering**
 
- Generates an overall average score and a binary column showing whether a student passed all subjects.
+  Generates an overall average score and a binary column showing whether a student passed all subjects.
   
 - **Data Cleaning**
   
