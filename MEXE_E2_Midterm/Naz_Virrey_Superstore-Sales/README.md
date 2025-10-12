@@ -32,6 +32,7 @@
 
 - **Insight:** Most transactions are low-value sales, with only a few high-value outliers, indicating right-skewed sales distribution.
 
+---
 
 **2. KDE Plot: Distribution of Sales**
 
@@ -42,6 +43,8 @@
 
 - **Insight:** The density peaks at lower sales values, confirming that most orders are small to moderate in size.
 
+---
+
 **3. Scatter Plot: Sales vs. Order Date**
 
 <p align="center">
@@ -50,6 +53,8 @@
 - **Description:** Plots sales over time, categorized by product type.
 
 - **Insight:** Sales remain steady throughout the years with occasional spikes, mostly from Technology products, suggesting time-based surges.
+
+---
 
 **4. Pairplot: Sales, Region, Category, and Sub-Category**
 
@@ -60,6 +65,8 @@
 
 - **Insight:** Standard Class dominates in frequency, and higher sales occur across different shipping modes but remain concentrated within specific postal ranges.
 
+---
+
 **5. Correlation Heatmap: Sales, Postal Code, Ship Mode, and Segment**
 
 <p align="center">
@@ -68,6 +75,8 @@
 - **Description:** Displays the correlation between Sales, Postal Code, Ship Mode, and Segment using a heatmap.
 
 - **Insight:** All variables show near zero correlation values, indicating no strong relationships and that each variable functions independently.
+
+---
 
 **6.  Missingness Plot: Missing Data**
 
@@ -78,6 +87,8 @@
 
 - **Insight:** Only the Postal Code column initially had missing values, but these have already been filled during preprocessing, resulting to fully cleaned dataset.
 
+---
+
 **7. Bar Plot: Total Sales by Category**
 
 <p align="center">
@@ -86,6 +97,8 @@
 - **Description:** Compares total sales across product categories.
 
 - **Insight:** Technology has the highest sales, showing stronger customer demand and profitability.
+
+---
 
 **8. Violin Plot: Sales by Region**
 
@@ -96,6 +109,8 @@
 
 - **Insight:** Sales are similarly distributed, but the South region shows greater variability in sales.
 
+---
+
 **9. Temporal Plot: Sales Trend Over Time**
 
 <p align="center">
@@ -104,6 +119,8 @@
 - **Description:** Plots total sales across order dates.
 
 - **Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
+
+---
 
 **10. Grouped Heatmap: Region and Categories**
 
@@ -114,6 +131,7 @@
 
 - **Insight:** The heatmap reveals that Technology products generate the highest average sales across all regions, particularly in the South and East regions. In contrast, Office Supplies consistently record the lowest sales, while Furniture maintains moderate performance across regions.
 
+---
 
 ## 5. Key Insights
 
