@@ -36,10 +36,23 @@ To explore and visualize global shark attack data from the following century, id
 
 ## 4️⃣ Visualizations
 
-**Visualization 1:**
-- **Description:** Explains what the graph represents.  
-- **Insight:** Key takeaway or observation derived from the visualization.  
+**Visualization 1: Histogram of Shark Attack VS Victim Age**
+<img width="704" height="470" alt="image" src="https://github.com/user-attachments/assets/28c2d801-9cde-4346-be0c-cec489b8e093" />
 
+**Desciprtion:** 
+
+* The histogram illustrates the frequency of shark attack victims across age groups.
+
+* The highest concentration occurs among individuals aged 20–29, showing that young adults are the most frequently affected demographic.
+
+* This trend likely reflects greater participation in water-based activities such as surfing, swimming, and diving within this age group.
+
+* Teenagers and individuals in their 30s also appear frequently, supporting the pattern that younger, active individuals face higher exposure risk.
+
+* In contrast, older age groups (50+) show fewer incidents, likely due to less engagement in high-exposure ocean activities.
+
+**Takeaway:** 
+* Shark attacks predominantly affect younger, more active age groups, suggesting that lifestyle and exposure, rather than vulnerability, are key factors in encounter likelihood.
 ---
 
 ## 5️⃣ Key Insights
