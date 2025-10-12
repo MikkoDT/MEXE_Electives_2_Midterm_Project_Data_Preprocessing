@@ -80,6 +80,40 @@ The pair decided on integrating these preprocessing techniques:
 - The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
 
 
+<h3 align="center"> Correlation Heatmap - Comprehensive Online Database Metric Score and Year </h3>
+  
+*Highlighting positive and negative relationships between variables like ratings, votes, and revenue.*
+
+
+<img width="896" height="804" alt="image" src="https://github.com/user-attachments/assets/276dd8bb-ce5b-4af4-8222-5b4e83a4964c" />  <!-- Heat Map-->
+#### Observation on analysing Correlation Heat Map:
+- The graph shows no consistent upward or downward pattern, with movie counts fluctuating across the decades. This suggests that movie production was sporadic, possibly influenced by historical, technological, or economic factors rather than a steady industry growth.
+
+<h3 align="center"> Box Plot – Box Office Revenue per Genre and per Directors </h3>
+
+*Genre categories and Directors visualizes how each performs in box office revenue.*
+
+ <img width="1190" height="590" alt="image" src="https://github.com/user-attachments/assets/5d840597-486f-4bf7-a21c-c6b2f3053f84" /> <!--- Box Plot Genre-->
+ <img width="1189" height="590" alt="image" src="https://github.com/user-attachments/assets/4a51eb2f-8170-431d-94b4-43bd485711fa" />  <!--- Box Plot Directors-->
+
+ #### Observation on analysing Box Plots of Genre on Box Office Contribution and Director Box Office Contribution:
+- text (isa lang, yung pinaka concise)
+
+<h3 align="center">  Histogram – Distribution of IMDb Ratings per Genre </h3>
+
+*Shows the frequency distribution of IMDb scores, highlighting how most movies cluster within certain rating ranges.*
+<img width="988" height="595" alt="image" src="https://github.com/user-attachments/assets/94934a81-830b-43a8-8980-fd2e40e14353" />  <!---Histogram of Genres-->
+
+#### Observation on analysing Histogram:
+- text (isa lang yung pinaka concise)
+
+<h3 align="center">  Pair Plot - Relationships between numerical features in the Top 100 Movies </h3>
+
+<img width="1963" height="2031" alt="image" src="https://github.com/user-attachments/assets/0e95fcbe-923b-4e6f-932c-915cb9740938" />  <!--- Pair plot of all numerical features-->
+
+ #### Observation on analysing Pair Plot relationship of all numerical features:
+- text (isa lang, yung pinaka concise)
+  
 <h3 align="center">  Cluster – Number of Movies Released per Year </h3>
   
 *Creating a clean subset of movie numerical features for further pattern or group analysis.*
