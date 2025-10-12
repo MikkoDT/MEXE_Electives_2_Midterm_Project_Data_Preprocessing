@@ -83,8 +83,12 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/657e36e4-0933-4e78-b1a7-07c0e6485426" />
 
 
-**4. Grouped Bar Chart** - Urban/Rural Classification in Top 10 Municipalities Highlights the top municipalities with the most schools, separated by urban and rural classification.
-
+**4. Grouped Bar Chart** - Urban/Rural Classification in Top 10 Municipalities
+- **Description:** Highlights the urban vs rural breakdown among the top 10 municipalities with the most schools.
+- **Insight:**
+  - Urban areas like Quezon City and Cebu City have the most schools.
+  - Partially urban areas such as Davao and Zamboanga also show high school counts.
+  - Rural areas have very few schools across all top municipalities.
 <img width="850" height="559" alt="image" src="https://github.com/user-attachments/assets/80d7d961-8da8-485e-881e-bddeeb38a7ea" />
 
 
