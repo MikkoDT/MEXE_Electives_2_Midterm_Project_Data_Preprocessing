@@ -164,7 +164,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 ### 8. Violin Plot: Distribution of Daily Success Rate(%) Across Pathfinding Algorithm
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1af865f5-a7a3-4f69-a424-41c52266ca9e"
+  <img src="https://github.com/user-attachments/assets/a7bab035-2980-413c-8231-7219ca454833"
        width="90%"
        alt="Violin Plot">
 </p>
