@@ -1,5 +1,5 @@
 ## 1. Group Information
-- **Group Name:**  
+- **Group Name: Corona Chronicles**  
 - **Members:**
   - Mendoza, Mark Jason 
   - Pangilinan, Von Mathew
