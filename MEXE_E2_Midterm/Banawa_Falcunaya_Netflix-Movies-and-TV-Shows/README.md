@@ -130,13 +130,6 @@ Drama and Comedy appear as the most common genres across both types, while Docum
 
 ----
 
-
-
-
-
-
-
-
 ## 5. Key Insights
 - ### Rapid Growth in Recent Years –
   The number of titles on Netflix increased significantly after 2015, showing a strong expansion in its content library.
@@ -149,5 +142,9 @@ Drama and Comedy appear as the most common genres across both types, while Docum
 - ### Popular Genres –
   Drama and Comedy are the most common genres, dominating both movies and TV shows, followed by Documentaries and Action titles. 
 
-
+## 6. How to Run
+- Open the notebook in Google Colab.
+- Install dependencies from requirements.txt.
+- Run All cells
+- Upload Data Set: 'netflix_titles.csv'
 
