@@ -41,10 +41,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 ---
 
 ## 📊 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.
 
----
+<div/>
 
 ### 1. Histogram: Distribution of Path Length (m) by Pathfinding Success
 
