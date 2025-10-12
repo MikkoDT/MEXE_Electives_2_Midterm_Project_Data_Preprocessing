@@ -30,6 +30,8 @@ The following preprocessing steps were applied:
 
 Each visualization is accompanied by an interpretation:
 1. **HISTOGRAM** – Distribution of population (2022)  
+**Discussion:**
+This indicates a high inequality in population distribution across nations, where a small number of countries (like China, India, and the United States) hold a large portion of the world’s total population, while most countries have relatively small populations.
 <img width="692" height="468" alt="image" src="https://github.com/user-attachments/assets/736fbbdf-2c2a-422c-a72b-2665ef5d137c" />
 
 **Result:**
