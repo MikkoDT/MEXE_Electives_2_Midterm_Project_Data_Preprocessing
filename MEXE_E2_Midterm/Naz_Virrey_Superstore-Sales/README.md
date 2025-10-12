@@ -65,9 +65,9 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/76867760-9a50-4292-abba-ac5433f16db5"></p>
 
-- **Description:** Displays correlation among numerical and encoded categorical variables.
+- **Description:** Displays the correlation between Sales, Postal Code, Ship Mode, and Segment using a heatmap.
 
-- **Insight:** Sales have weak correlations with other variables, but strong negative links exist among ship modes and segments, showing clear categorical distinctions.
+- **Insight:** All variables show near zero correlation values, indicating no strong relationships and that each variable functions independently.
 
 **6.  Missingness Plot: Missing Data**
 
