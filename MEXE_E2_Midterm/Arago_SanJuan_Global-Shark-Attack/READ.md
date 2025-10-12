@@ -30,8 +30,7 @@ To explore and visualize global shark attack data from the following century, id
 - Handled missing and inconsistent values.  
 - Removed duplicates and irrelevant columns.  
 - Standardized categorical values (e.g., country names, activity types).  
-- Converted date and year columns into proper data formats.  
-- Filtered dataset to include only the most relevant features for analysis.  
+
 
 ---
 
