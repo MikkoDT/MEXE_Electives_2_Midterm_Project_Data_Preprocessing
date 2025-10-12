@@ -72,7 +72,7 @@ To explore and visualize global shark attack data from the following century, id
 * The long-term upward trend in shark attack records primarily reflects greater human ocean activity and improved reporting systems, not an actual rise in shark hostility.
 ---
 ### **Visualization 3: Scatter Plot of Age vs Year (Colored by Fatal Y/N)**
-[View Interactive Scatter Plot]
+<img width="1543" height="611" alt="image" src="https://github.com/user-attachments/assets/0b5a24c5-7b7c-4f9e-b522-08a4008ca6e3" />
 
 **Description:** 
 * The scatter plot visualizes how victim age relates to the year of occurrence in shark attacks.
