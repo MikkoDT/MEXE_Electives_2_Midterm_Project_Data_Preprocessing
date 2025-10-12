@@ -77,8 +77,22 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Correlation Heatmap">
 </p>
 
+### 6. Missingness Plot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0c7e3444-56cc-4097-9c3d-a7643e7901b7"
+       width="90%"
+       alt="Missingness Plot">
+</p>
 
 
+### 7. Bar Plot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1af865f5-a7a3-4f69-a424-41c52266ca9e"
+       width="90%"
+       alt="Bar Plot">
+</p>
 
 
 
