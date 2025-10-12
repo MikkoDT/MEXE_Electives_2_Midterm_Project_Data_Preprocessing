@@ -4,7 +4,7 @@
 Group Name:  **Watchers**
 
 Members: 
-    **Banawa, Kian Isaac P.**<br>
+    **Banawa, Kian Isaac P.** <br>
     **Falcunaya, Vince Ian F.**
     
 Assigned Theme:  **Entertainment**
