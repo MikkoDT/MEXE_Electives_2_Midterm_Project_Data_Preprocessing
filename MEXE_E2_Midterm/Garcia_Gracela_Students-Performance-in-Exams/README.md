@@ -87,8 +87,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** The pair plot visualizes relationships among Math, Reading, and Writing scores. Each diagonal shows the distribution of scores per subject, while off-diagonal scatterplots reveal strong positive linear relationships between every pair. |
-| **Insight:** Student performance across all three subjects is strongly correlated. Those who excel in one subject tend to perform well in others, implying consistent academic strengths and transferable cognitive skills such as reasoning and comprehension. |
+| **Description:** The pair plot shows score distributions on the diagonals and strong positive linear relationships between all subject pairs. |
+| **Insight:** Students who excel in one subject tend to do well in others, showing consistent strengths and transferable skills. |
 
 ---
 
@@ -97,8 +97,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** The count chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees. |
-| **Insight:** Most students come from households with moderate educational backgrounds, possibly reflecting broader population patterns. The smaller share of highly educated parents may impact access to learning resources or academic guidance, emphasizing the need for school-based support systems. |
+| **Description:** The count chart shows most students have parents with some college or an associate’s degree, while fewer have parents with bachelor’s or master’s degrees. |
+| **Insight:** Most students come from moderately educated households, which may limit access to learning resources and highlight the need for stronger school-based support. |
 
 ---
 
@@ -107,8 +107,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** This heatmap shows the average student scores based on parental education and ethnicity (A–E). Darker colors mean higher scores. Students with parents holding college or master’s degrees generally perform better, while those with less educated parents score lower. |
-| **Insight:** The study shows that students with more educated parents perform better in school. Ethnic groups D and E also scored higher, suggesting that culture, family support, resources, and motivation greatly influence student success. |
+| **Description:** The heatmap shows that students with more educated parents, especially those with college or master’s degrees, achieve higher average scores across all ethnic groups. |
+| **Insight:** Students with more educated parents—and those from groups D and E—tend to score higher, highlighting the impact of family support, culture, and motivation on achievement. |
 
 ---
 
