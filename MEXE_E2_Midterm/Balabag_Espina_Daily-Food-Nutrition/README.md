@@ -1,10 +1,13 @@
 ## 1. Group Information
-- **Group Name:**  NutriGPT
+- **Group Name:**
+    - NutriGPT
 - **Members:**
     - Earl Yuan L. Balabag
     - Nina Mikaela C. Espina
 - **Assigned Theme:**
+    - Food
 - **Topic:**
+    - Food & Nutrition
 
 ## 2. Project Overview
 - **Dataset Title:**  
