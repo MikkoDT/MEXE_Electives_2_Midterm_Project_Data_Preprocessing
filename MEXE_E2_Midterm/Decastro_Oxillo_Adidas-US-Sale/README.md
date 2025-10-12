@@ -140,14 +140,14 @@ Insight: The PCA scatter plot shows some degree of separation and clustering amo
 
 ## 5️ Key Insights
 **💡 Major Findings:**
-- **Sales and Profit Distribution**: The distributions of 'Total Sales' and 'Operating Profit' appear to be right-skewed, indicating that a few sales or operations contribute significantly more to the totals.
-- **Price vs. Units Sold**: The scatter plot of 'Price per Unit' vs 'Units Sold' doesn't show a strong linear correlation, suggesting that the number of units sold is not directly proportional to the price per unit. Other factors likely influence sales volume.
-- **Correlation of Business Metrics**: The heatmap reveals the correlation between 'Total Sales', 'Operating Profit', 'Price per Unit', and 'Units Sold'. We can observe strong positive correlations between 'Total Sales' and 'Units Sold', and between 'Total Sales' and 'Operating Profit', which is expected. 'Operating Profit' and 'Units Sold' also show a strong positive correlation.
-- **Regional Sales Performance**: The bar plot of average sales by region shows variations in sales performance across different regions. The Northeast region appears to have higher average sales compared to other regions.
-Profitability by Sales Method: The box plot of 'Operating Profit' by 'Sales Method' provides insights into the profitability of different sales channels. It seems that 'Online' and 'Outlet' sales methods might have different profit distributions compared to 'In-store' sales.
-- **Weekly Sales Trend**: The line plot of weekly sales trend shows the overall pattern of sales over time, which can help identify seasonality or other temporal trends in the data.
-- **Missing Values**: The missingness matrix shows that there are no missing values in the original data, which simplifies the data cleaning process.
-- **PCA Analysis**: The PCA plot of numerical features by region shows that the first two principal components capture a significant portion of the variance in the numerical data. The different regions are somewhat separated in the PCA space, suggesting that regional differences in numerical features are captured by these components.
+- **Sales and Profit Distribution**: The majority of sales and operating profits are concentrated at lower values, with a long tail towards higher amounts, indicating that while many transactions are smaller, there are also a few significantly larger and more profitable sales.
+- **Price and Units Sold Relationship**: There is a general inverse relationship between the price per unit and the number of units sold, meaning that as the price increases, the quantity sold tends to decrease.
+- **Strong Correlations**: Total Sales and Operating Profit, as well as Total Sales and Units Sold, show strong positive correlations. This highlights the direct impact of sales volume on both total revenue and profitability.
+- **No Missing Data**: The dataset appears to be complete with no missing values, which simplifies the analysis.
+- **Regional Performance**: The Southeast region has the highest average total sales, while the Midwest has the lowest, suggesting regional variations in sales performance.
+- **Sales Method Profitability**: Online sales generally show higher median operating profits compared to in-store and outlet sales, indicating that the online channel is on average more profitable.
+- **Sales Trends Over Time**: There are fluctuations in weekly sales over time, suggesting potential seasonality or other time-based factors influencing sales performance.
+- **Regional Clustering**: There are some underlying patterns in the numerical sales data that differentiate the regions, as shown by the PCA analysis, although there is also some overlap.
 
 ---
 
