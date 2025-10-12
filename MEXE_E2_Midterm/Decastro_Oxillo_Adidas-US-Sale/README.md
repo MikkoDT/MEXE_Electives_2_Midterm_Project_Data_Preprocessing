@@ -177,3 +177,7 @@ Insight: The PCA scatter plot shows some degree of separation and clustering amo
 3. Install dependencies using:
    ```bash
    pip install -r requirements.txt
+
+
+   ![output-onlinegiftools (12)](https://github.com/user-attachments/assets/ed3924af-51a3-4718-aff0-c7a7ded2e1d1)
+
