@@ -67,8 +67,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: The heatmap visualizes the correlation coefficients among Math, Reading, and Writing scores. The values range from 0.80 to 0.95, showing strong positive relationships across all subjects. The highest correlation (0.95) is observed between Reading and Writing scores, indicating that students who perform well in Reading also tend to perform well in Writing.** |
+| **Insight: The strong correlations suggest that language-related skills (Reading and Writing) are closely linked, likely due to shared comprehension and communication abilities. Meanwhile, the moderately strong correlation between Math and the other two subjects implies that while mathematical and language skills are related, they also reflect distinct cognitive strengths. These insights can help educators design integrated learning approaches that reinforce overlapping skills while addressing unique subject challenges.** |
 
 ---
 
@@ -77,8 +77,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: The box plot compares Reading scores between female and male students. Female students generally have a higher median score and less variation in performance compared to males. Male students show a slightly lower median and wider distribution, suggesting more variability in Reading achievement.** |
+| **Insight: Female students tend to outperform male students in Reading, displaying stronger and more consistent results. This may be influenced by differences in reading habits, language engagement, or classroom participation. Understanding these patterns can help educators develop targeted interventions to support male students and sustain female students’ high performance.** |
 
 ---
 
@@ -87,8 +87,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: The pair plot visualizes relationships among Math, Reading, and Writing scores. Each diagonal shows the distribution of scores per subject, while off-diagonal scatterplots reveal strong positive linear relationships between every pair.** |
+| **Insight: Student performance across all three subjects is strongly correlated. Those who excel in one subject tend to perform well in others, implying consistent academic strengths and transferable cognitive skills such as reasoning and comprehension.** |
 
 ---
 
@@ -97,8 +97,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: The bar chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees.** |
+| **Insight: Most students come from households with moderate educational backgrounds, possibly reflecting broader population patterns. The smaller share of highly educated parents may impact access to learning resources or academic guidance, emphasizing the need for school-based support systems.** |
 
 ---
 
@@ -107,8 +107,10 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: This heatmap visualizes the average student scores across combinations of parental education levels and ethnicity groups (A–E).
+Each cell represents the mean performance of students in that category, where darker shades indicate higher average scores.
+Students whose parents possess higher education degrees (Master’s or Bachelor’s) tend to achieve higher averages, whereas those from high school or some high school backgrounds display comparatively lower averages.** |
+| **Insight:The study shows that students with more educated parents perform better in school. Ethnic groups D and E also scored higher, suggesting that culture, family support, resources, and motivation greatly influence student success.** |
 
 ---
 
