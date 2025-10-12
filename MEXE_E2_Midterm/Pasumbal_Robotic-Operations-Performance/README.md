@@ -36,7 +36,7 @@ The following preprocessing steps were applied to prepare the data for visualiza
 Below are the 10 visualizations included in the analysis. Each plot includes a brief description and insight.  
 
 ### 1. Histogram — `Sensor_Type`, `Accuracy (%)`  
- - Shows the distribution of robot accuracy across various sensor types.
+ - Shows the distribution of robot accuracy across various sensor types
 
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/e665d421-df7f-4f08-bd38-28265be4fafc" width="800">
@@ -46,7 +46,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 2. KDE Plot — `Processing_Time (s)`  
- - Displays the probability density of processing times.  
+ - Displays the probability density of processing times
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/ed472eaa-103f-4442-9bed-0fc3778736c6" width="800">
 
@@ -55,7 +55,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 3. Scatter Plot — `Accuracy (%)`, `Processing_Time (s)`, `Energy_Consumption (kWh)`  
- - Visualizes the relationship between accuracy, speed, and energy use.
+ - Visualizes the relationship between accuracy, speed, and energy use
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/15901a51-9584-4bb5-a5f4-c98369648709" width="1000">
 
@@ -64,7 +64,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 4. Pairplot — `Sensor_Type`, `Accuracy (%)`, `Processing_Time (s)`, `Energy_Consumption (kWh)`  
- - Provides a multi-dimensional view of relationships among sensor types and performance metrics.
+ - Provides a multi-dimensional view of relationships among sensor types and performance metrics
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/95865833-e6bc-4e1a-8f3b-c0af9c8c9a6d" width="800">
 
@@ -73,7 +73,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 5. Correlation Heatmap — `Accuracy`, `Processing Time`, `Energy Consumption`, `Environmental Status`, `Human Intervention Needed`, `Obstacle Detected`, `Defect Detected`
- - Highlights correlations among key performance variables.  
+ - Highlights correlations among key performance variables
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/2477dec9-4151-4aa1-867f-99685eb0296f" width="800">
 
@@ -82,7 +82,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 6. Missingness Plot — All Dataset Columns  
- - Visualizes missing data patterns within the dataset.
+ - Visualizes missing data patterns within the dataset
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/aae1751e-b95d-413a-afcb-91aae344b973" width="800">
 
@@ -91,7 +91,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 7. Count Plot — `Sensor_Type`, `Task_Type`  
- - Compares the frequency of task and sensor combinations.  
+ - Compares the frequency of task and sensor combinations
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/d8dafcaa-1667-4617-9745-a28f356fe9c5" width="800">
 
@@ -100,7 +100,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 8. Violin Plot — `Sensor_Type`, `Energy_Consumption (kWh)`
- - Shows the energy consumption distribution across sensor types. 
+ - Shows the energy consumption distribution across sensor types
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/c920dbda-c27c-407c-ae4e-48e64aa80256" width="800">
 
@@ -109,7 +109,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 9. Temporal Plot — `Energy_Consumption (kWh)`, `Human_Intervention_Needed`, `Defect_Detected`  
- - Illustrates performance-related occurrences over time.  
+ - Illustrates how energy usage trends evolve across consecutive robotic operations, highlighting instances of human intervention and defect detection
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/62338b06-7b70-4d61-aa70-602dae3978c1" width="800">
 
@@ -118,7 +118,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 ---
 
 ### 10. Grouped Heatmap — `Task_Type`, `Obstacle_Detected`, `Accuracy (%)`
- - Displays average accuracy grouped by task type and obstacle detection status.  
+ - Displays average accuracy grouped by task type and obstacle detection status 
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/b47ceba8-2489-4223-9a95-76937be3dc6e" width="800">
 
