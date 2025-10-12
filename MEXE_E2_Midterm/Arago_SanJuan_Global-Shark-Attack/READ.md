@@ -121,19 +121,6 @@ To explore and visualize global shark attack data from the following century, id
 * Fatal shark attacks have become less frequent in recent decades, reflecting advances in rescue and medical care, while victim age remains a minor factor in determining fatality.
 ---
 
----
-## 5️⃣ Key Insights
-**💡 Major Findings:**
-
-* 📈 Shark attack frequency has increased over the past century, mainly due to greater human ocean activity and improved global reporting, not rising shark aggression.
-
-* 👥 Young adults (ages 20–35) are the most affected group, reflecting their active participation in ocean-based recreation such as surfing and swimming.
-
-* 🏖️ The USA, Australia, and South Africa record the highest number of incidents, correlating with extensive coastlines and popular beach tourism.
-
-* ⚰️ Fatal attacks have decreased over time, likely due to better safety measures, faster medical response, and public awareness.
-
----
 ### **Visualization 6: Missingness Plot**
 <img width="2069" height="1074" alt="image" src="https://github.com/user-attachments/assets/f69e4b90-b0c5-4304-8d90-19ec236a6249" />
 
@@ -228,9 +215,9 @@ This heatmap is a quick look at where and what kind of sharks are involved in at
 The USA and Australia have the most attacks, but we don't know the species for most of them.
 
 ---
+## 5️⃣ Key Insights
 
-
-***🌍 Overall Key Insights: Global Shark Attack Analysis (1923–2023)***
+### ** 🌍 Overall Key Insights: Global Shark Attack Analysis (1923–2023)**
 
 **📈 Increasing Trends Over Time:**
 
