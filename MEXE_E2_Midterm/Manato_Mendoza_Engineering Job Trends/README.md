@@ -77,7 +77,8 @@ It reveals that Java, SQL, and development skills are the most frequently requir
 ### 4. **Pairplot – Experience, Salary, and Location**  
    #### <p align = "center"> Compares how experience and salary vary across top job locations. </p>
 
-   <img width="756" height="617" alt="Pairplot" src="https://github.com/user-attachments/assets/7b941148-a87d-4a50-9fb7-e1f885f06366" />
+   <img width="832" height="613" alt="pairplot2" src="https://github.com/user-attachments/assets/16d28d07-bfc0-4951-9d1a-20c0d2060072" />
+
 
    #### <p align = "center">  Higher salaries correlate with higher experience levels in tech hubs like California and New York.  </p>
    This pairplot shows the relationship between experience and median salary across major cities.
@@ -94,9 +95,10 @@ It indicates that salaries generally increase with experience, and locations lik
 
 ---
 
-### 6. **Word Cloud – Most Demanded Skills**  
+### 6. **Missingness Plot – Most Demanded Skills**  
   #### <p align = "center"> Highlights the most frequent skills in job postings.  </p>
-<img width="640" height="352" alt="Wordcloud" src="https://github.com/user-attachments/assets/6ba13bc7-32aa-4c27-ac2e-ae1381474f85" />
+<img width="926" height="483" alt="missingness" src="https://github.com/user-attachments/assets/a4d294e9-eb33-403c-a54b-8e35563898e8" />
+
 
   
    #### <p align = "center">  Python, SQL, and AWS appear as the most sought-after technical skills. </p>
@@ -113,9 +115,10 @@ It indicates that salaries generally increase with experience, and locations lik
 
 ---
 
-### 8. **Violin Plot – Salary by Region**  
+### 8. **Scatter Plot – Salary by Region**  
   #### <p align = "center">  Illustrates salary distribution by geographic location. </p>
-<img width="734" height="479" alt="ViolinPLot" src="https://github.com/user-attachments/assets/ae17e426-4146-4861-975c-ea71f87d7a3f" />
+
+<img width="1286" height="682" alt="scatterplot" src="https://github.com/user-attachments/assets/5c47d333-d5c4-42d3-a2df-20882804e99e" />
 
   
   #### <p align = "center"> West Coast regions exhibit higher median salaries with less variation. </p>
