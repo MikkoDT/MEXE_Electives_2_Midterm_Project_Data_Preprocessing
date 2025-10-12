@@ -49,4 +49,7 @@
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`. 
+- Install dependencies from `requirements.txt`.
+- Upload the dataset.
+- Run all cells in sequence or select Run all to execute the notebook.
+- Save your progress in Google Drive and download the notebook to your device.
