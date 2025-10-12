@@ -225,9 +225,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 - The pathfinding algorithms MABC (Modified Artificial Bee Colony) and ABC (Artificial Bee Colony)
  exhibit comparable overall performance. However, MABC generally achieves slightly higher Pathfinding Efficiency and Success Rate, while maintaining noticeably lower computation time compared to ABC.
 
-- 
-
-ABC has a considerably higher computation time and the lowest daily success rate.
+- The lack of strong correlation among the performance metrics can be attributed to the inherently nonlinear and complex nature of the pathfinding algorithms.
 
 ## ⚙️ 6. How to Run
 - Open the notebook in Google Colab.  
