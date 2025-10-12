@@ -195,14 +195,250 @@ Summarize the 3–5 most important things you discovered from the data.
 Explain how anyone can replicate your notebook.
 
 ```bash
-Required File Preparations
-Download: Flood_Prediction_NCR_Philippines.csv
-Download: Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
+Step 1: Install and Import Needed Libraries
+# Install missing libraries (run once)
+!pip install pandas numpy matplotlib seaborn scikit-learn missingno
 
-EZ Replication Steps
-Step 1: Open Google Colab
-Step 2: Upload Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
-Step 3: Upload CSV File Flood_Prediction_NCR_Philippines.csv
-Step 4: Futher step by step is provided after opening Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
-Step 6: Manual Run or Auto Run
-Step 7: Enjoy 👌
+# Import required libraries
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+import missingno as msno
+from sklearn.preprocessing import StandardScaler
+
+ Step 2: Load and Inspect the Data
+ # Load your CSV file (already done)
+df = pd.read_csv('/content/Flood_Prediction_NCR_Philippines.csv')
+
+# Display first few rows to confirm
+df.head()
+
+🧹 Step 3: Handle Missing Values
+
+# Check missing values
+print(df.isnull().sum())
+
+# Visualize missing data - Exclude Date and Location for the matrix
+# msno.matrix(df) # Commenting out as it's better to see missingness before excluding columns
+# plt.show()
+
+# Fill missing numeric values using interpolation (best for time-series) - Apply only to numeric columns
+numeric_cols_for_interpolation = df.select_dtypes(include=np.number).columns.tolist()
+if 'FloodOccurrence' in numeric_cols_for_interpolation:
+    numeric_cols_for_interpolation.remove('FloodOccurrence') # FloodOccurrence is a target variable, should not be interpolated
+
+df[numeric_cols_for_interpolation] = df[numeric_cols_for_interpolation].interpolate(method='linear')
+
+
+# Confirm missing values are handled
+print(df.isnull().sum())
+
+# Visualize missing data again after handling
+msno.matrix(df)
+plt.title('Missing Data Matrix after handling')
+plt.show()
+
+🧩 Step 4: Remove Duplicates
+# Check for duplicates
+print("Duplicates before removal:", df.duplicated().sum())
+
+# Drop duplicates
+df.drop_duplicates(inplace=True)
+
+print("Duplicates after removal:", df.duplicated().sum())
+
+⚙️ Step 5: Data Type Conversion
+
+# Convert 'Date' to datetime objects (optional, but good practice if needed later for analysis)
+df['Date'] = pd.to_datetime(df['Date'], errors='coerce')
+
+# Define numeric columns for conversion (excluding Date and Location)
+numeric_cols = ['Rainfall_mm', 'WaterLevel_m', 'SoilMoisture_pct', 'Elevation_m', 'FloodOccurrence']
+
+# Convert numeric columns to float (if not already)
+df[numeric_cols] = df[numeric_cols].apply(pd.to_numeric, errors='coerce')
+
+# Check types
+print(df.dtypes)
+
+📈 Step 6: Outlier Detection and Removal (Using IQR)
+# Function to remove outliers using IQR
+# This function is typically applied to numeric columns where outliers are meaningful.
+# Date and Location columns are not suitable for outlier detection using this method.
+# def remove_outliers_iqr(df, column):
+#     Q1 = df[column].quantile(0.25)
+#     Q3 = df[column].quantile(0.75)
+#     IQR = Q3 - Q1
+#     lower = Q1 - 1.5 * IQR
+#     upper = Q3 + 1.5 * IQR
+#     return df[(df[column] >= lower) & (df[column] <= upper)]
+
+# Apply to relevant numeric columns only (Outlier removal commented out as per previous discussion)
+# numeric_cols_for_outliers = ['Rainfall_mm', 'WaterLevel_m'] # Example of columns where outlier removal might be applied
+# for col in numeric_cols_for_outliers:
+#     df = remove_outliers_iqr(df, col)
+
+display(df.head()) # Display the head of the DataFrame to show its current state
+df.describe() # Describe only the numeric columns to see their statistics
+
+🧮 Step 7: Normalization (for PCA and other models)
+
+# Initialize scaler
+scaler = StandardScaler()
+
+# Define columns for scaling (excluding Date and Location)
+cols_for_scaling = ['Rainfall_mm', 'WaterLevel_m', 'SoilMoisture_pct', 'Elevation_m'] # Exclude FloodOccurrence if it's your target variable
+
+# Create a copy of the DataFrame to scale, keeping Date and Location for now if needed later
+df_scaled = df.copy()
+
+# Apply scaling only to the specified numeric columns
+df_scaled[cols_for_scaling] = scaler.fit_transform(df_scaled[cols_for_scaling])
+
+# Preview normalized data
+display(df_scaled.head())
+
+✅ Step 8: Save Cleaned Dataset (For Future Use)
+
+# Select only the processed numeric columns and the target variable for the final preprocessed data
+# Keep Date and Location if needed for merging or indexing later, but based on the user's request,
+# the *data* of dates and location should not be included in the preprocessing *part*.
+# Assuming the user wants to save a file with the processed numeric data and the target variable.
+
+cols_to_save = ['Date','Location','Rainfall_mm', 'WaterLevel_m', 'SoilMoisture_pct', 'Elevation_m', 'FloodOccurrence']
+
+# Create the final DataFrame to save
+df_final_processed = df_scaled[cols_to_save]
+
+
+df_final_processed.to_csv('/content/Preprocessed_Flood_Prediction_NCR_data.csv', index=False)
+print("Cleaned dataset (excluding Date and Location data) saved successfully!")
+
+Histogram - Distribution of Daily Rainfall (2016–2020)
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+df['Date'] = pd.to_datetime(df['Date'])
+
+plt.figure(figsize=(10, 6))
+sns.histplot(data=df, x='Rainfall_mm', bins=50, kde=True)
+plt.title('Histogram of Daily Rainfall (2016-2020)')
+plt.xlabel('Rainfall (mm)')
+plt.ylabel('Frequency')
+plt.grid(True)
+plt.show()
+
+KDE Plot – Water Level Distribution Across All Locations
+
+plt.figure(figsize=(10, 6))
+sns.kdeplot(data=df, x='WaterLevel_m', fill=True)
+plt.title('KDE Plot of Water Level Distribution Across All Locations')
+plt.xlabel('Water Level (m)')
+plt.ylabel('Density')
+plt.grid(True)
+plt.show()
+
+3 Scatter Plot – Rainfall vs. Waterlevel (colored by FloodOccurrence)
+
+plt.figure(figsize=(10, 6))
+sns.scatterplot(data=df, x='Rainfall_mm', y='WaterLevel_m', hue='FloodOccurrence', alpha=0.6)
+plt.title('Scatter Plot of Rainfall vs. Waterlevel (colored by FloodOccurrence)')
+plt.xlabel('Rainfall (mm)')
+plt.ylabel('Water Level (m)')
+plt.grid(True)
+plt.show()
+
+4 Pairplot – Rainfall, SoilMoisture, Waterlevel
+sns.pairplot(df[['Rainfall_mm', 'SoilMoisture_pct', 'WaterLevel_m']])
+plt.suptitle('Pairplot of Rainfall, SoilMoisture, Waterlevel', y=1.02)
+plt.show()
+
+5 Heatmap – Correlation Between Rainfall, Waterlevel, SoilMoisture, Elevation, and FloodOccurrence
+
+plt.figure(figsize=(8, 6))
+correlation_matrix = df[['Rainfall_mm', 'WaterLevel_m', 'SoilMoisture_pct', 'Elevation_m', 'FloodOccurrence']].corr()
+sns.heatmap(correlation_matrix, annot=True, cmap='coolwarm', fmt=".2f")
+plt.title('Heatmap of Correlation Matrix')
+plt.show()
+
+6 Missing Data Matrix/Heatmap – Daily Records
+
+msno.matrix(df)
+plt.title('Missing Data Matrix of Daily Records')
+plt.show()
+
+7 Bar Plot – FloodOccurrence Count by Location
+
+plt.figure(figsize=(10, 6))
+sns.countplot(data=df, x='Location', hue='FloodOccurrence')
+plt.title('Flood Occurrence Count by Location', fontsize=14)
+plt.xlabel('Location')
+plt.ylabel('Count')
+plt.xticks(rotation=45, ha='right')
+plt.tight_layout()
+plt.show()
+
+8 Boxplot – Rainfall Distribution by FloodOccurrence
+
+plt.figure(figsize=(8, 6))
+sns.boxplot(data=df, x='FloodOccurrence', y='Rainfall_mm')
+plt.title('Rainfall Distribution by Flood Occurrence')
+plt.xlabel('Flood Occurrence (0: No Flood, 1: Flood)')
+plt.ylabel('Rainfall (mm)')
+plt.show()
+
+9 Time Series Plot – Daily Rainfall and FloodOccurrence (2016–2020)
+
+fig, ax1 = plt.subplots(figsize=(12, 6))
+
+ax1.plot(df['Date'], df['Rainfall_mm'], label='Daily Rainfall', color='skyblue')
+ax1.set_xlabel('Date')
+ax1.set_ylabel('Rainfall (mm)', color='skyblue')
+ax1.tick_params(axis='y', labelcolor='skyblue')
+
+ax2 = ax1.twinx()
+flood_dates = df[df['FloodOccurrence'] == 1]['Date']
+ax2.scatter(flood_dates, [1] * len(flood_dates), color='red', marker='o', label='Flood Occurrence')
+ax2.set_ylabel('Flood Occurrence', color='red')
+ax2.tick_params(axis='y', labelcolor='red')
+ax2.set_yticks([0, 1])
+ax2.set_yticklabels(['No Flood', 'Flood'])
+
+fig.suptitle('Time Series Plot of Daily Rainfall and Flood Occurrence (2016-2020)', y=1.02)
+fig.legend(loc="upper left", bbox_to_anchor=(0.1, 1.0))
+plt.grid(True)
+plt.show()
+
+10 PCA Plot – Rainfall, SoilMoisture, Waterlevel, Elevation (colored by FloodOccurrence)
+
+from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
+import matplotlib.pyplot as plt
+import seaborn as sns
+import pandas as pd
+
+features = ['Rainfall_mm', 'SoilMoisture_pct', 'WaterLevel_m', 'Elevation_m']
+X = df[features].copy()
+
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X)
+
+pca = PCA(n_components=2)
+principal_components = pca.fit_transform(X_scaled)
+
+pca_df = pd.DataFrame(data=principal_components, columns=['principal_component_1', 'principal_component_2'])
+pca_df['FloodOccurrence'] = df['FloodOccurrence']
+
+plt.figure(figsize=(10, 6))
+sns.scatterplot(data=pca_df, x='principal_component_1', y='principal_component_2', hue='FloodOccurrence', alpha=0.6)
+plt.title('PCA Plot of Environmental Factors (colored by FloodOccurrence)')
+plt.xlabel('Principal Component 1')
+plt.ylabel('Principal Component 2')
+plt.grid(True)
+plt.show()
+
+# Print the principal components (loadings)
+print("\nPrincipal Components (Loadings):")
+print(pd.DataFrame(pca.components_, columns=features, index=['Principal Component 1', 'Principal Component 2']))
