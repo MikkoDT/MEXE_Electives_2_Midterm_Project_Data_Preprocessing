@@ -117,10 +117,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This scatter plot shows the relationship between **reading** and **writing scores** of students.  
-Each dot is a student — **orange** means they **completed test prep**, and **blue** means they **did not**.** |
-| **Insight: Students who finished **test prep** usually scored **higher** in both reading and writing.  
-There’s also a clear **positive link** — students good at reading tend to be good at writing too.** |
+| **Description: This scatter plot shows the relationship between reading and writing scores of students. Each dot represents a student. The orange dots are those who completed test preparation, while the blue dots are those who did not.** |
+| **Insight: Students who finished test prep usually scored higher in both reading and writing. There is also a clear positive relationship—students who are good at reading tend to be good at writing as well.** |
 
 ---
 
@@ -129,8 +127,8 @@ There’s also a clear **positive link** — students good at reading tend to be
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: This strip plot shows how students’ reading scores vary based on their parents’ education levels. Each dot represents one student’s score.** |
+| **Insight: Students whose parents have higher education, such as a bachelor’s or master’s degree, tend to have higher reading scores. Those with parents who only finished high school or some high school usually have lower and more varied scores.** |
 
 ---
 
@@ -139,8 +137,8 @@ There’s also a clear **positive link** — students good at reading tend to be
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: This missingness plot shows that every column has complete data, with no missing values across all 1,000 student records.** |
+| **Insight: The dataset is clean and fully complete, making it ready for further analysis.** |
 
 ---
 
@@ -149,8 +147,8 @@ There’s also a clear **positive link** — students good at reading tend to be
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** |
-| **Insight:** |
+| **Description: This KDE (Kernel Density Estimate) plot displays the distribution of math scores for students based on whether they completed the test preparation course or did not.** |
+| **Insight: Students who completed the test prep tend to have higher math scores, indicating that the preparation course may have had a positive impact on their performance.** |
 
 
 </div>
