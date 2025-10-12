@@ -16,18 +16,15 @@
 
 
 ## 2. Project Overview
-- **Dataset Title:**  
+- **Dataset Title:**   **Netflix Movies and TV Shows**
 
-    **Netflix Movies and TV Shows**
 
-- **Source (URL or reference):**  
+- **Source (URL or reference):**  https://www.kaggle.com/datasets/shivamb/netflix-shows
 
-    https://www.kaggle.com/datasets/shivamb/netflix-shows
 
-- **License/Attribution:**  
+- **License/Attribution:**  **CC0: Public Domain**
 
-     **CC0: Public Domain**
-
+     
 - **Objective:**
 
      To analyze Netflix’s catalog data and reveal patterns in content distribution over the years. This dataset aims to show trends in release years, genres, and content types, highlighting how Netflix’s library has evolved in size, variety, and focus over time.
