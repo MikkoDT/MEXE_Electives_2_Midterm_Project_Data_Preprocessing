@@ -52,12 +52,28 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
   <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="90%" alt="Histogram">
 </p>
 
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
+
 ---
 
 ### 2. KDE Plot: Distribution of Static and Dynamic Object Count
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a6ce64d-dab2-4dfc-9ee9-e4ab7d532025" width="90%" alt="KDE Plot">
 </p>
+
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
 
 ---
 
@@ -68,6 +84,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Scatter Plot">
 </p>
 
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
+
 ---
 
 ### 4. Pair Plot: Static Object Count, Dynamic Object Count, Path Length, and Pathfinding Success
@@ -75,6 +99,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
   <img src="https://github.com/user-attachments/assets/272eca12-1e34-4e83-941f-61119161fefe"
     alt="Pair Plot">
 </p>
+
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
 
 
 ---
@@ -84,6 +116,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
   <img src="https://github.com/user-attachments/assets/8e752a03-d32c-4436-9fe6-ec18e13aa1b4"
        width="90%"
        alt="Correlation Heatmap">
+  
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
 
 ---
 
@@ -95,6 +135,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Missingness Plot">
 </p>
 
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
+
 ---
 
 ### 7. Bar Plot: Computation Time (%) by Pathfinding Algorithm
@@ -104,6 +152,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        width="90%"
        alt="Bar Plot">
 </p>
+
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
 
 ---
 
@@ -115,6 +171,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Violin Plot">
 </p>
 
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
+
 --- 
 
 ### 9. Box Plot: Distribution of Collision Avoidance Rate (%) Across Pathfinding Algorithms
@@ -125,6 +189,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Box Plot">
 </p>
 
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
+
 --- 
 
 ### 10. Group HeatMap: Pathfinding Efficiency, Energy Efficiency,  Collision Avoidance Rate, Daily Success Rate, Computation Time, Pathfinding Algorithm
@@ -134,6 +206,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        width="90%"
        alt="Group HeatMap">
 </p>
+
+<div/>
+
+- Description:
+
+<div/>
+
+- Insight: 
 
 ---
 
