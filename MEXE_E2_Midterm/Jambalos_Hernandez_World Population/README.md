@@ -31,7 +31,8 @@ The following preprocessing steps were applied:
 Each visualization is accompanied by an interpretation:
 1. **HISTOGRAM** – Distribution of population (2022)  
 <img width="692" height="468" alt="image" src="https://github.com/user-attachments/assets/736fbbdf-2c2a-422c-a72b-2665ef5d137c" />
-#Result:
+
+Result:
 The histogram shows that most countries have populations below 100 million. Only a few countries reach populations in the hundreds of millions.
 
 2. **BAR PLOT** – Top 10 most populated countries (2022) 
