@@ -46,6 +46,12 @@ To analyze historical sales performance to identify key trends, measure product 
 ---
 
 ## 4 Visualizations
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8c044618-e56e-4840-863a-cd8a13291157" 
+       alt="output-onlinegiftools (10)" 
+       width="1100" height="290">
+</p>
+
 
 <h3 align="center">Plot a histogram for the distribution of 'Total Sales'
 </h3>
