@@ -224,7 +224,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 - The scatter plot and correlation heatmap both indicate a negative relationship between path length and energy efficiency. Longer paths require more energy, highlighting the importance of optimizing route length to improve the robot’s overall operational performance.
   
-- The bar and violin plots reveal that algorithms with higher collision avoidance rates also show more consistent success outcomes. This suggests that maintaining spatial awareness and adaptive motion control is critical to ensuring reliable navigation under changing obstacle conditions.
+- The bar and violin plots show that both algorithms achieve comparable collision avoidance rates and success outcomes. However, MABC demonstrates slightly more consistent performance, suggesting that its adaptive control contributes to steadier navigation even under varying obstacle conditions.
 
 <div/>
   
