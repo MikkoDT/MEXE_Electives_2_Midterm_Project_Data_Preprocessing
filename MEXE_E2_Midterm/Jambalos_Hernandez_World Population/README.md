@@ -30,14 +30,33 @@ The following preprocessing steps were applied:
 
 Each visualization is accompanied by an interpretation:
 1. **HISTOGRAM** – Distribution of population (2022)  
+<img width="692" height="468" alt="image" src="https://github.com/user-attachments/assets/736fbbdf-2c2a-422c-a72b-2665ef5d137c" />
+
+
 2. **BAR PLOT** – Top 10 most populated countries (2022) 
+
+
 3. **LINE PLOT** – Global population growth (1970–2022)
+
+
 4. **PIE CHART** – Population share by continent (2022)
+
+
 5. **BOX PLOT** – Population spread by continent (2022) 
+
+
 6. **SCATTER PLOT** – Area vs Population
+
+
 7. **HEATMAP** – Correlation 
+
+
 8. **VIOLIN PLOT** – Growth Rate by Continent
+
+
 9. **PAIRPLOT** – Population, Density, and Growth Rate (2022) 
+
+
 10. **Temporal Plot** – Population Change Over Time for Selected Countries
 
 ---
