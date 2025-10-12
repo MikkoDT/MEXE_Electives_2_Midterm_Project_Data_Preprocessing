@@ -57,8 +57,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The histogram above displays the distribution of students’ Math scores. The data follows an approximately normal distribution, with the majority of scores concentrated between 50 and 80. This indicates that most students perform at an average to above-average level. Very few students scored below 30 or above 90, suggesting that extreme performance levels are uncommon.** |
-| **Insight: Overall, the results imply that student performance in Math is well-balanced, with consistent outcomes across the sample. The pattern may reflect effective teaching methods and a solid understanding of the subject among most students. Nonetheless, the small number of low performers may require targeted academic support, while top-performing students could benefit from enrichment opportunities to further enhance their skills.** |
+| **Description:** The histogram above displays the distribution of students’ Math scores. The data follows an approximately normal distribution, with the majority of scores concentrated between 50 and 80. This indicates that most students perform at an average to above-average level. Very few students scored below 30 or above 90, suggesting that extreme performance levels are uncommon.** |
+| **Insight:** Overall, the results imply that student performance in Math is well-balanced, with consistent outcomes across the sample. The pattern may reflect effective teaching methods and a solid understanding of the subject among most students. Nonetheless, the small number of low performers may require targeted academic support, while top-performing students could benefit from enrichment opportunities to further enhance their skills. |
 
 ---
 
@@ -67,8 +67,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The heatmap visualizes the correlation coefficients among Math, Reading, and Writing scores. The values range from 0.80 to 0.95, showing strong positive relationships across all subjects. The highest correlation (0.95) is observed between Reading and Writing scores, indicating that students who perform well in Reading also tend to perform well in Writing.** |
-| **Insight: The strong correlations suggest that language-related skills (Reading and Writing) are closely linked, likely due to shared comprehension and communication abilities. Meanwhile, the moderately strong correlation between Math and the other two subjects implies that while mathematical and language skills are related, they also reflect distinct cognitive strengths. These insights can help educators design integrated learning approaches that reinforce overlapping skills while addressing unique subject challenges.** |
+| **Description:** The heatmap visualizes the correlation coefficients among Math, Reading, and Writing scores. The values range from 0.80 to 0.95, showing strong positive relationships across all subjects. The highest correlation (0.95) is observed between Reading and Writing scores, indicating that students who perform well in Reading also tend to perform well in Writing. |
+| **Insight:** The strong correlations suggest that language-related skills (Reading and Writing) are closely linked, likely due to shared comprehension and communication abilities. Meanwhile, the moderately strong correlation between Math and the other two subjects implies that while mathematical and language skills are related, they also reflect distinct cognitive strengths. These insights can help educators design integrated learning approaches that reinforce overlapping skills while addressing unique subject challenges. |
 
 ---
 
@@ -77,8 +77,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The box plot compares Reading scores between female and male students. Female students generally have a higher median score and less variation in performance compared to males. Male students show a slightly lower median and wider distribution, suggesting more variability in Reading achievement.** |
-| **Insight: Female students tend to outperform male students in Reading, displaying stronger and more consistent results. This may be influenced by differences in reading habits, language engagement, or classroom participation. Understanding these patterns can help educators develop targeted interventions to support male students and sustain female students’ high performance.** |
+| **Description:** The box plot compares Reading scores between female and male students. Female students generally have a higher median score and less variation in performance compared to males. Male students show a slightly lower median and wider distribution, suggesting more variability in Reading achievement. |
+| **Insight:** Female students tend to outperform male students in Reading, displaying stronger and more consistent results. This may be influenced by differences in reading habits, language engagement, or classroom participation. Understanding these patterns can help educators develop targeted interventions to support male students and sustain female students’ high performance. |
 
 ---
 
@@ -87,8 +87,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The pair plot visualizes relationships among Math, Reading, and Writing scores. Each diagonal shows the distribution of scores per subject, while off-diagonal scatterplots reveal strong positive linear relationships between every pair.** |
-| **Insight: Student performance across all three subjects is strongly correlated. Those who excel in one subject tend to perform well in others, implying consistent academic strengths and transferable cognitive skills such as reasoning and comprehension.** |
+| **Description:** The pair plot visualizes relationships among Math, Reading, and Writing scores. Each diagonal shows the distribution of scores per subject, while off-diagonal scatterplots reveal strong positive linear relationships between every pair. |
+| **Insight:** Student performance across all three subjects is strongly correlated. Those who excel in one subject tend to perform well in others, implying consistent academic strengths and transferable cognitive skills such as reasoning and comprehension. |
 
 ---
 
@@ -97,8 +97,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The count chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees.** |
-| **Insight: Most students come from households with moderate educational backgrounds, possibly reflecting broader population patterns. The smaller share of highly educated parents may impact access to learning resources or academic guidance, emphasizing the need for school-based support systems.** |
+| **Description:** The count chart presents the number of students grouped by parental education level. The largest groups come from families where parents completed some college or earned an associate’s degree. Fewer students have parents with bachelor’s or master’s degrees. |
+| **Insight:** Most students come from households with moderate educational backgrounds, possibly reflecting broader population patterns. The smaller share of highly educated parents may impact access to learning resources or academic guidance, emphasizing the need for school-based support systems. |
 
 ---
 
@@ -107,8 +107,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This heatmap shows the average student scores based on parental education and ethnicity (A–E). Darker colors mean higher scores. Students with parents holding college or master’s degrees generally perform better, while those with less educated parents score lower.** |
-| **Insight:The study shows that students with more educated parents perform better in school. Ethnic groups D and E also scored higher, suggesting that culture, family support, resources, and motivation greatly influence student success.** |
+| **Description:** This heatmap shows the average student scores based on parental education and ethnicity (A–E). Darker colors mean higher scores. Students with parents holding college or master’s degrees generally perform better, while those with less educated parents score lower. |
+| **Insight:** The study shows that students with more educated parents perform better in school. Ethnic groups D and E also scored higher, suggesting that culture, family support, resources, and motivation greatly influence student success. |
 
 ---
 
@@ -117,8 +117,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This scatter plot shows the relationship between reading and writing scores of students. Each dot represents a student. The orange dots are those who completed test preparation, while the blue dots are those who did not.** |
-| **Insight: Students who finished test prep usually scored higher in both reading and writing. There is also a clear positive relationship—students who are good at reading tend to be good at writing as well.** |
+| **Description:** This scatter plot shows the relationship between reading and writing scores of students. Each dot represents a student. The orange dots are those who completed test preparation, while the blue dots are those who did not. |
+| **Insight:** Students who finished test prep usually scored higher in both reading and writing. There is also a clear positive relationship—students who are good at reading tend to be good at writing as well. |
 
 ---
 
@@ -127,8 +127,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This strip plot shows how students’ reading scores vary based on their parents’ education levels. Each dot represents one student’s score.** |
-| **Insight: Students whose parents have higher education, such as a bachelor’s or master’s degree, tend to have higher reading scores. Those with parents who only finished high school or some high school usually have lower and more varied scores.** |
+| **Description:** This strip plot shows how students’ reading scores vary based on their parents’ education levels. Each dot represents one student’s score. |
+| **Insight:** Students whose parents have higher education, such as a bachelor’s or master’s degree, tend to have higher reading scores. Those with parents who only finished high school or some high school usually have lower and more varied scores. |
 
 ---
 
@@ -137,8 +137,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This missingness plot shows that every column has complete data, with no missing values across all 1,000 student records.** |
-| **Insight: The dataset is clean and fully complete, making it ready for further analysis.** |
+| **Description:** This missingness plot shows that every column has complete data, with no missing values across all 1,000 student records. |
+| **Insight:** The dataset is clean and fully complete, making it ready for further analysis. |
 
 ---
 
