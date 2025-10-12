@@ -1,21 +1,21 @@
 ## 1. Group Information
 - **Group Name:**
 
-  GG
+  - GG
 
 - **Members:**  
 
-  Garcia, Ron Ivan
+  - Garcia, Ron Ivan
 
-  Gracela, Jharry
+  - Gracela, Jharry
 
 - **Assigned Theme:**
 
-  School
+  - School
 
 - **Topic:** 
 
-  Students Performance in Exams
+  - Students Performance in Exams
 
 ## 2. Project Overview
 - **Dataset Title:** 
@@ -35,68 +35,128 @@
   The core objective of scrutinizing the dataset: Students Performance in Exams is to identify the non-academic factors that may have an impact on students exam success. This data set aims to assess how socio-economic variables affects overall studentachievement.
 
 ## 3. Preprocessing Summary
-- **Feature Engineering** - Creates composite scores and binary column to indicate if students passed all three subjects.
-- **Data Cleaning** - Handles missing values, numerical scores, and categorical features.
-- **Categorical Encoding** - Converts non-ordinal variables into numerical format. 
+- **Feature Engineering**
+
+  Creates composite scores and binary column to indicate if students passed all three subjects.
+  
+- **Data Cleaning**
+  
+  Handles missing values, numerical scores, and categorical features.
+
+- **Categorical Encoding**
+
+  Converts non-ordinal variables into numerical format.
+  
 ## 4. Visualizations
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 1: Histogram - Math Score Distribution</h3>
 <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/8c99ef20-7d5e-4dd9-9a5c-64cc48e99ee8" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
 
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 2: Heatmap -  Score Correlation</h3>
 <img width="533" height="435" alt="image" src="https://github.com/user-attachments/assets/ae471bce-5796-4edd-9aa7-446354e1dc34" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 3: Box Plots - Gender vs. Reading Score</h3>
 <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/440afeb3-a04f-4829-90ff-405eb40d0c91" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
 
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 4: Pair Plot - Score Relationships</h3>
 <img width="740" height="741" alt="image" src="https://github.com/user-attachments/assets/d49f4cac-d560-4467-8fbc-c8dd429ff0ab" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 5: Count Plot - Parental Level Education</h3>
 <img width="954" height="547" alt="image" src="https://github.com/user-attachments/assets/9f85d085-9032-4ca7-934e-5addbed7634f" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
 
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 6: Grouped Heatmap - Average Score by Parental Education</h3>
 <img width="1036" height="624" alt="image" src="https://github.com/user-attachments/assets/8a2a6006-2ab0-4649-9a9e-b00e6f450803" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 7: Scatter Plot - Reading vs. Writing Scores</h3>
 <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/7078c39a-7da0-4489-af00-563c72033ffc" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
 
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 8: Strip Plot - Distribution of Individual Reading Scores</h3>
 <img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/42b73589-934e-4c5a-8223-10b6bd0e5857" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 9: Missingness Plot - Data Absence</h3>
 <img width="2062" height="947" alt="image" src="https://github.com/user-attachments/assets/ac5cbd62-127b-44d5-be45-52bd05ce40e9" />
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
 
 ---
 
 <h3 id="visualization-1-histogram-plot">Visualization 10: KDE Plot - Test Prep Course vs. Math Score</h3>
 <img width="584" height="455" alt="image" src="https://github.com/user-attachments/assets/f007691c-f695-4e52-b91b-bb5a9b2e2a1f" />
 
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 
 </div>
 
   
 ## 5. Key Insights
-- 3–5 main findings from your data.  
+
+  
+    
+</dl>
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
