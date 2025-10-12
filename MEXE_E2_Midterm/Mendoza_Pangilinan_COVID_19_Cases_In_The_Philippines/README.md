@@ -10,7 +10,7 @@
 
 ## 2. Project Overview
 - **Dataset Title:**
-  - Covid 19 Cases In The Philippines
+  - Case_Information
 - **Source (URL or reference):** https://www.kaggle.com/datasets/cvronao/covid19-philippine-dataset
   
 - **License/Attribution:** Data files © Original Authors  
