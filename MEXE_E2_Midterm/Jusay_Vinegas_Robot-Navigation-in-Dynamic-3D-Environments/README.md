@@ -24,7 +24,7 @@
 ---
 
 ## 🪜 3. Preprocessing Summary
-- List preprocessing steps you applied.
+
 - Feature Engineering:
 The raw coordinates of the start and destination positions (X, Y, Z) are not directly useful for analysis. They are converted into derived features such as the Shortest Possible Path and Pathfinding Efficiency (%), which offer more meaningful insights in each pathfinding algorithm performance.
 
