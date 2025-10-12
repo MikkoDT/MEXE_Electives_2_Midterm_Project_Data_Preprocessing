@@ -94,6 +94,84 @@ Summarization:
 | **Insight:** |
 
 ---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 5: Histogram - Correlation Between Rainfall, Waterlevel, SoilMoisture, Elevation, and FloodOccurrence</h3>
+<img width="728" height="631" alt="download" src="https://github.com/user-attachments/assets/78ea7529-489c-4366-b728-4810dc64409d" />
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 6: Histogram - Missing Data Matrix/Heatmap</h3>
+<img width="862" height="547" alt="download" src="https://github.com/user-attachments/assets/5c3c424b-af2c-4b90-8c62-34b172559d77" />
+
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 7: Histogram - FloodOccurrence Count by Location</h3>
+<img width="989" height="590" alt="download" src="https://github.com/user-attachments/assets/3af0f16d-6541-4431-b5c2-d64e6bd99942" />
+
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 8: Histogram - Rainfall Distribution by FloodOccurrence</h3>
+<img width="686" height="547" alt="download" src="https://github.com/user-attachments/assets/131c033d-d1e4-4af7-9b27-969724fff7c5" />
+
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 9: Histogram - Daily Rainfall and FloodOccurrence (2016–2020)</h3>
+<img width="1087" height="609" alt="download" src="https://github.com/user-attachments/assets/00e9526e-b0a4-4660-be33-538b5150bd35" />
+
+
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
+---
+<div align="center">
+
+<h3 id="visualization-1-histogram-plot">Visualization 10: Histogram - Rainfall, SoilMoisture, Waterlevel, Elevation</h3>
+<img width="857" height="547" alt="download" src="https://github.com/user-attachments/assets/60333382-f8bc-452a-a22d-1de94e89e3c7" />
+
+
+
+
+| **Key Findings and Analysis** |
+| :--- |
+| **Description:** |
+| **Insight:** |
+
 
 ## 5️⃣ Key Insights
 Summarize the 3–5 most important things you discovered from the data.
