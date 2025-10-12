@@ -61,19 +61,19 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 3. Scatter Plot: 
+### 3. Scatter Plot: Pathfinding Efficiency (%) vs Path Length (m)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9f953789-8d7d-40cd-9ce4-2a80b2da501b"
+  <img src="https://github.com/user-attachments/assets/d32e0032-f84b-4ae2-9d6b-2a0d160cfc6b"       width="90%"
        width="90%"
        alt="Scatter Plot">
 </p>
 
 ---
 
-### 4. Pair Plot:  Pathfinding Efficiency (%) vs Path Length (m)
+### 4. Pair Plot: Static Object Count, Dynamic Object Count, Path Length, and Pathfinding Success
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d32e0032-f84b-4ae2-9d6b-2a0d160cfc6b"       width="90%"
-       alt="Pair Plot">
+  <img src="https://github.com/user-attachments/assets/272eca12-1e34-4e83-941f-61119161fefe"
+    alt="Pair Plot">
 </p>
 
 
@@ -81,14 +81,13 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ### 5. Correlation Heatmap
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/211faa74-ddf3-4eb1-890a-fb9bbfc3ac6c"
+  <img src="https://github.com/user-attachments/assets/8e752a03-d32c-4436-9fe6-ec18e13aa1b4"
        width="90%"
        alt="Correlation Heatmap">
-</p>
 
 ---
 
-### 6. Missingness Plot
+### 6. Missingness Plot: Missing Data Overview
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0c7e3444-56cc-4097-9c3d-a7643e7901b7"
@@ -98,7 +97,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 7. Bar Plot
+### 7. Bar Plot: Computation Time (%) by Pathfinding Algorithm
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1af865f5-a7a3-4f69-a424-41c52266ca9e"
@@ -108,7 +107,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 8. Violin Plot
+### 8. Violin Plot: Distribution of Daily Success Rate(%) Across Pathfinding Algorithm
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1af865f5-a7a3-4f69-a424-41c52266ca9e"
@@ -126,7 +125,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 
 
-### 10. Group HeatMap
+### 10. Group HeatMap: Average Performance Metrics Comparison by Pathfinding Algorithm
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b8149794-5f27-44f8-9b68-d8b0a1f0eb07"
