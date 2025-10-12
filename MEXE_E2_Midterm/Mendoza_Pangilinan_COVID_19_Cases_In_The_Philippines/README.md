@@ -120,7 +120,7 @@
 ### 9. Missingness Plot (Across Columns)
 **Description:** Visualizes missing vs. complete data across key variables.  
 
-/><img width="960" height="617" alt="newplot (9)" src="https://github.com/user-attachments/assets/fe8e059d-70c0-4f39-9d52-f70beabbd143" />
+<img width="960" height="617" alt="newplot (9)" src="https://github.com/user-attachments/assets/fe8e059d-70c0-4f39-9d52-f70beabbd143" />
 
 
 
