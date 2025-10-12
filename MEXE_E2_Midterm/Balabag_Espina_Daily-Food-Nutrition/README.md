@@ -8,7 +8,7 @@
 
 ## 2. Project Overview
 - **Dataset Title:** Daily Food & Nutrition Dataset
-- **Source (URL or reference):**  
+- **Source (URL or reference):**  www.kaggle.com/datasets/adilshamim8/daily-food-and-nutrition-dataset
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
