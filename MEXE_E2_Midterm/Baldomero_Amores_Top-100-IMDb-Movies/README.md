@@ -97,7 +97,7 @@ The pair decided on integrating these preprocessing techniques:
  <img width="1189" height="590" alt="image" src="https://github.com/user-attachments/assets/4a51eb2f-8170-431d-94b4-43bd485711fa" />  <!--- Box Plot Directors-->
 
  #### Observation on analysing Box Plots of Genre on Box Office Contribution and Director Box Office Contribution:
-- text (isa lang, yung pinaka concise)
+- The box plots show that Action and Drama genres dominate with the highest earnings, whereas Thriller, Comedy, and Animation generate lower but more consistent revenues. Peter Jackson and Christopher Nolan lead in box office revenue, while classic directors earn less.
 
 <h3 align="center">  Histogram – Distribution of IMDb Ratings per Genre </h3>
 
@@ -105,14 +105,14 @@ The pair decided on integrating these preprocessing techniques:
 <img width="988" height="595" alt="image" src="https://github.com/user-attachments/assets/94934a81-830b-43a8-8980-fd2e40e14353" />  <!---Histogram of Genres-->
 
 #### Observation on analysing Histogram:
-- text (isa lang yung pinaka concise)
+- The Hisrtogram plot shows that Western, Action, and History genres have the highest average IMDb ratings, indicating they are generally well-received by audiences. Meanwhile, genres like Sport, Film-Noir, and Horror have slightly lower ratings but still remain above 8, suggesting overall strong performance across all genres. The small variation in ratings implies that most genres in the dataset maintain consistently high audience approval.
 
 <h3 align="center">  Pair Plot - Relationships between numerical features in the Top 100 Movies </h3>
 
 <img width="1963" height="2031" alt="image" src="https://github.com/user-attachments/assets/0e95fcbe-923b-4e6f-932c-915cb9740938" />  <!--- Pair plot of all numerical features-->
 
  #### Observation on analysing Pair Plot relationship of all numerical features:
-- text (isa lang, yung pinaka concise)
+- The pair plot shows moderate positive correlations among IMDb Rating, Rotten Tomatoes %, and Metacritic Score, suggesting consistency between critics and audiences. Box Office ($M) slightly rises with higher ratings and Oscars Won, while Runtime and Year show weak relationships with other features.
   
 <h3 align="center">  Cluster – Number of Movies Released per Year </h3>
   
