@@ -24,7 +24,7 @@
 ---
 
 ## 🪜 3. Preprocessing Summary
-
+- List preprocessing steps you applied.
 - Feature Engineering:
 The raw coordinates of the start and destination positions (X, Y, Z) are not directly useful for analysis. They are converted into derived features such as the Shortest Possible Path and Pathfinding Efficiency (%), which offer more meaningful insights in each pathfinding algorithm performance.
 
@@ -52,11 +52,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A histogram comparing the distribution of path lengths for successful vs unsuccessful paths.
 
 <div/>
 
-- Insight: 
+- Insight: Successful pathfinding tends to occur more frequently at shorter path lengths, implying that longer routes increase the chance of failure. 
 
 ---
 
@@ -67,11 +67,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A kernel density estimation plot showing the relationship between starting positions and dynamic object counts.
 
 <div/>
 
-- Insight: 
+- Insight: Regions with higher dynamic object counts are clustered in specific start zones, suggesting certain starting areas are more obstacle-dense and harder to navigate 
 
 ---
 
@@ -84,11 +84,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A scatter plot examining how path length relates to energy effeciency.
 
 <div/>
 
-- Insight: 
+- Insight: There's a inversely proportional correlation — as the path lenth increases, energy effeciency decreases, showing that longer travel distances consume more energy
 
 ---
 
@@ -100,11 +100,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A pair plot showing relationships between several key parameters such as path length, effeciency, and collision rate.
 
 <div/>
 
-- Insight: 
+- Insight: Strong associations appear between shorter paths, higher effeciency, and fewer collisions — indicating well-optimized routes improve overall success.
 
 
 ---
