@@ -137,8 +137,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** This missingness plot shows that every column has complete data, with no missing values across all 1,000 student records. |
-| **Insight:** The dataset is clean and fully complete, making it ready for further analysis. |
+| **Description:** The missingness plot shows complete data across all 1,000 student records, with no missing values in any column. |
+| **Insight:** The dataset is clean and complete, ready for further analysis. |
 
 ---
 
@@ -147,8 +147,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: This KDE (Kernel Density Estimate) plot displays the distribution of math scores for students based on whether they completed the test preparation course or did not.** |
-| **Insight: Students who completed the test prep tend to have higher math scores, indicating that the preparation course may have had a positive impact on their performance.** |
+| **Description: The KDE plot shows the distribution of math scores for students who completed the test prep course versus those who did not.** |
+| **Insight: Students who completed test prep generally scored higher in math, suggesting the course positively influenced performance.** |
 
 
 </div>
