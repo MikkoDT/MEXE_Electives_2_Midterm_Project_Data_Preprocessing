@@ -146,11 +146,15 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 
 
 ## 5. Key Insights
-- Most schools are concentrated in urbanized and densely populated regions such as NCR and Region IV-A.
-- Public schools dominate nationwide, but private schools are clustered in major cities.
-- Rural education access remains present but comparatively limited.
-- Data completeness varies some fields like District and Subclassification are inconsistently reported.
-- Categorical data diversity supports cluster differentiation, as seen in PCA projections.
+- **Regional Imbalance:** Educational infrastructure is unevenly distributed — urban regions have significantly more schools than rural ones, showing a gap in accessibility.
+- **Urban Dominance:** Most schools are located in partially urban or urban settings, suggesting that population density and economic activity influence school concentration.
+- **Public Sector Dependence:** The dominance of public schools indicates that many Filipino students rely on government-supported education, especially outside major cities.
+- **Private School Clustering:** Private schools are concentrated in key metropolitan areas like NCR and Region IV-A, reflecting higher demand and income levels in those regions.
+- **Rural Representation:** Although fewer in number, rural schools play a crucial role in reaching underserved communities, showing government effort to ensure inclusivity.
+- **Data Consistency:** The cleaned dataset shows uniform capitalization and complete values, which strengthens the accuracy of the visualization and analysis.
+- **Cluster Differentiation (PCA Result):** The PCA scatter plot indicates that each school sector (Public, Private, SUCs/LUCs) has distinct characteristics, meaning the data captures real structural differences between these types.
+- **Educational Density Hotspots:** Regions IV-A, NCR, and Region III emerge as educational hubs, suggesting better access, infrastructure, and possibly higher educational quality.
+- **Regional Outliers:** Regions like CAR and Caraga have significantly fewer schools, highlighting potential areas for educational investment or development.
 ## 6. How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`
