@@ -28,9 +28,9 @@
   <img src="https://github.com/user-attachments/assets/eaba7276-553d-42e5-bab5-49f9849622c0"></p>
 
 
-**Description:** Shows how frequently different sales amounts occur in the dataset.
+- **Description:** Shows how frequently different sales amounts occur in the dataset.
 
-**Insight:** Most transactions are low-value sales, with only a few high-value outliers, indicating right-skewed sales distribution.
+- **Insight:** Most transactions are low-value sales, with only a few high-value outliers, indicating right-skewed sales distribution.
 
 
 **2. KDE Plot: Distribution of Sales**
