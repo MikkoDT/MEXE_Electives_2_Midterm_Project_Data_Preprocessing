@@ -1,0 +1,5 @@
+pandas
+LabelEncoder
+matplotlib.pyplot
+seaborn
+numpy
