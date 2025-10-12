@@ -41,7 +41,7 @@
   
 - **Data Cleaning**
   
-  Handles missing values, numerical scores, and categorical features.
+  Handles data gaps, standardizes numeric scores, and encodes categorical fields for consistency.
 
 - **Categorical Encoding**
 
