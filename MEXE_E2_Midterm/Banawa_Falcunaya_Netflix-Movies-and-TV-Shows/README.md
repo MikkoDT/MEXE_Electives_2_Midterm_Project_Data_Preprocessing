@@ -86,7 +86,7 @@ Visualizes missing values in the dataset.
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f387c910-f499-4fa9-b8cb-e54c48acd459" width="800">
 
-Some metadata fields (like director or cast) have significant missing data, which can impact deeper trend analysis.
+It highlights that most details such as title, type, release year, and genre are complete, while only a few fields like the date a title was added or the number of seasons have missing information.
 
 ----
 
