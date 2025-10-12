@@ -46,7 +46,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 1. Histogram
+### 1. Histogram: Distribution of Path Length (m) by Pathfinding Success
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="90%" alt="Histogram">
@@ -54,14 +54,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 2. KDE Plot
+### 2. KDE Plot: Distribution of Static and Dynamic Object Count
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a6ce64d-dab2-4dfc-9ee9-e4ab7d532025" width="90%" alt="KDE Plot">
 </p>
 
 ---
 
-### 3. Scatter Plot
+### 3. Scatter Plot: 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9f953789-8d7d-40cd-9ce4-2a80b2da501b"
        width="90%"
@@ -70,12 +70,12 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ---
 
-### 4. Pair Plot
+### 4. Pair Plot:  Pathfinding Efficiency (%) vs Path Length (m)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/718698d1-d618-4fae-a3b3-de71bf02f9a4"
-       width="90%"
+  <img src="https://github.com/user-attachments/assets/d32e0032-f84b-4ae2-9d6b-2a0d160cfc6b"       width="90%"
        alt="Pair Plot">
 </p>
+
 
 ---
 
