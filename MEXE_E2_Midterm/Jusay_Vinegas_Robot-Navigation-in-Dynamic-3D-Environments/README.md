@@ -42,7 +42,10 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 ## 📊 4. Visualizations
 - Total: **10**  
-- Short description + insight for each plot.  
+- Short description + insight for each plot.
+<img width="562" height="455" alt="image" src="https://github.com/user-attachments/assets/e0507a39-559e-4d67-8c2a-e66d22b5cee9" />
+
+<img width="612" height="547" alt="image" src="https://github.com/user-attachments/assets/d435ffda-fe82-421e-9ffa-5f011f7c7072" />
 
 ---
 
