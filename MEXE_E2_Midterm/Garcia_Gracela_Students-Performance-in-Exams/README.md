@@ -155,11 +155,28 @@
 
   
 ## 5. Key Insights
-- Reading and writing scores are strongly correlated — students who perform well in reading tend to also perform well in writing.
-- Completion of test preparation courses is associated with modestly higher average scores, particularly in reading and writing.
-- Higher levels of parental education generally correspond with higher average student performance across all subjects. 
-- Gender differences exist for specific subjects (e.g., reading) but magnitude should be reported with sample statistics (median, IQR) and significance tests.
-- A non-negligible number of students fall below the *passed_all* threshold, indicating potential areas for targeted academic interventions.
+
+### 1. Preparation Effectiveness
+
+  The Test Preparation is Highly Effective. Students who completed the test preparation course evidently scored higher across all three subjects (Math, Reading, and Writing) than does who did not. This indicated a strong positive correlation between the test preparation and performance in test.
+
+### 2. Parental Education Level Matters
+
+  There is a positive correlation between the highest level of parental education and student scores. Students whose parents have a degree generally outperforms those whose parents only completed high school
+
+
+### 3. Socio-Economic Disparity
+
+  The disparity on Socio-Economic status is evident as students who receive "standard" lunch outperforms students who receive "Free/reduced" lunch. It highlights a pronounced influence of socio-economic status on the academic outcome of a student.
+
+### 4. Math Score Variability
+
+  Math is distinguished as the most variable subject as its distribution has the widest spread and lowest average. We could infer that it is the most challenging or variable subject for students.
+
+### 5. Gender Performance Split
+
+  The trend about gender performance is visible as female students typically score higher and Reading and Writing, while male students generally score higher in Math.
+
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
