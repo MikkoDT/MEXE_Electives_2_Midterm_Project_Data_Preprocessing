@@ -44,16 +44,22 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 - Total: **10**  
 - Short description + insight for each plot.
 
+---
+
 ### 1. Histogram
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="90%" alt="Histogram">
 </p>
 
+---
+
 ### 2. KDE Plot
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a6ce64d-dab2-4dfc-9ee9-e4ab7d532025" width="90%" alt="KDE Plot">
 </p>
+
+---
 
 ### 3. Scatter Plot
 <p align="center">
@@ -62,6 +68,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Scatter Plot">
 </p>
 
+---
+
 ### 4. Pair Plot
 <p align="center">
   <img src="https://github.com/user-attachments/assets/718698d1-d618-4fae-a3b3-de71bf02f9a4"
@@ -69,6 +77,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Pair Plot">
 </p>
 
+---
 
 ### 5. Correlation Heatmap
 <p align="center">
@@ -76,6 +85,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        width="90%"
        alt="Correlation Heatmap">
 </p>
+
+---
 
 ### 6. Missingness Plot
 
@@ -85,6 +96,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Missingness Plot">
 </p>
 
+---
 
 ### 7. Bar Plot
 
@@ -94,12 +106,33 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Bar Plot">
 </p>
 
+---
+
+### 8. Violin Plot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1af865f5-a7a3-4f69-a424-41c52266ca9e"
+       width="90%"
+       alt="Violin Plot">
+</p>
+
+### 9. Box Plot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/40da3ca7-6339-444a-930b-63d7c7d16fc9"
+       width="90%"
+       alt="Box Plot">
+</p>
 
 
 
+### 10. Group HeatMap
 
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b8149794-5f27-44f8-9b68-d8b0a1f0eb07"
+       width="90%"
+       alt="Group HeatMap">
+</p>
 
 ---
 
