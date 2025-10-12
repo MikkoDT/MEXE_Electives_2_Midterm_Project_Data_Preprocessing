@@ -1,4 +1,4 @@
-## 1. Group Information
+## :one: Group Information
 - **Group Name:** NutriGPT
 - **Members:**
     - Earl Yuan L. Balabag
@@ -6,14 +6,14 @@
 - **Assigned Theme:** Food
 - **Topic:** Food & Nutrition
 
-## 2. Project Overview
+## :two: Project Overview
 - **Dataset Title:** Daily Food & Nutrition Dataset
 - **Source (URL or reference):**  www.kaggle.com/datasets/adilshamim8/daily-food-and-nutrition-dataset
-- **License/Attribution:**  
-- **Objective:** (1–2 sentences about what you want to show with this dataset)
-    - Compare and categorize food items based on nutritional content to reveal groupings, category differences, and missing data insights.
+- **License/Attribution:** No License Specified / All Rights Reserved.
+- **Objective:** 
+    - This project aims to analyze daily food intake and nutritional values to identify patterns in calories, protein, and fat across meals and food categories. It also uses clustering to group foods based on their nutritional profiles, providing insights for diet analysis and health-related applications.
 
-## 3. Preprocessing Summary
+## :three: Preprocessing Summary
  🧹1. Handling Missing Values
    - This technique identifies and resolves gaps in the dataset caused by missing or incomplete entries. Missing values can distort analyses, so they are either filled using statistical methods (mean, median, mode) or removed if minimal.
 
@@ -23,13 +23,13 @@
 ⚖️ 3. Feature Scaling / Normalization
    - Feature scaling adjusts the range of numeric features so they are comparable in magnitude. Normalization (e.g., Min-Max scaling) ensures all values fall within a standard range, improving the accuracy of visual analysis and machine learning models.
 
-## 4. Visualizations
+## :four: Visualizations
 - Total: **10**  
 - Short description + insight for each plot.  
 
-## 5. Key Insights
+## :five: Key Insights
 - 3–5 main findings from your data.  
 
-## 6. How to Run
+## :six: How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`. 
