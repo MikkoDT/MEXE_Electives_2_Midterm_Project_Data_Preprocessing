@@ -162,7 +162,7 @@
 - A non-negligible number of students fall below the *passed_all* threshold, indicating potential areas for targeted academic interventions.
 
 ## 6. How to Run
-- Open the notebook in Google Colab or your local Jupyter setup.  
+- Open the notebook in Google Colab.  
 - Install the required libraries using `pip install -r requirements.txt`.  
 - Make sure the file **StudentPerformance.csv** is in the `data/` folder (or update the path if it’s somewhere else).
-
+- Run all the cells in order to see the analysis, visualizations, and results.
