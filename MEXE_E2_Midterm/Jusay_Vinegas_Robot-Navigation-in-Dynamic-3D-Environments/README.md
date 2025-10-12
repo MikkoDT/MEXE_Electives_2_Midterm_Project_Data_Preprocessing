@@ -44,7 +44,12 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 - Total: **10**  
 - Short description + insight for each plot.
 
-1. Histogram
+### 1. Histogram
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="562" height="455" alt="Environment Pair Plot">
+</p>
+
 
 
 ---
