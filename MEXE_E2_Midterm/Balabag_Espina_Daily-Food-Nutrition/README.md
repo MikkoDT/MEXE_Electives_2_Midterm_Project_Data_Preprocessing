@@ -1,4 +1,5 @@
-## :one: Group Information
+# 🥗💪Midterm Project: Daily Food Nutrition Dataset💪🥗
+## :one: 📔 Group Information
 - **Group Name:** NutriGPT
 - **Members:**
     - Earl Yuan L. Balabag
@@ -6,14 +7,14 @@
 - **Assigned Theme:** Food
 - **Topic:** Food & Nutrition
 
-## :two: Project Overview
+## :two: 📖 Project Overview
 - **Dataset Title:** Daily Food & Nutrition Dataset
 - **Source (URL or reference):**  www.kaggle.com/datasets/adilshamim8/daily-food-and-nutrition-dataset
 - **License/Attribution:** No License Specified / All Rights Reserved.
 - **Objective:** 
     - <p align="justify">This project aims to analyze daily food intake and nutritional values to identify patterns in calories, protein, and fat across meals and food categories. It also uses clustering to group foods based on their nutritional profiles, providing insights for diet analysis and health-related applications.
 
-## :three: Preprocessing Summary
+## :three: 💻 Preprocessing Summary
 ### 🧹1. Handling Missing Values
    - <p align="justify"> This technique identifies and resolves gaps in the dataset caused by missing or incomplete entries. Missing values can distort analyses, so they are either filled using statistical methods (mean, median, mode) or removed if minimal.
 
@@ -23,11 +24,46 @@
 ### ⚖️ 3. Feature Scaling / Normalization
    - <p align="justify"> Feature scaling adjusts the range of numeric features so they are comparable in magnitude. Normalization (e.g., Min-Max scaling) ensures all values fall within a standard range, improving the accuracy of visual analysis and machine learning models.
 
-## :four: Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+## :four: 📋 Visualizations
+### 📊 1. Histogram – Distribution of Calories across all Food Items 
+* Shows the distribution of calories across all food items.
+<p align="center"><img width="773" height="471" alt="image" src="https://github.com/user-attachments/assets/f2750023-027f-4d2f-9f43-f10afa1feec5" />
+<p align="center"> The data suggests that food items are distributed roughly equally across all the standardized calorie bins between the minimum (0.0) and maximum (1.0) values. The average standardized calorie value for a food item in this dataset is 0.5.
+    
+---
+    
+### 📈 2. KDE Plot – Distribution of Protein and Carbohydrates
+* Visualizes the smooth probability distribution of proteins or carbohydrates.
+<p align="center"> <img width="779" height="471" alt="image" src="https://github.com/user-attachments/assets/f108940d-2229-428b-9582-e8f8dc21df72" />
+<p align="center"> The data suggests that once standardized to a 0-to-1 scale, the relative frequency of the food items at any given level of protein is nearly identical to the relative frequency of food items at the same level of carbohydrates. Both nutrients exhibit a highly uniform distribution.
 
-## :five: Key Insights
+---
+
+### 🥩 3. Scatter Plot – Calories vs. Protein
+* This scatter plot shows the relationship between calorie content and the amount of protein consumed with each food item.
+<p align="center"> <img width="1120" height="532" alt="image" src="https://github.com/user-attachments/assets/10829c69-7889-450b-b949-f102068eb388" />
+<p align="center"> The scatter plot shows the relationship between calorie content and protein levels across different meal types (Breakfast, Lunch, Snack, and Dinner). The points appear widely dispersed, indicating no strong linear relationship between calories and protein content. Meals of all types span a similar range of calorie and protein values, suggesting that meal classification is not primarily determined by nutritional composition but likely by portion size or timing.
+
+---
+
+### 🍱 4. Pairplot – Relationships between Calories, Protein, Fat, Carbohydrates.
+* Reveals pairwise relationships among calories, protein, fat, and carbohydrates.
+<p align="center"><img width="986" height="1023" alt="image" src="https://github.com/user-attachments/assets/24fbf966-299c-48f9-9ea3-1c26c692cdf9" />
+<p align="center">The pairplot shows that all four nutrients are fairly evenly distributed, with no strong patterns or correlations between them. This suggests a diverse dataset where calorie, protein, fat, and carbohydrate contents vary independently across different food items.
+
+---
+
+### 🔥 5. Correlation Heatmap – Correlation between Calories, Protein, Fat, Sodium, Sugars, etc.
+* Highlights correlations between key nutrients like calories, protein, fat, sodium, and sugars.
+<p align="center"><img width="738" height="641" alt="image" src="https://github.com/user-attachments/assets/ba7591fe-d88f-4550-bdb0-dfa7fea32d7c" />
+<p align="center">The correlation heatmap shows that all the nutrient variables have very weak or near-zero correlations with each other. This means that in this dataset, changes in one nutrient (e.g., Calories) do not strongly influence or predict changes in others. Essentially, each nutritional attribute appears to vary independently, suggesting that the food items are diverse in composition rather than following consistent nutritional patterns.
+
+---
+
+### 🧩 6. Missingness Plot – Check missing data across all nutrition columns.
+
+
+## :five: 🗝️ Key Insights
 ### Consistent Nutrient Intake Across Meals
   - <p align="justify"> Protein, fat, and calorie distributions are fairly consistent across Breakfast, Lunch, Dinner, and Snack, with no single meal type dominating nutrient intake.
 ### Relative Nutritional Clusters
@@ -39,6 +75,6 @@
 ### Normalized Data Limits Absolute Interpretation
   - <p align="justify"> Because all features are normalized, insights are relative within the dataset, making clustering and comparisons meaningful in context but not in absolute nutritional units.  
 
-## :six: How to Run
+## :six: ⚙️ How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`. 
