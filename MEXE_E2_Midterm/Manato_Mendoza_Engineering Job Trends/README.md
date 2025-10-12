@@ -139,10 +139,18 @@ Clusters of higher points indicate regions with stronger salary demand, often co
 
 ### 10. **Skill Clustering – Grouping by Required Skills**  
    #### <p align = "center"> Clusters jobs based on skill similarity using K-Means. </p>
-<img width="724" height="479" alt="ClusterPlot" src="https://github.com/user-attachments/assets/93f6607e-2bb0-4138-a546-b9d752daa8ed" />
+
+<img width="692" height="551" alt="StaticCluster" src="https://github.com/user-attachments/assets/2b1789da-8a49-4e09-a308-bf3c1db0431e" />
+<img width="898" height="465" alt="interactive" src="https://github.com/user-attachments/assets/795023e8-2c18-46a1-bc6d-7ea9ef3c3fd7" />
 
    
-   #### <p align = "center"> Skill clusters reveal specialization categories such as software development, data science, and cloud engineering. </p> 
+   #### <p align = "center"> Skill clusters reveal specialization categories such as software development, data science, and cloud engineering. This helps identify which skill combinations frequently appear together and how diverse the job market is across technical areas.</p> 
+</p>**Cluster ID meaning**</p>
+   </p> 0: 'Data Analyst Roles'</p>
+   </p> 1: 'Web Development Jobs'</p>
+   </p> 2: 'Mechanical/Robotics'</p>
+   </p> 3: 'Cloud & DevOps'</p>
+   </p> 4: 'Machine Learning Engineers'</p>
 
 ---
 
