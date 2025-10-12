@@ -195,9 +195,14 @@ Summarize the 3–5 most important things you discovered from the data.
 Explain how anyone can replicate your notebook.
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/<your-repo-link>.git
+Required File Preparations
+Download: Flood_Prediction_NCR_Philippines.csv
+Download: Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
 
-# 2. Open the notebook in Google Colab
-# 3. Install dependencies
-pip install -r requirements.txt
+EZ Replication Steps
+Step 1: Open Google Colab
+Step 2: Upload Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
+Step 3: Upload CSV File Flood_Prediction_NCR_Philippines.csv
+Step 4: Futher step by step is provided after opening Francisco_Baylon_Metro-Manila-Flood-Prediction-(2016–2020,-Daily).ipynb
+Step 6: Manual Run or Auto Run
+Step 7: Enjoy 👌
