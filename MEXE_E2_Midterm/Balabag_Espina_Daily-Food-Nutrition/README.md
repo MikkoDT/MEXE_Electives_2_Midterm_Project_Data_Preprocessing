@@ -10,7 +10,7 @@
     - Food & Nutrition
 
 ## 2. Project Overview
-- **Dataset Title:**  
+- **Dataset Title:** Daily Food & Nutrition Dataset
 - **Source (URL or reference):**  
 - **License/Attribution:**  
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
