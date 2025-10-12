@@ -111,6 +111,7 @@ It indicates that salaries generally increase with experience, and locations lik
 
    
    #### <p align = "center"> Data Engineers show a tighter salary range, while Software Engineers show wider pay variation. </p>
+   This chart show thes the salary distribution for different job title, most job have a median salary between 100,000 and 120,000 USD. Systems Engineer and Developer Engineer teend to have slightly higher upper ranges compare to others.
 
 ---
 
@@ -132,6 +133,7 @@ Clusters of higher points indicate regions with stronger salary demand, often co
 
   
   #### <p align = "center">  A steady upward trend indicates consistent hiring activity. </p>
+  There's a steady upward trend, which indicates continuous and stable hiring activity with no major drops or slowdowns.
 
 ---
 
