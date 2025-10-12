@@ -101,18 +101,29 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 <img width="375" height="297" alt="image" src="https://github.com/user-attachments/assets/1d4ee58b-5264-4e98-b4eb-bfcd9bf41d98" />
 
 
-**6. Missingness Plot** - Missing Data per Column (Data Quality Check) Visualizes missing data across all columns to assess data completeness.
-
+**6. Missingness Plot** - Missing Data per Column (Data Quality Check)
+- **Description:** Displays missing data across all dataset columns to check data completeness.
+- **Insight:**
+  - The heatmap shows no visible missing values.
+  - Indicates that all columns are complete and well-maintained.
 <img width="794" height="649" alt="image" src="https://github.com/user-attachments/assets/204ba3c6-a8fd-4a41-b1df-ff783f6f3f81" />
 
 
-**7. Bar Chart** - Top 10 Divisions by Number of Schools Highlights the divisions with the highest number of schools.
-
+**7. Bar Chart** - Top 10 Divisions by Number of Schools
+- **Description:** Displays the top 10 school divisions with the highest number of schools.
+- Insight:
+  - Iloilo has the most schools among all divisions.
+  - Leyte, Cebu, and Bohol also show high school counts.
+  - Cagayan and North Cotabato have fewer schools compared to other top divisions.
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/f802d160-b60b-4283-b050-a1f31e448e5b" />
 
 
-**8. Box Plot** - School Distribution per Region by Urban/Rural Classification Displays school distribution across regions, grouped by urban/rural classification (using index counts as a proxy).
-
+**8. Box Plot** - School Distribution per Region by Urban/Rural.
+- **Description:** Shows the distribution and variation of schools across regions, grouped by urban, rural, and partially urban classifications.
+- **Insight:**
+  - Partially urban areas have the widest school distribution in most regions.
+  - Urban regions like NCR and Region IV-A show higher school density.
+  - Rural areas generally have fewer schools and lower variation across regions
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/3a9e53c7-516b-410d-8dde-87a98c914ea0" />
 
 
