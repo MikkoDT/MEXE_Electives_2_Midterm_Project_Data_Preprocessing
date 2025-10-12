@@ -212,11 +212,15 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 <div/>
 
 - Insight:
-
-- The number of static and dynamic obstacles directly influences the robot’s pathfinding success rate. As obstacle density increases, the complexity of the navigation environment also rises, which can reduce the likelihood of successful path completion.
-
+.
+---
+ 
 ## 🔑 5. Key Insights
-- 3–5 main findings from your data.  
+- 3–5 main findings from your data.
+
+<div/>
+
+- The number of static and dynamic obstacles directly influences the robot’s pathfinding success rate. As obstacle density increases, the complexity of the navigation environment also rises, which can reduce the likelihood of successful path completion
 
 ## ⚙️ 6. How to Run
 - Open the notebook in Google Colab.  
