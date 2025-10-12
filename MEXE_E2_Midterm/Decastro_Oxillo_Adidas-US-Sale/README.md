@@ -1,3 +1,6 @@
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=900&height=80&duration=4000&lines=🏷️+Adidas+US+Sale;+Data+Analysis+and+Visualization+of+Adidas+Sales+Across+the+United+States!" />
+</h1>
 
 ---
 
