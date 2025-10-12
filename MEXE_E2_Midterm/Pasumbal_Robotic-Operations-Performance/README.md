@@ -47,63 +47,81 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 
 ### 2. KDE Plot — `Processing_Time (s)`  
  - Displays the probability density of processing times.  
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/ed472eaa-103f-4442-9bed-0fc3778736c6" width="800">
 
-**Insight:** The density curve reveals that most tasks share a common processing-time range and a moderate spread and there are fewer runs at the extreme low and high ends.
+<p align="center"> The density curve reveals that most tasks share a common processing-time range and a moderate spread and there are fewer runs at the extreme low and high ends.
 
 ---
 
 ### 3. Scatter Plot — `Accuracy (%)`, `Processing_Time (s)`, `Energy_Consumption (kWh)`  
  - Visualizes the relationship between accuracy, speed, and energy use.
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/15901a51-9584-4bb5-a5f4-c98369648709" width="800">
 
-**Insight:** Points are fairly scattered rather than forming a clear line, indicating no strong linear relationship between processing time and accuracy; task types occupy overlapping but slightly shifted regions.
+<p align="center"> Points are fairly scattered rather than forming a clear line, indicating no strong linear relationship between processing time and accuracy; task types occupy overlapping but slightly shifted regions.
 
 ---
 
 ### 4. Pairplot — `Sensor_Type`, `Accuracy (%)`, `Processing_Time (s)`, `Energy_Consumption (kWh)`  
- - Provides a multi-dimensional view of relationships among sensor types and performance metrics.  
-**Insight:**  Pairwise plots show mostly weak, dispersed relationships between metrics; sensor-type coloring highlights subtle clusters where certain sensors tend to group together in the metric space.
+ - Provides a multi-dimensional view of relationships among sensor types and performance metrics.
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/95865833-e6bc-4e1a-8f3b-c0af9c8c9a6d" width="800">
+
+<p align="center"> Pairwise plots show mostly weak, dispersed relationships between metrics; sensor-type coloring highlights subtle clusters where certain sensors tend to group together in the metric space.
 
 ---
 
 ### 5. Correlation Heatmap — `Accuracy`, `Processing Time`, `Energy Consumption`, `Environmental Status`, `Human Intervention Needed`, `Obstacle Detected`, `Defect Detected`
  - Highlights correlations among key performance variables.  
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/2477dec9-4151-4aa1-867f-99685eb0296f" width="800">
 
-**Insight:** The correlation matrix shows generally low correlation values between most pairs, indicating that no single variable has a strong linear association with another across the dataset.
+<p align="center"> The correlation matrix shows generally low correlation values between most pairs, indicating that no single variable has a strong linear association with another across the dataset.
 
 ---
 
 ### 6. Missingness Plot — All Dataset Columns  
  - Visualizes missing data patterns within the dataset.
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/aae1751e-b95d-413a-afcb-91aae344b973" width="800">
 
-**Insight:** The missingness visualization indicates that columns are effectively complete—there are no prominent gaps or patterns of missing data to address.
+<p align="center"> The missingness visualization indicates that columns are effectively complete—there are no prominent gaps or patterns of missing data to address.
 
 ---
 
 ### 7. Count Plot — `Sensor_Type`, `Task_Type`  
  - Compares the frequency of task and sensor combinations.  
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/d8dafcaa-1667-4617-9745-a28f356fe9c5" width="800">
 
-**Insight:** The count plot reveals which task types are most frequent and how sensor usage is distributed across tasks; task-sensor pairings show clear differences in prevalence.
+<p align="center"> The count plot reveals which task types are most frequent and how sensor usage is distributed across tasks; task-sensor pairings show clear differences in prevalence.
 
 ---
 
 ### 8. Violin Plot — `Sensor_Type`, `Energy_Consumption (kWh)`
  - Shows the energy consumption distribution across sensor types. 
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/c920dbda-c27c-407c-ae4e-48e64aa80256" width="800">
 
-**Insight:** The violins show distributional differences in energy consumption by sensor type; some sensor types have greater variability, while others are more tightly concentrated.
+<p align="center"> The violins show distributional differences in energy consumption by sensor type; some sensor types have greater variability, while others are more tightly concentrated.
 
 ---
 
 ### 9. Temporal Plot — `Energy_Consumption (kWh)`, `Human_Intervention_Needed`, `Defect_Detected`  
  - Illustrates performance-related occurrences over time.  
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/62338b06-7b70-4d61-aa70-602dae3978c1" width="800">
 
-**Insight:** Runs with detected defects generally show higher or more irregular energy use, while tasks without defects or interventions tend to have steadier consumption patterns.
+<p align="center"> Runs with detected defects generally show higher or more irregular energy use, while tasks without defects or interventions tend to have steadier consumption patterns.
 
 ---
 
 ### 10. Grouped Heatmap — `Task_Type`, `Obstacle_Detected`, `Accuracy (%)`
  - Displays average accuracy grouped by task type and obstacle detection status.  
+<img src="https://github.com/user-attachments/assets/b47ceba8-2489-4223-9a95-76937be3dc6e" width="800">
 
-**Insight:** The heatmap highlights which task type and obstacle detection combinations have relatively higher or lower average accuracy; color contrasts reveal where performance differs when obstacles are present versus absent.
+<p align="center"> The heatmap highlights which task type and obstacle detection combinations have relatively higher or lower average accuracy; color contrasts reveal where performance differs when obstacles are present versus absent.
 
 ---
 
