@@ -111,12 +111,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 6: Histogram - Missing Data Matrix/Heatmap</h3>
 <img width="862" height="547" alt="download" src="https://github.com/user-attachments/assets/5c3c424b-af2c-4b90-8c62-34b172559d77" />
 
-
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Visualization showing the presence (black) or absence (white) of data points for each column across the daily records, indicating the completeness of the dataset.*
 
 ---
 <div align="center">
@@ -124,12 +119,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 7: Histogram - FloodOccurrence Count by Location</h3>
 <img width="989" height="590" alt="download" src="https://github.com/user-attachments/assets/3af0f16d-6541-4431-b5c2-d64e6bd99942" />
 
-
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+ *Count of flood events (1) and non-flood events (0) for each recorded location, illustrating the frequency of flooding per area.*
 
 ---
 <div align="center">
@@ -137,12 +127,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 8: Histogram - Rainfall Distribution by FloodOccurrence</h3>
 <img width="686" height="547" alt="download" src="https://github.com/user-attachments/assets/131c033d-d1e4-4af7-9b27-969724fff7c5" />
 
-
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Distribution of daily rainfall amounts segmented by whether a flood occurred, highlighting differences in rainfall patterns between flood and non-flood days.*
 
 ---
 <div align="center">
@@ -150,13 +135,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 9: Histogram - Daily Rainfall and FloodOccurrence (2016–2020)</h3>
 <img width="1087" height="609" alt="download" src="https://github.com/user-attachments/assets/00e9526e-b0a4-4660-be33-538b5150bd35" />
 
-
-
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Plot showing the trend of daily rainfall over time alongside markers indicating the dates when flood events occurred, revealing temporal associations.*
 
 ---
 <div align="center">
@@ -164,13 +143,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 10: Histogram - Rainfall, SoilMoisture, Waterlevel, Elevation</h3>
 <img width="857" height="547" alt="download" src="https://github.com/user-attachments/assets/60333382-f8bc-452a-a22d-1de94e89e3c7" />
 
-
-
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Scatter plot of the first two principal components derived from environmental factors, colored by flood occurrence, to visualize data variance and potential separation between flood and non-flood instances in a reduced dimension.*
 
 
 ## 5️⃣ Key Insights
