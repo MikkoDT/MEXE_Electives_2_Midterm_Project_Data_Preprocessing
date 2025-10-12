@@ -39,9 +39,60 @@
 - **Data Cleaning** - Handles missing values, numerical scores, and categorical features.
 - **Categorical Encoding** - Converts non-ordinal variables into numerical format. 
 ## 4. Visualizations
-  ### Visualization 1: Histogram Plot
-<p align="center"> <img width="712" height="567" alt="image" src="https://github.com/user-attachments/assets/51832e10-a450-4c37-b7a2-06f2e128156a" />
+<div align="center">
 
+<h3 id="visualization-1-histogram-plot">Visualization 1: Histogram - Math Score Distribution</h3>
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/8c99ef20-7d5e-4dd9-9a5c-64cc48e99ee8" />
+
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 2: Heatmap -  Score Correlation</h3>
+<img width="533" height="435" alt="image" src="https://github.com/user-attachments/assets/ae471bce-5796-4edd-9aa7-446354e1dc34" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 3: Box Plots - Gender vs. Reading Score</h3>
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/440afeb3-a04f-4829-90ff-405eb40d0c91" />
+
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 4: Pair Plot - Score Relationships</h3>
+<img width="740" height="741" alt="image" src="https://github.com/user-attachments/assets/d49f4cac-d560-4467-8fbc-c8dd429ff0ab" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 5: Count Plot - Parental Level Education</h3>
+<img width="954" height="547" alt="image" src="https://github.com/user-attachments/assets/9f85d085-9032-4ca7-934e-5addbed7634f" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 6: Grouped Heatmap - Average Score by Parental Education</h3>
+<img width="1036" height="624" alt="image" src="https://github.com/user-attachments/assets/8a2a6006-2ab0-4649-9a9e-b00e6f450803" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 7: Scatter Plot - Reading vs. Writing Scores</h3>
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/7078c39a-7da0-4489-af00-563c72033ffc" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 8: Strip Plot - Distribution of Individual Reading Scores</h3>
+<img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/42b73589-934e-4c5a-8223-10b6bd0e5857" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 9: Missingness Plot - Data Absence</h3>
+<img width="2062" height="947" alt="image" src="https://github.com/user-attachments/assets/ac5cbd62-127b-44d5-be45-52bd05ce40e9" />
+
+---
+
+<h3 id="visualization-1-histogram-plot">Visualization 10: KDE Plot - Test Prep Course vs. Math Score</h3>
+<img width="584" height="455" alt="image" src="https://github.com/user-attachments/assets/f007691c-f695-4e52-b91b-bb5a9b2e2a1f" />
+
+
+</div>
 
   
 ## 5. Key Insights
