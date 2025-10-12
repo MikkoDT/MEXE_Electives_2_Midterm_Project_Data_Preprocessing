@@ -1,5 +1,5 @@
 ## 1. Group Information
-- **Group Name:**
+- **Group Name:** Busy-ness Duo
 - **Members:**
   - Jhann-rey Naz
   - Beaver Freud Virrey
