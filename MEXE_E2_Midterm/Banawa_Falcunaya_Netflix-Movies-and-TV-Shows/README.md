@@ -2,13 +2,11 @@
 
 ## 1. Group Information
 Group Name:  **Watchers** 
-Members: <br>
+Members:<br>
 **Banawa, Kian Isaac P.** <br>
 **Falcunaya, Vince Ian F.**
-    
-Assigned Theme:  **Entertainment**
-
-Topic:  **Netflix Movies and TV Shows**
+Assigned Theme:  **Entertainment** <br>
+Topic:  **Netflix Movies and TV Shows** <br>
 
 
 ## 2. Project Overview
