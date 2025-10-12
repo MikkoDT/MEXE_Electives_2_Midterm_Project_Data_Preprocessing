@@ -217,7 +217,7 @@ The USA and Australia have the most attacks, but we don't know the species for m
 ---
 ## 5️⃣ Key Insights
 
-### ** 🌍 Overall Key Insights: Global Shark Attack Analysis (1923–2023)**
+### **🌍 Overall Key Insights: Global Shark Attack Analysis (1923–2023)**
 
 **📈 Increasing Trends Over Time:**
 
