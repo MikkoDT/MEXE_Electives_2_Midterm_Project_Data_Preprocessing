@@ -47,6 +47,24 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <img width="612" height="547" alt="image" src="https://github.com/user-attachments/assets/d435ffda-fe82-421e-9ffa-5f011f7c7072" />
 
+<img width="790" height="590" alt="image" src="https://github.com/user-attachments/assets/287b9f80-de4b-4fe2-853d-86acb3d9b30c" />
+
+<img width="896" height="770" alt="image" src="https://github.com/user-attachments/assets/68546d10-6ef2-4c9b-9c39-859b38ea89e1" />
+
+
+<img width="1466" height="989" alt="image" src="https://github.com/user-attachments/assets/a09c94e8-ce25-400c-aeb9-8a91ef56b9de" />
+
+<img width="1122" height="837" alt="image" src="https://github.com/user-attachments/assets/50f4c981-42c2-49c8-8807-9fba21bef677" />
+
+<img width="695" height="547" alt="image" src="https://github.com/user-attachments/assets/57db264b-6140-4b66-a117-6c0912c49507" />
+
+<img width="686" height="547" alt="image" src="https://github.com/user-attachments/assets/f481b93d-3ee7-40a8-8120-46499dbce5be" />
+
+<img width="708" height="547" alt="image" src="https://github.com/user-attachments/assets/d686316a-b864-45a3-996f-483891547fb3" />
+
+<img width="902" height="590" alt="image" src="https://github.com/user-attachments/assets/14dfcefa-d481-499d-a278-4aaeeaa66e11" />
+
+
 ---
 
 ## 🔑 5. Key Insights
