@@ -25,8 +25,7 @@
 **1. Histogram: Distribution of Sales**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/eaba7276-553d-42e5-bab5-49f9849622c0" />
-" height="30"></p>
+  <img src="https://github.com/user-attachments/assets/eaba7276-553d-42e5-bab5-49f9849622c0"></p>
 
 
 **Description:** Shows how frequently different sales amounts occur in the dataset.
