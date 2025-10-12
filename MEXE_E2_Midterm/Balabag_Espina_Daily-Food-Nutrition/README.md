@@ -7,6 +7,8 @@
 - **Assigned Theme:** Food
 - **Topic:** Food & Nutrition
 
+---
+
 ## :two: 📖 Project Overview
 - **Dataset Title:** Daily Food & Nutrition Dataset
 - **Source (URL or reference):**  www.kaggle.com/datasets/adilshamim8/daily-food-and-nutrition-dataset
@@ -14,15 +16,19 @@
 - **Objective:** 
     - <p align="justify">This project aims to analyze daily food intake and nutritional values to identify patterns in calories, protein, and fat across meals and food categories. It also uses clustering to group foods based on their nutritional profiles, providing insights for diet analysis and health-related applications.
 
+---
+
 ## :three: 💻 Preprocessing Summary
 ### 🧹1. Handling Missing Values
    - <p align="justify"> This technique identifies and resolves gaps in the dataset caused by missing or incomplete entries. Missing values can distort analyses, so they are either filled using statistical methods (mean, median, mode) or removed if minimal.
 
 ### 🚨 2. Outlier Detection and Removal
   * <p align="justify"> Outlier detection locates data points that significantly deviate from the rest of the dataset. These anomalies are removed or corrected to prevent them from skewing statistical summaries and visualizations.
-
+  
 ### ⚖️ 3. Feature Scaling / Normalization
    - <p align="justify"> Feature scaling adjusts the range of numeric features so they are comparable in magnitude. Normalization (e.g., Min-Max scaling) ensures all values fall within a standard range, improving the accuracy of visual analysis and machine learning models.
+
+---
 
 ## :four: 📋 Visualizations
 ### 📊 1. Histogram – Distribution of Calories across all Food Items 
@@ -83,7 +89,18 @@ This indicates that calorie distribution across food types in the dataset is rel
 ---
 
 ### 📉 9. Temporal Plot – Calories trend over Date.
-*Tracks calorie trends over time by date.
+* Tracks calorie trends over time by date.
+<p align="center"> <img width="1184" height="584" alt="image" src="https://github.com/user-attachments/assets/5ba9b5c0-caea-41b2-aabd-819a80a9d3c2" />
+<p align="center"> The chart indicates day-to-day variability in calorie averages, but no major long-term trend in calorie levels across the year. It suggests that calorie intake (or measurement) fluctuates frequently but stays within a relatively stable range.
+
+---
+
+### 🧮 10. Clustering Plot – Cluster foods based on nutrition (e.g., Calories, Protein, Fat).
+* Groups foods into clusters based on nutritional similarity.
+<p align="center"> <img width="719" height="735" alt="image" src="https://github.com/user-attachments/assets/78a205cd-653d-4679-bfa4-39b9ffe4a724" />
+<p align="center"> The foods are clearly separated into distinct clusters, indicating that the algorithm successfully identified groups of foods with similar nutritional profiles. High-protein foods (blue) occupy the upper region, reflecting higher protein and fat values. High-calorie foods (red) are located toward higher calorie values while maintaining moderate protein and fat levels. Meanwhile, low-calorie groups (pink and cyan) cluster in the lower regions of calories, protein, and fat, demonstrating relative differences within the dataset.
+
+---
 
 ## :five: 🗝️ Key Insights
 ### Consistent Nutrient Intake Across Meals
@@ -96,6 +113,8 @@ This indicates that calorie distribution across food types in the dataset is rel
   - <p align="justify"> Certain food categories, such as meats and processed items, contribute disproportionately to calorie intake compared to fruits and vegetables.
 ### Normalized Data Limits Absolute Interpretation
   - <p align="justify"> Because all features are normalized, insights are relative within the dataset, making clustering and comparisons meaningful in context but not in absolute nutritional units.  
+
+---
 
 ## :six: ⚙️ How to Run
 - Open the notebook in Google Colab.  
