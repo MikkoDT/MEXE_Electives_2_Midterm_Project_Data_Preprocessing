@@ -84,11 +84,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A scatter plot examining how path length relates to energy effeciency.
+- Description: The scatter plot illustrates the relationship between pathfinding efficiency and path length for various trials.
 
 <div/>
 
-- Insight: There's a inversely proportional correlation — as the path lenth increases, energy effeciency decreases, showing that longer travel distances consume more energy
+- Insight: The plot shows a negative correlation as path length increases, the  generally decreases pathfinding efficiency. This suggests that when the robot travels a longer distance (i.e., higher path length), its efficiency drops, likely due to taking more detours, turns, or encountering obstacles.
 
 ---
 
