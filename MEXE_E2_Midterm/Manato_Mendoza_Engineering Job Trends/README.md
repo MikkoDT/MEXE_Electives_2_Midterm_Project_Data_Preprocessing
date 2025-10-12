@@ -48,6 +48,8 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
  <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/ae3c3826-bb88-4afd-835d-e8ee29ee8b74" />
 
    #### <p align = "center">The most frequent job titles indicate high-demand specializations. </p>
+   This chart shows the top 15 job specializations by the number of postings.
+It highlights that Java Developers, Project Managers, and Network Engineers are the most in-demand roles, indicating a strong demand for software and IT-related positions in the job market.
 
 ---
 
@@ -56,6 +58,8 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
    <img width="701" height="479" alt="KDEplot" src="https://github.com/user-attachments/assets/ffd6c07f-221d-4843-8282-ba49de6f8f0d" />
 
    #### <p align = "center"> Most job salaries fall between mid to high ranges, showing strong demand for skilled professionals. </p>
+   This KDE plot shows how salaries are spread across different roles.
+Most salaries fall between $60,000 and $150,000 per year, with several peaks indicating common salary ranges within that interval.
 
 ---
 
@@ -63,7 +67,9 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
    #### <p align = "center">Compares average salaries across engineering disciplines.</p>
    <img width="984" height="484" alt="Barplot" src="https://github.com/user-attachments/assets/47a1040b-e654-4223-8443-c93ac8c45170" />
    
-  #### <p align = "center"> Data Engineers and AI Engineers have the highest salary averages.</p>    
+  #### <p align = "center"> Data Engineers and AI Engineers have the highest salary averages.</p>
+  This bar chart shows the most in-demand skills mentioned in job postings.
+It reveals that Java, SQL, and development skills are the most frequently required, highlighting their importance in today’s job market.
 
 ---
 
@@ -74,6 +80,8 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
    <img width="756" height="617" alt="Pairplot" src="https://github.com/user-attachments/assets/7b941148-a87d-4a50-9fb7-e1f885f06366" />
 
    #### <p align = "center">  Higher salaries correlate with higher experience levels in tech hubs like California and New York.  </p>
+   This pairplot shows the relationship between experience and median salary across major cities.
+It indicates that salaries generally increase with experience, and locations like New York and San Francisco tend to have higher salary ranges compared to other cities.
 
 ---
 
@@ -82,6 +90,7 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 <img width="892" height="657" alt="Heatmap" src="https://github.com/user-attachments/assets/8145086e-4e69-46e3-9bed-9c4d08a8a61d" />
 
    #### <p align = "center"> Skills like Python, Machine Learning, and AWS show strong positive correlation with salary.</p>
+   To find the most valuable skills, look at the bottom row, labeled salary_median. The darker the red square where a skill intersects with salary_median, the stronger its link to a higher salary.
 
 ---
 
@@ -91,6 +100,7 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 
   
    #### <p align = "center">  Python, SQL, and AWS appear as the most sought-after technical skills. </p>
+   The most in-demand skills are Java, SQL, management, and development, as they appear in the largest font sizes. This means a candidate with these skills is likely to find more job opportunities.
 
 ---
 
