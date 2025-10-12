@@ -46,45 +46,88 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 
 ### 1. **Histogram – Job Count by Specialization**  
    #### <p align = "center">Shows the distribution of engineering job postings by specialization.</p>
- <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/aad71ef1-f346-   4adf-bb44-73424e260b8e" />
-   *Insight:* Software and data engineering roles dominate job postings.  
+ <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/ae3c3826-bb88-4afd-835d-e8ee29ee8b74" />
+
+   #### <p align = "center">The most frequent job titles indicate high-demand specializations (e.g., Data Engineer, Software Engineer). </p>
+
+---
+
+### 2. **KDE Plot – Salary Distribution**  
+   #### <p align = "center"> Visualizes the density of salary levels across roles.</p>  
+   <img width="701" height="479" alt="KDEplot" src="https://github.com/user-attachments/assets/ffd6c07f-221d-4843-8282-ba49de6f8f0d" />
+
+   #### <p align = "center"> Most job salaries fall between mid to high ranges, showing strong demand for skilled professionals. </p>
+
+---
+
+### 3. **Bar Plot – Average Salary by Specialization** *(replaced scatter plot)*  
+   #### <p align = "center">Compares average salaries across engineering disciplines.</p>
+   <img width="984" height="484" alt="Barplot" src="https://github.com/user-attachments/assets/47a1040b-e654-4223-8443-c93ac8c45170" />
+   
+  #### <p align = "center"> Data Engineers and AI Engineers have the highest salary averages.</p>    
+
+---
 
 
-3. **Bar Plot – Average Salary by Specialization** *(replaced scatter plot)*  
-   Compares average salaries across engineering disciplines.  
-   *Insight:* Data Engineers and AI Engineers have the highest salary averages.  
+### 4. **Pairplot – Experience, Salary, and Location**  
+   #### <p align = "center"> Compares how experience and salary vary across top job locations. </p>
 
-4. **KDE Plot – Salary Distribution**  
-   Visualizes the density of salary levels across roles.  
-   *Insight:* Most job salaries fall between mid to high ranges, showing strong demand for skilled professionals.  
+   <img width="756" height="617" alt="Pairplot" src="https://github.com/user-attachments/assets/7b941148-a87d-4a50-9fb7-e1f885f06366" />
 
-5. **Pairplot – Experience, Salary, and Location**  
-   Compares how experience and salary vary across top job locations.  
-   *Insight:* Higher salaries correlate with higher experience levels in tech hubs like California and New York.  
+   #### <p align = "center">  Higher salaries correlate with higher experience levels in tech hubs like California and New York.  </p>
 
-6. **Correlation Heatmap – Skills vs. Salary**  
-   Displays correlations between specific skills and salary levels.  
-   *Insight:* Skills like Python, Machine Learning, and AWS show strong positive correlation with salary.  
+---
 
-7. **Word Cloud – Most Demanded Skills**  
-   Highlights the most frequent skills in job postings.  
-   *Insight:* Python, SQL, and AWS appear as the most sought-after technical skills.  
+### 5. **Correlation Heatmap – Skills vs. Salary**  
+   #### <p align = "center"> Displays correlations between specific skills and salary levels.</p>
+<img width="892" height="657" alt="Heatmap" src="https://github.com/user-attachments/assets/8145086e-4e69-46e3-9bed-9c4d08a8a61d" />
 
-8. **Boxplot – Salary by Job Title**  
-   Compares salary distributions across job titles.  
-   *Insight:* Data Engineers show a tighter salary range, while Software Engineers show wider pay variation.  
+   #### <p align = "center"> Skills like Python, Machine Learning, and AWS show strong positive correlation with salary.</p>
 
-9. **Violin Plot – Salary by Region**  
-   Illustrates salary distribution by geographic location.  
-   *Insight:* West Coast regions exhibit higher median salaries with less variation.  
+---
 
-10. **Temporal Plot – Job Posting Trends (Simulated)**  
-   Shows the trend of job postings over the dataset sequence.  
-   *Insight:* A steady upward trend indicates consistent hiring activity.  
+### 6. **Word Cloud – Most Demanded Skills**  
+  #### <p align = "center"> Highlights the most frequent skills in job postings.  </p>
+<img width="640" height="352" alt="Wordcloud" src="https://github.com/user-attachments/assets/6ba13bc7-32aa-4c27-ac2e-ae1381474f85" />
 
-11. **Skill Clustering – Grouping by Required Skills**  
-   Clusters jobs based on skill similarity using K-Means.  
-   *Insight:* Skill clusters reveal specialization categories such as software development, data science, and cloud engineering.  
+  
+   #### <p align = "center">  Python, SQL, and AWS appear as the most sought-after technical skills. </p>
+
+---
+
+### 7. **Boxplot – Salary by Job Title**  
+   #### <p align = "center"> Compares salary distributions across job titles.  </p>
+<img width="734" height="636" alt="Boxplot" src="https://github.com/user-attachments/assets/7e84718e-8138-49f0-b5d0-2c296e59ec95" />
+
+   
+   #### <p align = "center"> Data Engineers show a tighter salary range, while Software Engineers show wider pay variation. </p>
+
+---
+
+### 8. **Violin Plot – Salary by Region**  
+  #### <p align = "center">  Illustrates salary distribution by geographic location. </p>
+<img width="734" height="479" alt="ViolinPLot" src="https://github.com/user-attachments/assets/ae17e426-4146-4861-975c-ea71f87d7a3f" />
+
+  
+  #### <p align = "center"> West Coast regions exhibit higher median salaries with less variation. </p>
+
+---
+
+### 9. **Temporal Plot – Job Posting Trends (Simulated)**  
+  #### <p align = "center">  Shows the trend of job postings over the dataset sequence. </p>
+<img width="984" height="484" alt="Temporal" src="https://github.com/user-attachments/assets/4f0b38d7-5009-42e7-ac42-5cdbff38b1f7" />
+
+  
+  #### <p align = "center">  A steady upward trend indicates consistent hiring activity. </p>
+
+---
+
+### 10. **Skill Clustering – Grouping by Required Skills**  
+   #### <p align = "center"> Clusters jobs based on skill similarity using K-Means. </p>
+<img width="724" height="479" alt="ClusterPlot" src="https://github.com/user-attachments/assets/93f6607e-2bb0-4138-a546-b9d752daa8ed" />
+
+   
+   #### <p align = "center"> Skill clusters reveal specialization categories such as software development, data science, and cloud engineering. </p> 
 
 ---
 
@@ -98,8 +141,7 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 ---
 
 ## 6. How to Run
-1. Open the notebook (`Midterm_Project_Data_Preprocessing.ipynb`) in **Google Colab**.  
-2. Upload the dataset file (`dice_com-job_us_sample.csv`).  
-3. Install dependencies by running:  
-   ```bash
-   !pip install pandas numpy seaborn matplotlib scikit-learn wordcloud
+<p>1. Download the file located at the "notebooks" folder then open the notebook in Google Colab</p>
+<p>2. Install dependencies from requirements.txt.</p>
+<p>3. Run All cells</p>
+<p>4. Upload Data Set named 'dice_com-job_us_sample.csv' found in the data folder</p>
