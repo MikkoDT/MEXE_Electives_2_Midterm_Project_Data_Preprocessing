@@ -44,6 +44,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 - Total: **10**  
 - Short description + insight for each plot.
 
+1. Histogram
+
 
 ---
 
