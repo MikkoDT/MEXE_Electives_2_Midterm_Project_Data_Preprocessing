@@ -207,12 +207,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A grouped barbplot comparing energy effeciency between AIC and NPC algorithms.
+- Description: Heatmap of normalized average performance metrics by algorithm (rows: ABC, MABC; columns: Pathfinding Efficiency, Energy Efficiency, Collision Avoidance Rate, Daily Success Rate, Computation Time).
 
 <div/>
 
-- Insight: The AIC algorithm outperforms NPC in energy effeciency, suggesting that its decision-making model optimizes movement and power consumption more effectively.
-.
+- Insight: MABC performs slightly better in pathfinding efficiency and success rate, while ABC excels in collision avoidance and computation time, showing a trade-off between path quality and processing performance.
 ---
  
 ## 🔑 5. Key Insights
