@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5a4a93a7-aedf-482a-a4b2-1d5ebac4436a" 
        alt="output-onlinegiftools (9)" 
-       width="900">
+      width="1100" height="290"
 </p>
 
 
