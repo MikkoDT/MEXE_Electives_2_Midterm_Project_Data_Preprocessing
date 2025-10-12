@@ -1,8 +1,6 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=900&height=80&duration=4000&lines=🏷️+Adidas+US+Sale;+Data+Analysis+and+Visualization+of+Adidas+Sales+Across+the+United+States!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=45&center=true&vCenter=true&width=800&height=100&duration=4000&lines=🏷️+Adidas+US+Sale" />
 </h1>
-
----
 
 ## 1 Group Information
 **Group Name:**  
