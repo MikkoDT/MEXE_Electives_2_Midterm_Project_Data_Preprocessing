@@ -29,7 +29,10 @@
   <img width="1319" height="629" alt="image" src="https://github.com/user-attachments/assets/60c356f1-7ef6-4619-b8ba-571cee9c4f9e" />
 
 plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature.
-  - KDE plot shows that humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels.
+  - **KDE plot of humidity distribution** 
+  <img width="1332" height="629" alt="image" src="https://github.com/user-attachments/assets/5157f464-a91d-47ff-840c-7c00cc5f1dac" />
+
+  humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels.
   - Scatter plot shows how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection.
   - Pair plot indicates that humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
   - Correlation Heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
