@@ -35,59 +35,75 @@
 
 **2. KDE Plot: Distribution of Sales**
 
-   
-**Description:** Displays the smooth density curve of sales amounts to show overall sales distribution.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59d0a568-bd0f-4e41-b016-800558e58752"></p>
 
-**Insight:** The density peaks at lower sales values, confirming that most orders are small to moderate in size.
+- **Description:** Displays the smooth density curve of sales amounts to show overall sales distribution.
+
+- **Insight:** The density peaks at lower sales values, confirming that most orders are small to moderate in size.
 
 **3. Scatter Plot: Sales vs. Order Date**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b01f2abc-9d1c-4ea7-8ee7-9922437313d3"></p>
    
-**Description:** Plots sales over time, categorized by product type.
+- **Description:** Plots sales over time, categorized by product type.
 
-**Insight:** Sales remain steady throughout the years with occasional spikes, mostly from Technology products, suggesting time-based surges.
+- **Insight:** Sales remain steady throughout the years with occasional spikes, mostly from Technology products, suggesting time-based surges.
 
 **4. Pairplot: Sales, Region, Category, and Sub-Category**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/80e7d1ab-ef4b-4820-a25a-e9b9307d2823"></p>
 
-**Description:** Visualizes relationships between sales and other features like postal code and ship mode.
+- **Description:** Visualizes relationships between sales and other features like postal code and ship mode.
 
-**Insight:** Standard Class dominates in frequency, and higher sales occur across different shipping modes but remain concentrated within specific postal ranges.
+- **Insight:** Standard Class dominates in frequency, and higher sales occur across different shipping modes but remain concentrated within specific postal ranges.
 
 **5. Correlation Heatmap: Numerical Data**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/76867760-9a50-4292-abba-ac5433f16db5"></p>
 
-**Description:** Displays correlation among numerical and encoded categorical variables.
+- **Description:** Displays correlation among numerical and encoded categorical variables.
 
-**Insight:** Sales have weak correlations with other variables, but strong negative links exist among ship modes and segments, showing clear categorical distinctions.
+- **Insight:** Sales have weak correlations with other variables, but strong negative links exist among ship modes and segments, showing clear categorical distinctions.
 
 **6.  Missingness Plot: Missing Data**
 
-   
-**Description:** Displays missing data count per column.
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/9906376e-ad5b-4550-999c-1066e7537fe3"></p>
+  
+- **Description:** Displays missing data count per column.
 
-**Insight:** Only the Postal Code column has missing values, indicating minimal data cleaning required.
+- **Insight:** Only the Postal Code column has missing values, indicating minimal data cleaning required.
 
 **7. Bar Plot: Total Sales by Category**
 
+<p align="center">
+  <img src="<https://github.com/user-attachments/assets/220fffb7-06c0-4f9d-946b-7e58288f8600"></p>
 
-**Description:** Compares total sales across product categories.
+- **Description:** Compares total sales across product categories.
 
-**Insight:** Technology has the highest sales, showing stronger customer demand and profitability.
+- **Insight:** Technology has the highest sales, showing stronger customer demand and profitability.
 
 **8. Violin Plot: Sales by Region**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ab21d6e8-4cbd-4fda-91fe-d2dfc7c430d4"></p>
 
-**Description:** Shows sales distribution across different regions.
+- **Description:** Shows sales distribution across different regions.
 
-**Insight:** Sales are similarly distributed, but the South region shows greater variability in sales.
+- **Insight:** Sales are similarly distributed, but the South region shows greater variability in sales.
 
 **9. Temporal Plot: Sales Trend Over Time**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/68065edd-5b53-478c-ae8d-786c40079dce"></p>
     
-**Description:** Plots total sales across order dates.
+- **Description:** Plots total sales across order dates.
 
-**Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
+- **Insight:** Sales fluctuate over time with noticeable peaks, indicating seasonal or promotional surges.
 
 
 
