@@ -52,7 +52,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 <img width="896" height="770" alt="image" src="https://github.com/user-attachments/assets/68546d10-6ef2-4c9b-9c39-859b38ea89e1" />
 
 
-<img width="1466" height="989" alt="image" src="https://github.com/user-attachments/assets/a09c94e8-ce25-400c-aeb9-8a91ef56b9de" />
+<img width="1466" height="989" alt="image" src="https://github.com/user-attachments/assets/e99e1d44-fb38-4a58-bcac-e1ce3827d75b" />
+
 
 <img width="1122" height="837" alt="image" src="https://github.com/user-attachments/assets/50f4c981-42c2-49c8-8807-9fba21bef677" />
 
