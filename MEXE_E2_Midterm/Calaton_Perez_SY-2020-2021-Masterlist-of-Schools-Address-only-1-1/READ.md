@@ -92,8 +92,12 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 <img width="850" height="559" alt="image" src="https://github.com/user-attachments/assets/80d7d961-8da8-485e-881e-bddeeb38a7ea" />
 
 
-**5. Heatmap** - Correlation Between Numerical Features Shows the correlation between available numerical features (e.g., school IDs or other numeric attributes).
-
+**5. Heatmap** - Correlation Between Numerical Features
+- **Description:**Displays the correlation between numerical features in the dataset, helping identify how strongly they are related to each other.
+- **Insight:**
+  - Only one numerical feature (BEIS School ID) is present.
+  - The correlation value is 1.0, indicating a perfect self-correlation.
+  - No other numeric variables are available for meaningful correlation analysis.
 <img width="375" height="297" alt="image" src="https://github.com/user-attachments/assets/1d4ee58b-5264-4e98-b4eb-bfcd9bf41d98" />
 
 
