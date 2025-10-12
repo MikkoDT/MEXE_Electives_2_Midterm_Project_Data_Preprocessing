@@ -34,11 +34,15 @@ To analyze historical sales performance to identify key trends, measure product 
 
 ## 3 Preprocessing Summary
 
-- Handling Missing Values: Although the initial check showed no missing values, the code included steps to handle potential missing data by filling numerical columns with the median and categorical columns with the mode. This ensures robustness in case missing values appear in future iterations of the dataset.
-- Feature Scaling / Normalization: Numerical features were identified and a pipeline was created to impute any missing values with the median and then apply StandardScaler to standardize their range. This is crucial for algorithms sensitive to the scale of features.
-- Encoding Categorical Features: Categorical columns were identified and a pipeline was created to impute missing values with a constant value ('missing') and then apply OneHotEncoder to convert them into a numerical format suitable for machine learning models.
-- Combining Preprocessing Steps: A ColumnTransformer was used to apply the defined numerical and categorical transformations to the appropriate columns in a single step.
-- Data Transformation: The 'Total Sales' column was cleaned by removing '$' and ',' characters and converting it to a float type. It was then discretized into 5 bins to create a new categorical feature, 'Total_Sales_Bin'. The 'Operating Profit', 'Price per Unit', and 'Units Sold' columns were also cleaned and converted to float types for numerical analysis and visualization. The 'Invoice Date' column was converted to datetime objects and set as the index for time series analysis.
+1.  **Handle Missing Values:**
+    *   This step deals with incomplete data by replacing missing numeric values with the median and categorical values with the mode. It ensures that no blank or NaN entries cause errors during analysis or visualization, keeping the dataset consistent and reliable.
+
+2.  **Feature Scaling / Normalization:**
+    *   Scaling standardizes the range of numerical features so they share a common scale, typically with a mean of 0 and a standard deviation of 1. This prevents larger numerical values (like sales) from dominating smaller ones during comparison or model training.
+
+3.  **Feature Engineering:**
+    *   Feature engineering creates new informative features from existing ones to reveal deeper insights. For example, extracting year and month from invoice dates helps analyze sales trends over time, while grouping sales into levels (e.g., low, medium, high) enables clearer categorical analysis.
+
 ---
 
 ## 4 Visualizations
