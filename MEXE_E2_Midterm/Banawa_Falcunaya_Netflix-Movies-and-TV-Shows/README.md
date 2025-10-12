@@ -14,16 +14,17 @@ Topic:  **Netflix Movies and TV Shows** <br>
 Dataset Title:   **Netflix Movies and TV Shows** <br>
 Source (URL or reference):https://www.kaggle.com/datasets/shivamb/netflix-shows <br>
 License/Attribution:  **CC0: Public Domain** <br>
-**Objective:** <br>
+
+**Objective:** 
      To analyze Netflix’s catalog data and reveal patterns in content distribution over the years. This dataset aims to show trends in release years, genres, and content types, highlighting how Netflix’s library has evolved in size, variety, and focus over time.<br>
 
 ---
 
 ## 3. Preprocessing Summary
 The preprocessing techniques that were used are:
-- Data Cleaning
-- Handling Missing Values
-- Outlier Handling  
+1. Data Cleaning - Removed duplicates, irrelevant columns, and standardized text formatting to ensure consistent and accurate data.
+2. Handling Missing Values - Filled or removed missing entries in important fields to maintain data completeness and reliability.
+3. Outlier Handling - Detected and removed extreme or unrealistic values using the Interquartile Range (IQR) method to improve data accuracy.
 
 ## 4. Visualizations
 
