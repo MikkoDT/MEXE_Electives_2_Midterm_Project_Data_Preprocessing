@@ -26,7 +26,6 @@ To analyze historical sales performance to identify key trends, measure product 
 ---
 
 ## 3 Preprocessing Summary
-Preprocessing Summary
 
 - Handling Missing Values: Although the initial check showed no missing values, the code included steps to handle potential missing data by filling numerical columns with the median and categorical columns with the mode. This ensures robustness in case missing values appear in future iterations of the dataset.
 - Feature Scaling / Normalization: Numerical features were identified and a pipeline was created to impute any missing values with the median and then apply StandardScaler to standardize their range. This is crucial for algorithms sensitive to the scale of features.
