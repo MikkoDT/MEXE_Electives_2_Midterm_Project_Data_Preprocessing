@@ -117,8 +117,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** This scatter plot shows the relationship between reading and writing scores of students. Each dot represents a student. The orange dots are those who completed test preparation, while the blue dots are those who did not. |
-| **Insight:** Students who finished test prep usually scored higher in both reading and writing. There is also a clear positive relationship—students who are good at reading tend to be good at writing as well. |
+| **Description:** The scatter plot shows reading vs. writing scores, with orange dots for students who completed test prep and blue dots for those who did not. |
+| **Insight:** Students who completed test prep scored higher in both reading and writing, showing a strong positive link between the two skills. |
 
 ---
 
@@ -127,8 +127,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** This strip plot shows how students’ reading scores vary based on their parents’ education levels. Each dot represents one student’s score. |
-| **Insight:** Students whose parents have higher education, such as a bachelor’s or master’s degree, tend to have higher reading scores. Those with parents who only finished high school or some high school usually have lower and more varied scores. |
+| **Description:** The strip plot displays individual reading scores by parental education level, with each dot representing one student. |
+| **Insight:** Students with more educated parents, especially those with bachelor’s or master’s degrees, generally score higher in reading, while those with less educated parents show lower and more varied scores. |
 
 ---
 
