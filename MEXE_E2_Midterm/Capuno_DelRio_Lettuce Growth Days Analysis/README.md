@@ -59,7 +59,7 @@
   
 <h2 align="center">Pairplot: Temperature, Humidity, TDS, pH, Growth Days</h2>
 
-**Description**
+**Description:**
   This pairplot displays histograms for the distribution of each variable and scatterplots for pairwise relationships, comparing all numerical aspects against one another.
 
 <p align="center">
