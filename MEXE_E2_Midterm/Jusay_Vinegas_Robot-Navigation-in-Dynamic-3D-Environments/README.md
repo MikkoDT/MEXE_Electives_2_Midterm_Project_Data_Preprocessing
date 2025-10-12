@@ -3,7 +3,7 @@
 ---
 
 ## 📰 1. Group Information
-- **✍️Group Name:N**
+- **✍️Group Name: Navigators**
 
   
 - **✊Members:**
