@@ -39,9 +39,9 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
  - Shows the distribution of robot accuracy across various sensor types.
 
 <p align="center"> 
-<img src="" width="800">
+<img src="https://github.com/user-attachments/assets/e665d421-df7f-4f08-bd38-28265be4fafc" width="800">
 
-**Insight:** Most readings fall within a similar high-accuracy range, with some variation in frequency across sensor types; thus, no sensor type performs drastically worse or better overall.
+<p align="center"> Most readings fall within a similar high-accuracy range, with some variation in frequency across sensor types; thus, no sensor type performs drastically worse or better overall.
 
 ---
 
