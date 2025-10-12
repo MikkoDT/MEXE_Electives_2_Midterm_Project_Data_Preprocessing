@@ -1,13 +1,10 @@
 ## 1. Group Information
-- **Group Name:**
-- Plantitoes
+- **Group Name:** Plantitoes
 - **Members:**
   - de Gracia, Terrance Mae
   - Pasicaran, John Marlowe
-- **Assigned Theme:**
-  - Plants
-- **Topic:**
-  - Plant Disease
+- **Assigned Theme:** Plants
+- **Topic:** Plant Disease
 
 ## 2. Project Overview
 - **Dataset Title:**
