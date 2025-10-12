@@ -1,8 +1,8 @@
 ## 1. Group Information
 - **Group Name:**  
 - **Members:**
-- Earl Yuan L. Balabag
-- Nina Mikaela C. Espina
+    - Earl Yuan L. Balabag
+    - Nina Mikaela C. Espina
 - **Assigned Theme:**
 - **Topic:**
 
