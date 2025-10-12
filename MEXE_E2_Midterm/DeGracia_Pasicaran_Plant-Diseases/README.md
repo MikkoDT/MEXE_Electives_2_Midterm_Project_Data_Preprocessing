@@ -25,7 +25,7 @@
 
 ## 4. Visualizations
 - Total: **10**  
-   - **Histogram**
+   - **Histogram: Temperature**
 <p align="center">
 <img width="1319" height="629" alt="image" src="https://github.com/user-attachments/assets/60c356f1-7ef6-4619-b8ba-571cee9c4f9e" /></p>
 
