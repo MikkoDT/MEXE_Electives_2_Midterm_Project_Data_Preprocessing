@@ -124,7 +124,7 @@ The pair decided on integrating these preprocessing techniques:
 
 ## 5. Key Insights
 - The data gave simple visualizations of how movies constantly spike or dip yearly or even in decades, giving us insight that movie popularity is either unpredictable or simply changes depending on factors that watchers are under.  Letting us know that movie preference or trends constantly change often unpredictably.
-- Movies though that have almost a heartfelt production, with genres like Biography, Music, and Sport consistently achieve the highest combined scores across IMDb, Rotten Tomatoes, and Metacritic. This could suggests that audiences and critics tend to favor real-life stories and artistic or performance-based narratives over action-heavy or purely fictional content.
+- Movies though that have almost a heartfelt production, with genres like Biography, Music, and Sport consistently achieve the highest combined scores across IMDb, Rotten Tomatoes, and Metacritic. This could suggest that audiences and critics tend to favor real-life stories and artistic or performance-based narratives over action-heavy or purely fictional content.
 - Most actors appear in only 1–2 of the Top 100 films, yet they often star in highly rated movies (8.5–9.2 IMDb). This reflects how strong individual performances and well-selected roles contribute more to acclaim than the sheer number of appearances.  Or movies that remain in the top 100 despite the years and has high ratings than most, suggests that people prefer watching quality over quantity or actor-appearance or genre.
 
 ## 6. How to Run
