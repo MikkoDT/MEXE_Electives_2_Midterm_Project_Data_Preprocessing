@@ -1,7 +1,7 @@
 ## 1. Group Information
 - **Group Name: Young Stunna**  
 - Baldomero, Danielle Genly C.
-- Name 2
+- Amores, Shawn Michael B.
 - **Assigned Theme: Entertainment**
 - **Topic: Analysing Top 100 IMDb Movies till 2020**
 
