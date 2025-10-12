@@ -1,5 +1,5 @@
 ## 1. Group Information
-- **Group Name:**  
+- **Group Name:**  NutriGPT
 - **Members:**
     - Earl Yuan L. Balabag
     - Nina Mikaela C. Espina
