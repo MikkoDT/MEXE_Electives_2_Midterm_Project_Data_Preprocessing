@@ -125,13 +125,14 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 
 
-### 10. Group HeatMap: Performance Comparison of Pathfinding Algorithm
+### 10. Group HeatMap: Pathfinding Efficiency, Energy Efficiency,  Collision Avoidance Rate, Daily Success Rate, Computation Time, Pathfinding Algorithm
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2ccfa60f-fb22-4510-a5a1-bf8617e70fb5"
+  <img src="https://github.com/user-attachments/assets/c126ed10-674c-4132-bfe6-49836ad53022"
        width="90%"
        alt="Group HeatMap">
 </p>
+
 ---
 
 ## 🔑 5. Key Insights
