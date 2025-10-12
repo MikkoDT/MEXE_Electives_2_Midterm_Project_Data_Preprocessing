@@ -64,7 +64,8 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 Bar Chart - Distribution of Schools per Region
 Shows how many schools exist in each region across the Philippines.
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/15b273de-0591-472c-ac33-f7a40a172a1c" />
-The chart shows the distribution of schools by region in the Philippines. Region IV-A has the most schools, while CAR and Caraga have the fewest.
+The chart shows the distribution of schools by region in the Philippines. 
+Region IV-A has the most schools, while CAR and Caraga have the fewest.
 
 
 Bar Chart - Urban vs Rural School Distribution
