@@ -34,6 +34,7 @@ Each visualization is accompanied by an interpretation:
 
 **Result:**
 The histogram shows that most countries have populations below 100 million. Only a few countries reach populations in the hundreds of millions.
+
 **Discussion:**
 This indicates a high inequality in population distribution across nations, where a small number of countries (like China, India, and the United States) hold a large portion of the world’s total population, while most countries have relatively small populations.
 
@@ -42,6 +43,7 @@ This indicates a high inequality in population distribution across nations, wher
 
 **Result:**
 The bar graph highlights China and India as the two most populated countries, followed by the United States, Indonesia, and Pakistan.
+
 **Discussion:**
 These top ten countries account for a majority of the world’s population. The dominance of Asian countries in this list reflects the continent’s dense and rapidly growing population, contributing significantly to global demographic trends.
 
@@ -50,6 +52,7 @@ These top ten countries account for a majority of the world’s population. The 
 
 **Result:**
 The line plot displays a steady upward trend in total world population from 1970 to 2022.
+
 **Discussion:**
 This consistent increase reflects global improvements in healthcare, food production, and living conditions, which have reduced mortality rates and extended life expectancy. The trend also emphasizes the continuing challenge of supporting a growing global population.
 
@@ -58,6 +61,7 @@ This consistent increase reflects global improvements in healthcare, food produc
 
 **Result:**
 The pie chart shows that Asia holds the largest share of the world’s population, followed by Africa, Europe, and the Americas.
+
 **Discussion:**
 Asia’s dominance can be attributed to its large landmass and concentration of populous nations. Meanwhile, Africa’s growing share indicates rapid population growth, while Europe’s smaller portion reflects slower growth and aging populations.
 
@@ -66,6 +70,7 @@ Asia’s dominance can be attributed to its large landmass and concentration of 
 
 **Result:**
 The box plot shows wide variation in population sizes among Asian countries, with several outliers representing very large populations.
+
 **Discussion:**
 This variability highlights the demographic diversity within continents. In Asia, for instance, countries like China and India skew the distribution heavily due to their immense populations, whereas many neighboring nations have much smaller populations.
 
@@ -74,6 +79,7 @@ This variability highlights the demographic diversity within continents. In Asia
 
 **Result:**
 The scatter plot reveals no strong correlation between land area and population size. Some small countries have high populations, while some large nations have low population densities.
+
 **Discussion:**
 This indicates that population size depends more on social, economic, and geographic factors than on land area. For example, Japan and Bangladesh are small but densely populated, while Australia and Canada are vast yet sparsely inhabited.
 
@@ -82,6 +88,7 @@ This indicates that population size depends more on social, economic, and geogra
 
 **Result:**
 The heatmap shows positive correlations between population, density, and growth rate.
+
 **Discussion:**
 This suggests that countries with higher populations often have greater density and somewhat higher growth rates. Understanding these correlations helps in identifying how population growth affects land use, resource demand, and urban development.
 
@@ -90,6 +97,7 @@ This suggests that countries with higher populations often have greater density 
 
 **Result:**
 The violin plot demonstrates that African countries have the highest population growth rates, while Europe and Asia show lower rates.
+
 **Discussion:**
 Africa’s higher growth rate reflects its young population and improving healthcare systems, leading to higher birth rates and lower mortality. Meanwhile, developed regions show slower or even declining growth due to aging populations and lower fertility rates.
 
@@ -98,6 +106,7 @@ Africa’s higher growth rate reflects its young population and improving health
 
 **Result:**
 The pairplot indicates positive relationships among population, density, and growth rate in several countries.
+
 **Discussion:**
 Countries with large populations and dense urban centers often maintain moderate to high growth rates. This pattern highlights the interplay between urbanization and demographic expansion, particularly in developing economies.
 
@@ -106,6 +115,7 @@ Countries with large populations and dense urban centers often maintain moderate
 
 **Result:**
 The temporal plot shows how the populations of China, India, the United States, Indonesia, and Brazil increased from 1970 to 2022.
+
 **Discussion:**
 China and India experienced the fastest growth, while the United States, Indonesia, and Brazil grew more slowly. This trend highlights Asia’s major role in global population growth over the past 50 years.
 
