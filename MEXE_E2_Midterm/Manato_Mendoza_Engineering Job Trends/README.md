@@ -145,7 +145,7 @@ Clusters of higher points indicate regions with stronger salary demand, often co
 
    
    #### <p align = "center"> Skill clusters reveal specialization categories such as software development, data science, and cloud engineering. This helps identify which skill combinations frequently appear together and how diverse the job market is across technical areas.</p> 
-</p>**Cluster ID meaning**</p>
+**</p>Cluster ID meaning**</p>
    </p> 0: 'Data Analyst Roles'</p>
    </p> 1: 'Web Development Jobs'</p>
    </p> 2: 'Mechanical/Robotics'</p>
