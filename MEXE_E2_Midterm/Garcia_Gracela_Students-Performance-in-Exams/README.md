@@ -147,8 +147,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description: The KDE plot shows the distribution of math scores for students who completed the test prep course versus those who did not.** |
-| **Insight: Students who completed test prep generally scored higher in math, suggesting the course positively influenced performance.** |
+| **Description:** The KDE plot shows the distribution of math scores for students who completed the test prep course versus those who did not.** |
+| **Insight:** Students who completed test prep generally scored higher in math, suggesting the course positively influenced performance.** |
 
 
 </div>
