@@ -1,6 +1,6 @@
 ## 1. Group Information
 - **Group Name:**
-- Plant and Friends
+- Plantitoes
 - **Members:**
   - de Gracia, Terrance Mae
   - Pasicaran, John Marlowe
