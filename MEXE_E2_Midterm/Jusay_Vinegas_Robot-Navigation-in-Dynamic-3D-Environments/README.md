@@ -47,8 +47,42 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 ### 1. Histogram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="1124" height="910" alt="Environment Pair Plot">
+  <img src="https://github.com/user-attachments/assets/42dcc74e-8e18-46e2-82e6-f9ad5168ca63" width="90%" alt="Histogram">
 </p>
+
+### 2. KDE Plot
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5a6ce64d-dab2-4dfc-9ee9-e4ab7d532025" width="90%" alt="KDE Plot">
+</p>
+
+### 3. Scatter Plot
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9f953789-8d7d-40cd-9ce4-2a80b2da501b"
+       width="90%"
+       alt="Scatter Plot">
+</p>
+
+### 4. Pair Plot
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/718698d1-d618-4fae-a3b3-de71bf02f9a4"
+       width="90%"
+       alt="Pair Plot">
+</p>
+
+
+### 5. Correlation Heatmap
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/211faa74-ddf3-4eb1-890a-fb9bbfc3ac6c"
+       width="90%"
+       alt="Correlation Heatmap">
+</p>
+
+
+
+
+
+
+
 
 
 
