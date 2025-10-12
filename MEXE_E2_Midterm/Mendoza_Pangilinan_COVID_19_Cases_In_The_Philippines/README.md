@@ -6,7 +6,7 @@
 - **Assigned Theme:**
   - Illness
 - **Topic:**
-  - Covid 19 Cases In The Philippines
+  - COVID-19 Cases In The Philippines
 
 ## 2. Project Overview
 - **Dataset Title:**
