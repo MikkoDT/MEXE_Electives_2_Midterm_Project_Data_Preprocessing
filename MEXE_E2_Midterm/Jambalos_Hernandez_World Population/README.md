@@ -11,7 +11,7 @@
 
 ## 2. Project Overview
 - **Dataset Title:** World Population Dataset (1970–2022)  
-- **Source (URL or reference):** [Kaggle - World Population Dataset](https://www.kaggle.com/datasets)  
+- **Source (URL or reference):** [Kaggle - [World Population Dataset](https://www.kaggle.com/datasets](https://www.kaggle.com/datasets/iamsouravbanerjee/world-population-dataset))  
 - **License/Attribution:** Open Data Commons Public Domain Dedication and License (PDDL)  
 - **Objective:** To analyze world population trends from 1970 to 2022 and identify key insights such as regional distribution, population growth rates, and major contributing countries.
 
@@ -29,16 +29,16 @@ The following preprocessing steps were applied:
 **Total: 10 Plots**  
 
 Each visualization is accompanied by an interpretation:
-1. **Histogram** – Shows most countries have populations below 100 million.  
-2. **Bar Chart** – Highlights top populated countries (China, India, USA, etc.).  
-3. **Line Plot** – Displays steady growth of total world population from 1970–2022.  
-4. **Pie Chart** – Shows Asia as the most populous continent.  
-5. **Boxplot** – Reveals variation in population among continents.  
-6. **Heatmap** – Displays population density by region.  
-7. **Scatter Plot** – Compares GDP and population where data is available.  
-8. **Temporal Plot** – Illustrates yearly changes in total population.  
-9. **Correlation Matrix** – Identifies relationships between variables.  
-10. **Missingness Plot** – Shows completeness of the dataset after cleaning.
+1. **HISTOGRAM** – Distribution of population (2022)  
+2. **BAR PLOT** – Top 10 most populated countries (2022) 
+3. **LINE PLOT** – Global population growth (1970–2022)
+4. **PIE CHART** – Population share by continent (2022)
+5. **BOX PLOT** – Population spread by continent (2022) 
+6. **SCATTER PLOT** – Area vs Population
+7. **HEATMAP** – Correlation 
+8. **VIOLIN PLOT** – Growth Rate by Continent
+9. **PAIRPLOT** – Population, Density, and Growth Rate (2022) 
+10. **Temporal Plot** – Population Change Over Time for Selected Countries
 
 ---
 
