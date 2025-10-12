@@ -54,7 +54,23 @@ To explore and visualize global shark attack data from the following century, id
 **Takeaway:** 
 * Shark attacks predominantly affect younger, more active age groups, suggesting that lifestyle and exposure, rather than vulnerability, are key factors in encounter likelihood.
 ---
+**Visualization 2:  KDE of Attack Frequency per Year**
+<img width="872" height="470" alt="image" src="https://github.com/user-attachments/assets/a63fee8c-3ac4-4548-8bde-979a10a58c9f" />
 
+**Description:** 
+* The KDE plot visualizes the distribution and frequency of shark attacks across a 100-year period.
+
+* A small rise in the 1940s–1950s reflects limited but gradually increasing incident reports, likely affected by incomplete documentation during that era.
+
+* The moderate rise around the 1970s aligns with the surge in ocean recreation and surfing culture, increasing human–shark interactions.
+
+* The sharpest increase from the late 1990s to early 2020s highlights a significant growth in reported attacks — likely driven by more coastal tourism and improved global record-keeping rather than heightened shark aggression.
+
+* The slight dip near 2023 may result from incomplete data for the most recent years.
+
+**Takeaway:** 
+* The long-term upward trend in shark attack records primarily reflects greater human ocean activity and improved reporting systems, not an actual rise in shark hostility.
+---
 ## 5️⃣ Key Insights
 **💡 Major Findings:**
 
