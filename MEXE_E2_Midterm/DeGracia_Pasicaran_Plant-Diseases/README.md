@@ -25,7 +25,6 @@
 
 ## 4. Visualizations
 - Total: **10**  
-
    - **Histogram**
 <p align="center">
 <img width="1319" height="629" alt="image" src="https://github.com/user-attachments/assets/60c356f1-7ef6-4619-b8ba-571cee9c4f9e" /></p>
@@ -46,12 +45,30 @@ how temperature and humidity relate to each other, with colors representing the 
 <img width="1118" height="1023" alt="image" src="https://github.com/user-attachments/assets/7786f6de-dffa-494b-8009-81da72ab2488" /></p>
 
 humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
-  - Correlation Heatmap emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
-  - Missingness plot shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
-  - Count plot shows a strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
-  - Box plot shows the rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence.
-  - Violin plot shows how soil pH varies between healthy and infected plants, revealing its relationship with disease presence.
-  - Clustering grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters.
+  - Correlation Heatmap
+<p align="center">
+
+emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
+  - Missingness plot
+<p align="center">
+
+shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
+  - Count plot shows a
+<p align="center">
+
+strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
+  - Box plot shows the
+ <p align="center">   
+
+rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence.
+  - Violin plot shows how
+<p align="center">
+  
+soil pH varies between healthy and infected plants, revealing its relationship with disease presence.  
+  - Clustering
+<p align="center">
+  
+grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters.
 
 ## 5. Key Insights
 - for histogram
