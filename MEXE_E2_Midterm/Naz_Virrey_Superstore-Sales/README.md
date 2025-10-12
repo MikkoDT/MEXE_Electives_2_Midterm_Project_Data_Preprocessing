@@ -28,12 +28,14 @@
 
 
 **Description:** Shows how frequently different sales amounts occur in the dataset.
+
 **Insight:** Most transactions are low-value sales, with only a few high-value outliers, indicating right-skewed sales distribution.
 
 **2. KDE Plot: Distribution of Sales**
 
    
 **Description:** Displays the smooth density curve of sales amounts to show overall sales distribution.
+
 **Insight:** The density peaks at lower sales values, confirming that most orders are small to moderate in size.
 
 **3. Scatter Plot: Sales vs. Order Date**
