@@ -61,8 +61,9 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 
 ## 4. Visualizations
 
-**1. Bar Chart** - Distribution of Schools per Region Shows how many schools exist in each region across the Philippines.
-
+**1.Histogram**– Distribution of Schools by Region
+- **Description:** Displays how many schools exist in each region across the Philippines.
+- **Insight:** Regions IV-A and NCR have the highest number of schools, showing concentrated educational infrastructure in major urban areas.
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/35374b56-0666-428f-aa09-ad246021ea0a" />
 
 
