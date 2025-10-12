@@ -120,3 +120,6 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 ## 6. How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`
+- Run All cells
+- Upload Data Set named 'SY-2020-2021-Masterlist-of-Schools-Address-only-1-1' found in the data folder
+ 
