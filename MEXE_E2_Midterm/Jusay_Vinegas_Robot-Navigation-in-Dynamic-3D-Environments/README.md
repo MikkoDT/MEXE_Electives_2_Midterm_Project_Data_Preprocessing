@@ -115,7 +115,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
        alt="Violin Plot">
 </p>
 
-### 9. Box Plot
+### 9. Box Plot: Distribution of Collision Avoidance Rate (%) Across Pathfinding Algorithms
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/40da3ca7-6339-444a-930b-63d7c7d16fc9"
