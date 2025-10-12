@@ -42,7 +42,6 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 ---
 
 ## 4. Visualizations
-**Total:** 10 Visualizations  
 
 ### 1. **Histogram – Job Count by Specialization**  
    #### <p align = "center">Shows the distribution of engineering job postings by specialization.</p>
