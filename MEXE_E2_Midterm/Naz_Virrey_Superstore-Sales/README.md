@@ -122,7 +122,7 @@
 
 ---
 
-**10. Grouped Heatmap: Region and Categories**
+**10. Grouped Heatmap: Region and Category**
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/110d737d-8a13-45c0-bd08-b1c786affeb1" /></p>
