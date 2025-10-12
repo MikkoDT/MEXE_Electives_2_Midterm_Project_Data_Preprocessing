@@ -39,8 +39,11 @@
 - **Data Cleaning** - Handles missing values, numerical scores, and categorical features.
 - **Categorical Encoding** - Converts non-ordinal variables into numerical format. 
 ## 4. Visualizations
-  Visualization 1:
+  ### Visualization 1: Histogram Plot
+<p align="center"> <img width="712" height="567" alt="image" src="https://github.com/user-attachments/assets/51832e10-a450-4c37-b7a2-06f2e128156a" />
 
+
+  
 ## 5. Key Insights
 - 3–5 main findings from your data.  
 
