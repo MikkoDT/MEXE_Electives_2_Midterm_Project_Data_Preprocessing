@@ -25,8 +25,67 @@
 </p>
 
 ## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+
+### 1. Daily Trends: Cases, Recoveries, Deaths (Temporal Plot)
+**Description:** Displays the progression of daily cases, recoveries, and deaths over time.  
+**Insight:** Case numbers spiked sharply during outbreak peaks, with recoveries following at a slower pace. Deaths remained comparatively low, highlighting high survival rates.
+
+---
+
+### 2. Age Group Distribution (Histogram)
+**Description:** Shows how cases are distributed across age groups.  
+**Insight:** Most infections occurred among working-age adults, reflecting greater exposure risks compared to children or the elderly.
+
+---
+
+### 3. Top 10 Provinces by Cases (Horizontal Bar Plot)
+**Description:** Identifies provinces with the highest reported cases.  
+**Insight:** Highly urbanized and densely populated provinces had the most cases, linking infection spread to population concentration.
+
+---
+
+### 4. Age vs. Date Announced (Scatter Plot by Status)
+**Description:** Plots patient age against case announcement date, categorized by outcome (recovered, death, active).  
+**Insight:** While younger patients made up most cases, severe outcomes (deaths) were concentrated among older age groups, consistent with global COVID-19 patterns.
+
+---
+
+### 5. Age by Outcome (Box Plot)
+**Description:** Compares age distribution for recovered, active, and deceased cases.  
+**Insight:** Median age for deaths was much higher than for recoveries, reinforcing age as a key mortality risk factor.
+
+---
+
+### 6. Announcements Over Time (2D KDE Plot)
+**Description:** Heat-density plot of case announcements by date and age.  
+**Insight:** Middle-aged adults were most represented during outbreak peaks, while reports among children and elderly were less dense.
+
+---
+
+### 7. Pair Plot of Numeric Features
+**Description:** Pairwise relationships among numeric variables (age, timing, outcomes).  
+**Insight:** Clear patterns showed age linked to death probability, while timing variables revealed clustered outbreak waves.
+
+---
+
+### 8. Correlation Heatmap (Age, Recovery, Death)
+**Description:** Correlation matrix of age and outcomes.  
+**Insight:** Age showed strong positive correlation with death and negative correlation with recovery, validating age as a key epidemiological predictor.
+
+---
+
+### 9. Missingness Plot (Across Columns)
+**Description:** Visualizes missing vs. complete data across key variables.  
+**Insight:** Certain fields recovery/death dates were often missing, requiring careful handling to avoid bias in results.
+
+---
+
+### 10. Province vs. Status (Group Heatmap)
+**Description:** Heatmap comparing province-level distributions of active, recovered, and death cases.  
+**Insight:** Some provinces had disproportionately high active cases, suggesting differences in healthcare response, outbreak timing, or case detection efficiency.
+
+---
+
 
 ## 5. Key Insights
 1. **Case Concentration in Urban Areas**  
