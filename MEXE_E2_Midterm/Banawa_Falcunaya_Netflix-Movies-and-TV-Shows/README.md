@@ -1,9 +1,7 @@
 # Banawa_Falcunaya_Netflix-Movies-and-TV-Shows
 
 ## 1. Group Information
-- **Group Name:**  
-
-    **Watchers**
+- **Group Name:**  **Watchers**
 
 - **Members:**  
 
@@ -11,13 +9,11 @@
     **Falcunaya, Vince Ian F.**
 
 
-- **Assigned Theme:**
+- **Assigned Theme:**  **Entertainment**
 
-    **Entertainment**
 
-- **Topic:**
+- **Topic:**  **Netflix Movies and TV Shows**
 
-    **Netflix Movies and TV Shows**
 
 ## 2. Project Overview
 - **Dataset Title:**  
