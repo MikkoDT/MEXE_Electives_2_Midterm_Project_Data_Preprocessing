@@ -134,6 +134,129 @@ To explore and visualize global shark attack data from the following century, id
 * ⚰️ Fatal attacks have decreased over time, likely due to better safety measures, faster medical response, and public awareness.
 
 ---
+### **Visualization 6: Missingness Plot**
+<img width="2069" height="1074" alt="image" src="https://github.com/user-attachments/assets/f69e4b90-b0c5-4304-8d90-19ec236a6249" />
+
+
+**Desctiption:**
+
+The missingness plot visualizes the proportion of missing values in key dataset features.
+
+* Core fields like Date, Year, Type, Country, and Activity are mostly complete, ensuring strong reliability for temporal and geographic analysis.
+
+* Features such as Age, Sex, and Species show notable gaps, which could limit detailed demographic or biological insights.
+
+* Variables like Injury and Time also have missing values, likely due to inconsistent or incomplete incident reporting over time.
+ 
+* Despite these gaps, the dataset remains suitable for identifying broad patterns and trends once appropriate cleaning and imputation are applied.
+
+**Takeaway:**
+* While the dataset provides a solid foundation for trend and frequency analysis, improving data consistency for personal and species details would enhance future research accuracy.
+
+---
+### **Visualization 7: Bar Plot: Top 10 Countries by Number of Shark Attacks**
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/00cfb119-88a2-4329-9573-13ca23bb3af3" />
+
+**Description:**
+
+The bar plot highlights the top countries with the most recorded shark attacks.
+
+* The United States leads by a significant margin, followed by Australia and South Africa, reflecting their active coastal recreation and large surf communities.
+
+* Papua New Guinea, the Bahamas, and Brazil show moderate incident counts, suggesting regional exposure to marine activities but smaller populations or fewer reporting mechanisms.
+
+* Countries like New Zealand, Mexico, New Caledonia, and Réunion record fewer cases, indicating either lower exposure or stronger safety regulations.
+
+* The distribution emphasizes that shark attacks correlate more with human ocean activity than shark population density.
+
+**Takeaway:**
+Shark attacks are most frequent in nations with long coastlines, warm waters, and thriving beach tourism, reinforcing that human presence in shark habitats—not shark aggression—is the main driver of attack frequency.
+
+---
+
+### **Visualization 8: Violin Plot Victim Age VS Fatal (Y/N)**
+<img width="790" height="590" alt="image" src="https://github.com/user-attachments/assets/a46d2c7a-a82b-4493-b4a3-4e9eb0b2b49f" />
+
+**Description:**
+
+The violin plot displays the distribution of victim ages in shark attacks, separated into fatal (1) and non-fatal (0) categories.
+
+* Both fatal and non-fatal cases are most concentrated among individuals aged 20–30, indicating that young adults are the most commonly affected group.
+
+* The age spread is wider for fatal cases, showing that while young people dominate the data, fatalities can occur across nearly all age ranges.
+
+* The non-fatal group has a denser center, suggesting that most victims survive despite similar exposure patterns.
+
+**Takeaway:**
+Young adults face the highest risk of shark attacks, likely due to their active participation in ocean-related activities, but modern safety measures appear to reduce fatality rates.
+
+---
+
+### **Visualization 9: Temporal Plot, Annual Trend of Shark Attack by Activity and Fatality**
+<img width="1179" height="684" alt="image" src="https://github.com/user-attachments/assets/b040320b-6af4-4823-8769-4f45a1aab080" />
+
+
+**Description:**
+
+This Temporal graph shows the annual trend of shark attacks grouped by the Activity the victim was engaged in, and also tracks the total number of Fatal (0) versus Non-Fatal (1) outcomes, all from 1923 to 2023.
+
+* Dominant Category: The most frequent category of attack is "Unknown" activity (red line), which has surged dramatically since the 1990s.
+
+* Top Known Activities: Among activities that were identified, Swimming and Fishing are the most common, showing a gradual increase in incidents over the 100-year period.
+
+* Rarity of Fatalities: The lines for Fatal (0) and Non-Fatal (1) outcomes remain extremely low and stable throughout the century.
+
+**Takeaway:**
+While the total number of reported attacks has increased (driven by "Unknown" activity), the annual risk of a fatality from an attack has remained consistently minimal.
+
+---
+
+### **Visualization 10: Grouped Heatmap, Country vs Species**
+<img width="1289" height="784" alt="image" src="https://github.com/user-attachments/assets/0077cdcb-e82c-45ec-8bc5-6b6f919a8e2b" />
+
+
+**Description:**
+This heatmap is a quick look at where and what kind of sharks are involved in attacks.
+
+* The Biggest Finding: The vast majority of attacks in the two top-ranking countries, Australia and the USA, are recorded as being by an "Unknown Shark" (dark red cells). This means the species was not identified in most cases.
+  
+* Top Locations: Australia and the USA have the most recorded shark attacks overall.
+  
+* Overall Rarity: Attacks by specific, known species (like White, Tiger, or Bull Sharks) are relatively rare across all countries shown (mostly light yellow/orange cells).
+  
+**Takeaway:**
+The USA and Australia have the most attacks, but we don't know the species for most of them.
+
+---
+
+
+***🌍 Overall Key Insights: Global Shark Attack Analysis (1923–2023)***
+
+**📈 Increasing Trends Over Time:**
+
+The temporal and KDE plots reveal a clear upward trend in recorded shark attacks throughout the 20th and early 21st centuries. This rise is largely attributed to improved global reporting, increased human activity in coastal waters, and the growth of recreational ocean sports such as surfing and diving.
+
+**👥 Age Demographics and Risk Exposure:**
+
+Across the histogram, scatter, and violin plots, the 20–35 age group consistently shows the highest number of victims. This suggests that younger adults, being the most active in ocean activities, face a higher risk of encounters rather than being more susceptible to fatal outcomes.
+
+**⚰️ Fatality Patterns:**
+
+The correlation heatmap and pairplot indicate that fatal attacks have decreased slightly over time, showing weak or negative correlations between fatality and year. This implies that better medical response, rescue systems, and awareness have helped reduce fatalities despite more total incidents.
+
+**🌊 Geographic Distribution:**
+
+The bar chart highlights that the USA, Australia, and South Africa record the highest number of attacks — countries known for extensive coastlines and popular beach tourism. The trend strongly links shark attacks to human presence in marine habitats rather than to specific shark population behaviors.
+
+**🏄 Activity-Based Insights:**
+
+The temporal activity plot shows that surfing, swimming, and diving account for most attacks. These activities involve high water exposure in nearshore environments, where sharks commonly feed or travel, explaining their elevated risk.
+
+**🧩 Data Completeness and Reliability:**
+
+The missingness plot indicates that while core variables like Date, Country, and Activity are well-documented, personal attributes such as Age, Sex, and Species have data gaps. Despite this, the dataset remains robust for analyzing temporal and activity-based trends after preprocessing and imputation.
+
+---
 
 ## 6️⃣ How to Run
 **▶️ Instructions:**
