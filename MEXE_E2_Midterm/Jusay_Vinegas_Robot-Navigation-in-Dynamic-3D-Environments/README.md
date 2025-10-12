@@ -67,11 +67,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A kernel density estimation plot showing the relationship between static and dynamic object counts.
+- Description: The kde plot visualizes the distribution between static and dynamic object counts in the environment.
 
 <div/>
 
-- Insight: Regions with higher dynamic object counts are clustered in specific start zones, suggesting certain starting areas are more obstacle-dense and harder to navigate 
+- Insight: The even spread indicates a balanced presence of both static and dynamic objects, suggesting diverse navigation scenarios for testing pathfinding performance.
 
 ---
 
@@ -100,12 +100,10 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A pair plot showing relationships between several key parameters such as path length, effeciency, and collision rate.
-
+- Description: The pairplot shows the relationships among static object count, dynamic object count, and path length, colored by pathfinding success.
 <div/>
 
-- Insight: Strong associations appear between shorter paths, higher effeciency, and fewer collisions — indicating well-optimized routes improve overall success.
-
+- Insight: Pathfinding failures (red) increase with higher object counts and longer paths, indicating that greater environmental complexity reduces the likelihood of successful navigation.
 
 ---
 
@@ -117,11 +115,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
   
 <div/>
 
-- Description: A heatmap displaying correlations among numerical features like energy effeciency, collision rate, amd path length.
-
+- Description: The heatmap displays the correlation between environmental parameters, obstacle attributes, and performance metrics in the pathfinding dataset.
+- 
 <div/>
 
-- Insight: Path length has a strong negative correlation with both energy effeciency and success rate, confirming that distance is a critical performance factor.
+- Insight: Most variables show weak correlations, but path length and shortest possible path are moderately correlated with pathfinding and energy efficiency, suggesting that route optimization directly influences overall performance.
 
 ---
 
