@@ -67,7 +67,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A kernel density estimation plot showing the relationship between starting positions and dynamic object counts.
+- Description: A kernel density estimation plot showing the relationship between static and dynamic object counts.
 
 <div/>
 
@@ -216,7 +216,6 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 ---
  
 ## 🔑 5. Key Insights
-- 3–5 main findings from your data.
 
 <div/>
 
