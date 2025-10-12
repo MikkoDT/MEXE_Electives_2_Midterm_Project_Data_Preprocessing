@@ -135,12 +135,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A count or bar plot comparing the number of success vs. failed pathfinding attempts.
+- Description: Missingness plot showing presence/absence of values for each column.
 
 <div/>
 
-- Insight: Successful paths dominate, suggesting the algorithm perfoms reliably under most conditions, though failures still exist in complex scenarios.
-
+- Insight: No missing data was found across features; since the dataset is complete, no estimation or handling of missing values is necessary.
 ---
 
 ### 7. Bar Plot: Computation Time (%) by Pathfinding Algorithm
