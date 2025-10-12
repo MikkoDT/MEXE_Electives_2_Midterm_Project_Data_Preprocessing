@@ -31,6 +31,7 @@
 
 **Insight:** Most transactions are low-value sales, with only a few high-value outliers, indicating right-skewed sales distribution.
 
+
 **2. KDE Plot: Distribution of Sales**
 
    
