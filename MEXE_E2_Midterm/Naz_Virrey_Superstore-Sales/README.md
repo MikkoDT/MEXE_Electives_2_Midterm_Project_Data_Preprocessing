@@ -136,4 +136,6 @@ Sales fluctuate over time with clear peaks during specific months, pointing to s
 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`. 
+- Install dependencies from `requirements.txt`.
+- Click “Run All.”
+- Upload the dataset (train.csv) on the first code cell.
