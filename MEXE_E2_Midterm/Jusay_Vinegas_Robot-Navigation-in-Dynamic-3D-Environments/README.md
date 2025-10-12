@@ -12,7 +12,7 @@
 
   
 - **🤖Assigned Theme:Robotics**
-- **🦿Topic:Robot Dynamic**
+- **🦿Topic:Robot Navigation in Dynamic 3D Environments**
 
 --- 
 
