@@ -226,6 +226,12 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 - The lack of strong correlation among the performance metrics can be attributed to the inherently nonlinear and complex nature of the pathfinding algorithms. Therefore, small changes in the environment can cause large, unpredictable changes in the resulting path.
 
+- The scatter plot and correlation heatmap both indicate a negative relationship between path length and energy efficiency. Longer paths require more energy, highlighting the importance of optimizing route length to improve the robot’s overall operational performance.
+  
+- The bar and violin plots reveal that algorithms with higher collision avoidance rates also show more consistent success outcomes. This suggests that maintaining spatial awareness and adaptive motion control is critical to ensuring reliable navigation under changing obstacle conditions.
+
+<div/>
+  
 ## ⚙️ 6. How to Run
 - Open the notebook in Google Colab.  
 - Install dependencies from `requirements.txt`. 
