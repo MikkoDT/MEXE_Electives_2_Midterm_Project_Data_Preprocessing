@@ -57,8 +57,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** The histogram above displays the distribution of students’ Math scores. The data follows an approximately normal distribution, with the majority of scores concentrated between 50 and 80. This indicates that most students perform at an average to above-average level. Very few students scored below 30 or above 90, suggesting that extreme performance levels are uncommon. |
-| **Insight:** Overall, the results imply that student performance in Math is well-balanced, with consistent outcomes across the sample. The pattern may reflect effective teaching methods and a solid understanding of the subject among most students. Nonetheless, the small number of low performers may require targeted academic support, while top-performing students could benefit from enrichment opportunities to further enhance their skills. |
+| **Description:** The histogram shows a roughly normal distribution of Math scores, with most students scoring between 50 and 80. Few scored below 30 or above 90, indicating rare extreme performances. |
+| **Insight:** Overall, the results suggest balanced Math performance, likely reflecting effective teaching. A few low scorers may need support, while top students could benefit from enrichment. |
 
 ---
 
