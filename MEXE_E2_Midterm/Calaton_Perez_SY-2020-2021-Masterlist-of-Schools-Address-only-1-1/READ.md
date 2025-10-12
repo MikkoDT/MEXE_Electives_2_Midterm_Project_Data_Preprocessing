@@ -61,43 +61,53 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 
 ## 4. Visualizations
 
-**Bar Chart** - Distribution of Schools per Region Shows how many schools exist in each region across the Philippines.
+**1. Bar Chart** - Distribution of Schools per Region Shows how many schools exist in each region across the Philippines.
+
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/35374b56-0666-428f-aa09-ad246021ea0a" />
 
 
-**Bar Chart** - Urban vs Rural School Distribution Compares the number of schools located in urban and rural areas.
+**2. Bar Chart** - Urban vs Rural School Distribution Compares the number of schools located in urban and rural areas.
+
 <img width="558" height="393" alt="image" src="https://github.com/user-attachments/assets/8a8ee944-cc80-433e-a6ee-5136cc1a008b" />
 
 
-**Grouped Bar Chart** - Sector (Public/Private) by region Displays the distribution of public and private schools within each region.
+**3. Grouped Bar Chart** - Sector (Public/Private) by region Displays the distribution of public and private schools within each region.
+
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/657e36e4-0933-4e78-b1a7-07c0e6485426" />
 
 
-**Grouped Bar Chart** - Urban/Rural Classification in Top 10 Municipalities Highlights the top municipalities with the most schools, separated by urban and rural classification.
+**4. Grouped Bar Chart** - Urban/Rural Classification in Top 10 Municipalities Highlights the top municipalities with the most schools, separated by urban and rural classification.
+
 <img width="850" height="559" alt="image" src="https://github.com/user-attachments/assets/80d7d961-8da8-485e-881e-bddeeb38a7ea" />
 
 
-**Heatmap** - Correlation Between Numerical Features Shows the correlation between available numerical features (e.g., school IDs or other numeric attributes).
+**5. Heatmap** - Correlation Between Numerical Features Shows the correlation between available numerical features (e.g., school IDs or other numeric attributes).
+
 <img width="375" height="297" alt="image" src="https://github.com/user-attachments/assets/1d4ee58b-5264-4e98-b4eb-bfcd9bf41d98" />
 
 
-**Missingness Plot** - Missing Data per Column (Data Quality Check) Visualizes missing data across all columns to assess data completeness.
+**6. Missingness Plot** - Missing Data per Column (Data Quality Check) Visualizes missing data across all columns to assess data completeness.
+
 <img width="794" height="649" alt="image" src="https://github.com/user-attachments/assets/204ba3c6-a8fd-4a41-b1df-ff783f6f3f81" />
 
 
-**Bar Chart** - Top 10 Divisions by Number of Schools Highlights the divisions with the highest number of schools.
+**7. Bar Chart** - Top 10 Divisions by Number of Schools Highlights the divisions with the highest number of schools.
+
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/f802d160-b60b-4283-b050-a1f31e448e5b" />
 
 
-**Box Plot** - School Distribution per Region by Urban/Rural Classification Displays school distribution across regions, grouped by urban/rural classification (using index counts as a proxy).
+**8. Box Plot** - School Distribution per Region by Urban/Rural Classification Displays school distribution across regions, grouped by urban/rural classification (using index counts as a proxy).
+
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/3a9e53c7-516b-410d-8dde-87a98c914ea0" />
 
 
-**Line Plot** - Trend of Schools by Region (Ranked) Illustrates the ranked trend of school counts across regions, showing relative differences.
+**9. Line Plot** - Trend of Schools by Region (Ranked) Illustrates the ranked trend of school counts across regions, showing relative differences.
+
 <img width="859" height="521" alt="image" src="https://github.com/user-attachments/assets/8c241f51-802f-4f0d-bc39-9d742e1f8ad3" />
 
 
-**Scatter Plot (PCA)** - Clustering of Schools by Sector Shows a 2D projection of encoded categorical variables using PCA to visualize clustering patterns by sector.
+**10. Scatter Plot (PCA)** - Clustering of Schools by Sector Shows a 2D projection of encoded categorical variables using PCA to visualize clustering patterns by sector.
+
 <img width="702" height="547" alt="image" src="https://github.com/user-attachments/assets/fbf647c9-0967-4a98-8674-60ec70936778" />
 
 
