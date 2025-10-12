@@ -1,11 +1,10 @@
 # Banawa_Falcunaya_Netflix-Movies-and-TV-Shows
 
 ## 1. Group Information
-Group Name:  **Watchers**
-
-Members: 
-    **Banawa, Kian Isaac P.** <br>
-    **Falcunaya, Vince Ian F.**
+Group Name:  **Watchers** 
+Members: <br>
+**Banawa, Kian Isaac P.** <br>
+**Falcunaya, Vince Ian F.**
     
 Assigned Theme:  **Entertainment**
 
