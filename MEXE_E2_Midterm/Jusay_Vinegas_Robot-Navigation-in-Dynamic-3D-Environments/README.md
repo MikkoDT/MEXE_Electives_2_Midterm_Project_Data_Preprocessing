@@ -117,11 +117,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
   
 <div/>
 
-- Description:
+- Description: A heatmap displaying correlations among numerical features like energy effeciency, collision rate, amd path length.
 
 <div/>
 
-- Insight: 
+- Insight: Path length has a strong negative correlation with both energy effeciency and success rate, confirming that distance is a critical performance factor.
 
 ---
 
@@ -135,11 +135,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A count or bar plot comparing the number of success vs. failed pathfinding attempts.
 
 <div/>
 
-- Insight: 
+- Insight: Successful paths dominate, suggesting the algorithm perfoms reliably under most conditions, though failures still exist in complex scenarios.
 
 ---
 
@@ -153,11 +153,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A line plot showing cumulative performance over time steps for different algorithms.
 
 <div/>
 
-- Insight: 
+- Insight: Some algorithms achieve faster stabilization than others, indicating differences in computational effeciency and adaptablity.
 
 ---
 
@@ -171,11 +171,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A violin plot showing the distribution of success rates for each algorithm. 
 
 <div/>
 
-- Insight: 
+- Insight: The variation in spread indicates consistency differnces — some algorithms maintain stable success rates while others fluctuate more under changing conditions.
 
 --- 
 
@@ -189,11 +189,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A bar plot comparing how effeciency each algorithm avoids collisions.
 
 <div/>
 
-- Insight: 
+- Insight: Algorithms with higher avoidance rates demonstrates superior spatial awareness, highlighting which models are safer in dense environments.
 
 --- 
 
@@ -207,11 +207,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description:
+- Description: A grouped barbplot comparing energy effeciency between AIC and NPC algorithms.
 
 <div/>
 
-- Insight:
+- Insight: The AIC algorithm outperforms NPC in energy effeciency, suggesting that its decision-making model optimizes movement and power consumption more effectively.
 .
 ---
  
