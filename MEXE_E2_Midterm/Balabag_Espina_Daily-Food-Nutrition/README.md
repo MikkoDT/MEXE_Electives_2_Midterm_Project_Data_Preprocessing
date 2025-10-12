@@ -1,4 +1,4 @@
-# 🥗💪Midterm Project: Daily Food Nutrition Dataset💪🥗
+# 🏋🏻💪Midterm Project: Daily Food Nutrition Dataset💪🏋🏻
 ## :one: 📔 Group Information
 - **Group Name:** NutriGPT
 - **Members:**
@@ -68,6 +68,22 @@
 ---
 
 ### 🥗 7. Bar Plot – Average Calories per Food Category (Meat, Fruits, etc.).
+* Compares average calorie content across food categories.
+<p align="center"><img width="984" height="584" alt="image" src="https://github.com/user-attachments/assets/b6319b07-f365-410a-824b-90a88bc41aa3" />
+<p align="center">The bar plot shows the average calorie content per food category. From the chart, all categories appear to have comparable average calorie values, with slight variations between them.
+This indicates that calorie distribution across food types in the dataset is relatively balanced, suggesting no single category (like Meat or Snacks) dominates in terms of caloric density.
+
+---
+
+### 🎻 8. Violin Plot – Distribution of Protein Intake by Meal Type (Breakfast, Lunch, Snack, etc.).
+* Shows the distribution of protein intake by meal type.
+<p align="center"> <img width="984" height="583" alt="image" src="https://github.com/user-attachments/assets/a7e2beee-2cef-4720-9390-0471acb1af1c" />
+<p align="center"> The violin plot displays the distribution of protein intake across meal types (Lunch, Breakfast, Snack, Dinner). Each “violin” shape shows how protein values are spread within that meal category. The distributions appear similar in shape and spread, suggesting that protein intake remains fairly consistent across different meals. Each meal type shows a wide range of protein values—from low to high, indicating no extreme variation in protein content between meals.
+
+---
+
+### 📉 9. Temporal Plot – Calories trend over Date.
+*Tracks calorie trends over time by date.
 
 ## :five: 🗝️ Key Insights
 ### Consistent Nutrient Intake Across Meals
