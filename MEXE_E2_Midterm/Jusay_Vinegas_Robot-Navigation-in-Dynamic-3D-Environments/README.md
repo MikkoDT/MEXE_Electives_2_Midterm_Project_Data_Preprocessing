@@ -150,8 +150,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A line plot showing cumulative performance over time steps for different algorithms.
-
+- Description: The bar graph compares the average computation time of the MABC and ABC algorithms.
 <div/>
 
 - Insight: MABC algorithms achieve faster computation time than ABC, indicating differences in computational effeciency and adaptablity.
