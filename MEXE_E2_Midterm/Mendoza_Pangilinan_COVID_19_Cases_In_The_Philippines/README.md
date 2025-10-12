@@ -1,5 +1,13 @@
+
 ## 1. Group Information
-- **Group Name: Corona Chronicles**  
+- **Group Name: Corona Chronicles**<img
+  align=right
+  width="675" 
+  height="2056" 
+  alt="stock-vector-bacteria-and-virus-pixel-art-set-germ-and-microbe-collection-infectious-pathogen-bit-sprite-2218646087"
+  src="https://github.com/user-attachments/assets/d82ec5b1-3ee5-4dec-92ba-e6dc5c8afdd3" 
+  style="margin-left:2000px;"
+  />
 - **Members:**
   - Mendoza, Mark Jason 
   - Pangilinan, Von Mathew
