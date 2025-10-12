@@ -1,0 +1,10 @@
+import pandas as pd                     # For data manipulation and analysis
+import numpy as np                      # For numerical operations
+import matplotlib.pyplot as plt         # For plotting and visualization
+import seaborn as sns                   # For advanced statistical visualizations
+import missingno as msno                # For visualizing missing data
+from sklearn.compose import ColumnTransformer  # For combining preprocessing pipelines
+from sklearn.preprocessing import OneHotEncoder, StandardScaler  # For encoding and scaling
+from sklearn.impute import SimpleImputer  # For handling missing values
+from sklearn.pipeline import Pipeline     # For building preprocessing pipelines
+from sklearn.decomposition import PCA     # For advanced dimensionality reduction visualization
