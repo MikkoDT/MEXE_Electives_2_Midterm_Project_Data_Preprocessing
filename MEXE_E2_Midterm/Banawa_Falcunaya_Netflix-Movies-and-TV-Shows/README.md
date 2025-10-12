@@ -32,7 +32,7 @@ The preprocessing techniques that were used are:
 This plot shows how many titles were released each year, categorized by type (Movies or TV Shows).
 
 <p align="center">
-<img src="[https://github.com/user-attachments/assets/f52e4435-34b4-4e40-9998-7ec95b478cc0](https://github.com/user-attachments/assets/037347b2-304a-4af6-8162-e33af766c266)" width="800">
+<img src="[https://github.com/user-attachments/assets/037347b2-304a-4af6-8162-e33af766c266" width="800">
 
 The number of Netflix titles surged in the 2010s, showing rapid content growth during that decade.
 
