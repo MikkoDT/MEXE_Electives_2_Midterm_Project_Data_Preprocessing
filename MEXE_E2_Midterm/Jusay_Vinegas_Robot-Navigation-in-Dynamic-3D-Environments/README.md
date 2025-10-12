@@ -154,7 +154,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Insight: Some algorithms achieve faster stabilization than others, indicating differences in computational effeciency and adaptablity.
+- Insight: MABC algorithms achieve faster computation time than ABC, indicating differences in computational effeciency and adaptablity.
 
 ---
 
@@ -168,11 +168,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A violin plot showing the distribution of success rates for each algorithm. 
+- Description: A violin plot showing the distribution of success rates for each pathfinding algorithm. 
 
 <div/>
 
-- Insight: The variation in spread indicates consistency differnces — some algorithms maintain stable success rates while others fluctuate more under changing conditions.
+- Insight: Both algorithms demonstrate similar performance ranges, but MABC shows a slightly higher median success rate and tighter distribution, indicating more consistent navigation performance.
 
 --- 
 
@@ -186,11 +186,11 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: A bar plot comparing how effeciency each algorithm avoids collisions.
+- Description: The box plot compares the collision avoidance rates of the MABC and ABC pathfinding algorithms.
 
 <div/>
 
-- Insight: Algorithms with higher avoidance rates demonstrates superior spatial awareness, highlighting which models are safer in dense environments.
+- Insight: Both algorithms perform similarly, but ABC shows a slightly higher median and wider range, while MABC demonstrates more stable and consistent collision avoidance performance.
 
 --- 
 
@@ -204,7 +204,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Description: Heatmap of normalized average performance metrics by algorithm (rows: ABC, MABC; columns: Pathfinding Efficiency, Energy Efficiency, Collision Avoidance Rate, Daily Success Rate, Computation Time).
+- Description: The heatmap shows the average performance of ABC and MABC algorithms across various navigation metrics (Pathfinding Efficiency, Energy Efficiency, Collision Avoidance Rate, Daily Success Rate, Computation Time).
 
 <div/>
 
