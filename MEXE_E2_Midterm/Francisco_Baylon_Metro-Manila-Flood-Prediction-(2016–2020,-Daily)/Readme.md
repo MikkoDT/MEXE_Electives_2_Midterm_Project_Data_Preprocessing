@@ -53,10 +53,7 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 1: Histogram - Histogram of Daily Rainfall (2016-2020)</h3>
 <img width="850" height="547" alt="download" src="https://github.com/user-attachments/assets/ac6f4cd0-917c-4f71-9dfd-b61d300b1308" />
 
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Distribution of daily rainfall amounts recorded between 2016 and 2020, showing frequency across different rainfall levels.*
 
 ---
 
@@ -65,21 +62,17 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 2: Histogram - KDE Plot of Water Level Distribution Across All Locations</h3>
 <img width="846" height="547" alt="download" src="https://github.com/user-attachments/assets/54b782bd-5c8c-45dc-9166-7efc9a3e171d" />
 
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Estimated probability density of water levels observed across all locations in the dataset.*
+
 ---
+
 
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 3: Histogram - Scatter Plot of Rainfall vs. Waterlevel</h3>
 <img width="833" height="547" alt="download" src="https://github.com/user-attachments/assets/188cb682-e056-4fd7-a551-98b23ffaaf59" />
 
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Relationship between daily rainfall and water level, with points colored to indicate whether a flood occurred, highlighting conditions associated with flooding.*
 
 ---
 
@@ -88,24 +81,19 @@ Summarization:
 <h3 id="visualization-1-histogram-plot">Visualization 4: Histogram - Pairplot of Rainfall, SoilMoisture, Waterlevel</h3>
 <img width="741" height="770" alt="download" src="https://github.com/user-attachments/assets/8ab63ee2-8a4c-4c42-a11e-226186be8f3d" />
 
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Matrix of scatter plots and histograms showing the pairwise relationships and individual distributions of daily rainfall, soil moisture percentage, and water level.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 5: Histogram - Correlation Between Rainfall, Waterlevel, SoilMoisture, Elevation, and FloodOccurrence</h3>
 <img width="728" height="631" alt="download" src="https://github.com/user-attachments/assets/78ea7529-489c-4366-b728-4810dc64409d" />
 
-
-| **Key Findings and Analysis** |
-| :--- |
-| **Description:** |
-| **Insight:** |
+*Visual representation of the Pearson correlation coefficients between key environmental factors and flood occurrence, indicating the strength and direction of linear relationships.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 6: Histogram - Missing Data Matrix/Heatmap</h3>
@@ -114,6 +102,7 @@ Summarization:
 *Visualization showing the presence (black) or absence (white) of data points for each column across the daily records, indicating the completeness of the dataset.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 7: Histogram - FloodOccurrence Count by Location</h3>
@@ -122,6 +111,7 @@ Summarization:
  *Count of flood events (1) and non-flood events (0) for each recorded location, illustrating the frequency of flooding per area.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 8: Histogram - Rainfall Distribution by FloodOccurrence</h3>
@@ -130,6 +120,7 @@ Summarization:
 *Distribution of daily rainfall amounts segmented by whether a flood occurred, highlighting differences in rainfall patterns between flood and non-flood days.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 9: Histogram - Daily Rainfall and FloodOccurrence (2016–2020)</h3>
@@ -138,6 +129,7 @@ Summarization:
 *Plot showing the trend of daily rainfall over time alongside markers indicating the dates when flood events occurred, revealing temporal associations.*
 
 ---
+
 <div align="center">
 
 <h3 id="visualization-1-histogram-plot">Visualization 10: Histogram - Rainfall, SoilMoisture, Waterlevel, Elevation</h3>
