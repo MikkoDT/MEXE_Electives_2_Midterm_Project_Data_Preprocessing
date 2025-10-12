@@ -29,32 +29,35 @@
 <p align="center">
 <img width="1319" height="629" alt="image" src="https://github.com/user-attachments/assets/60c356f1-7ef6-4619-b8ba-571cee9c4f9e" /></p>
 
-plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature.
+plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature
    - **KDE plot of humidity distribution** 
 <p align="center">
 <img width="1332" height="629" alt="image" src="https://github.com/user-attachments/assets/5157f464-a91d-47ff-840c-7c00cc5f1dac" /></p>
 
-  humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels.
+humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels
    - **Scatter Plot - Temperature vs. Humidity**
 <p align="center">
 <img width="854" height="552" alt="image" src="https://github.com/user-attachments/assets/48383969-7f26-48d1-b6f6-06661260ef6c" /></p>
 
-how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection.
+how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection
    - **Pair Plot of Environmental Factors by Disease Presence** 
 <p align="center">
 <img width="1118" height="1023" alt="image" src="https://github.com/user-attachments/assets/7786f6de-dffa-494b-8009-81da72ab2488" /></p>
 
-humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association.
-  - Correlation Heatmap
+humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association
+  - **Correlation Heatmap: Temperature, Humidity, Rainfall Soilph, and Disease Presence**
 <p align="center">
+<img width="961" height="617" alt="image" src="https://github.com/user-attachments/assets/00834b42-37bc-4a17-8d28-9a25368b560a" /></p>
 
-emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other.
-  - Missingness plot
+emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other
+  - **Missingness plot: All Dataset Variables**
 <p align="center">
+<img width="2068" height="1042" alt="image" src="https://github.com/user-attachments/assets/9ae7da4a-6796-4173-ac65-183bf4b0d096" /></p>
 
-shows that there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature.
-  - Count plot shows a
+there are no missing values across all variables, indicating a complete dataset with consistent entries for each feature
+  - **Count of Healthy vs. Infected Plants**
 <p align="center">
+<img width="708" height="565" alt="image" src="https://github.com/user-attachments/assets/0271b64a-572b-45e5-bc33-3393fcee10be" /></p>
 
 strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
   - Box plot shows the
