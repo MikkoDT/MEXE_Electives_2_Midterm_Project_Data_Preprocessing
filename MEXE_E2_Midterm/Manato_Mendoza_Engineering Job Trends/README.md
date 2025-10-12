@@ -101,8 +101,7 @@ It indicates that salaries generally increase with experience, and locations lik
 
 
   
-   #### <p align = "center">  Python, SQL, and AWS appear as the most sought-after technical skills. </p>
-   The most in-demand skills are Java, SQL, management, and development, as they appear in the largest font sizes. This means a candidate with these skills is likely to find more job opportunities.
+   #### <p align = "center"> The missingness plot provides a quick overview of how complete the dataset is, particularly for the skills-related column, which is essential for identifying demand trends in engineering jobs. If a large portion of skill data is missing, it suggests the need for data enrichment or more consistent job listings.</p>
 
 ---
 
@@ -121,7 +120,9 @@ It indicates that salaries generally increase with experience, and locations lik
 <img width="1286" height="682" alt="scatterplot" src="https://github.com/user-attachments/assets/5c47d333-d5c4-42d3-a2df-20882804e99e" />
 
   
-  #### <p align = "center"> West Coast regions exhibit higher median salaries with less variation. </p>
+  #### <p align = "center"> This visualization shows how salaries vary across different U.S. regions.
+Each point represents a job posting, helping to identify which areas offer higher pay for engineering roles.
+Clusters of higher points indicate regions with stronger salary demand, often corresponding to major tech hubs such as California, Texas, or New York.</p>
 
 ---
 
