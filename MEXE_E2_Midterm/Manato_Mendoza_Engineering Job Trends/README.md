@@ -44,9 +44,9 @@ To analyze job trends, salary patterns, and skill demands in the U.S. tech indus
 ## 4. Visualizations
 **Total:** 10 Visualizations  
 
-1. **Histogram – Job Count by Specialization**  
-   Shows the distribution of engineering job postings by specialization.
-   <img width="980" height="484" alt="download" src="https://github.com/user-attachments/assets/003bc460-3b7a-4a10-bf68-3dd54481b8f3" />
+### 1. **Histogram – Job Count by Specialization**  
+   #### <p align = "center">Shows the distribution of engineering job postings by specialization.</p>
+ <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/aad71ef1-f346-   4adf-bb44-73424e260b8e" />
    *Insight:* Software and data engineering roles dominate job postings.  
 
 
