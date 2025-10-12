@@ -67,8 +67,12 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/35374b56-0666-428f-aa09-ad246021ea0a" />
 
 
-**2. Bar Chart** - Urban vs Rural School Distribution Compares the number of schools located in urban and rural areas.
-
+**2. Stacked Bar Chart** - Sector (Public/Private) by Region
+- **Description:** Shows how public and private schools are distributed across each region.
+- **Insight:**
+  - Most schools are in partially urban areas.
+  - Rural areas have the fewest schools.
+  - Urban areas have a moderate number due to higher population density.
 <img width="558" height="393" alt="image" src="https://github.com/user-attachments/assets/8a8ee944-cc80-433e-a6ee-5136cc1a008b" />
 
 
