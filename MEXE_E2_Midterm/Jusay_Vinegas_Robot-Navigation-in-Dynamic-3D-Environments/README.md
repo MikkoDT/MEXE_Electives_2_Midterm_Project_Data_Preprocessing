@@ -210,7 +210,7 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 <div/>
 
-- Insight: MABC performs slightly better in pathfinding efficiency and success rate, while ABC excels in collision avoidance and computation time, showing a trade-off between path quality and processing performance.
+- ABC performs slightly better in energy efficiency and collision avoidance, while MABC shows higher pathfinding efficiency and success rate with faster computation.
 ---
  
 ## 🔑 5. Key Insights
