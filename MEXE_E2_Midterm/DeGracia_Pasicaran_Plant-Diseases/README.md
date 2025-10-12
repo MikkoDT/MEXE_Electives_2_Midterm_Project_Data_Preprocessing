@@ -29,7 +29,7 @@
 <p align="center">
 <img width="1319" height="629" alt="image" src="https://github.com/user-attachments/assets/60c356f1-7ef6-4619-b8ba-571cee9c4f9e" /></p>
 
-plant disease is most common in environments with high humidity and frequent rainfall. This means that moisture and wet conditions have a stronger influence on the disease’s occurrence than variations in temperature
+plant diseases tend to appear more often in areas with high humidity and frequent rainfall, suggesting that moisture has a greater effect on disease occurrence than temperature
    - **KDE plot of humidity distribution** 
 <p align="center">
 <img width="1332" height="629" alt="image" src="https://github.com/user-attachments/assets/5157f464-a91d-47ff-840c-7c00cc5f1dac" /></p>
@@ -39,7 +39,7 @@ humidity has a bimodal distribution, with most values clustering toward the high
 <p align="center">
 <img width="854" height="552" alt="image" src="https://github.com/user-attachments/assets/48383969-7f26-48d1-b6f6-06661260ef6c" /></p>
 
-how temperature and humidity relate to each other, with colors representing the presence of the disease. It clearly highlights the environmental factors linked to infection
+the relationship between temperature and humidity, with colors marking disease presence and highlighting key factors linked to infection
    - **Pair Plot of Environmental Factors by Disease Presence** 
 <p align="center">
 <img width="1118" height="1023" alt="image" src="https://github.com/user-attachments/assets/7786f6de-dffa-494b-8009-81da72ab2488" /></p>
@@ -49,7 +49,7 @@ humidity and rainfall, both linked to moisture, are the main factors influencing
 <p align="center">
 <img width="961" height="617" alt="image" src="https://github.com/user-attachments/assets/00834b42-37bc-4a17-8d28-9a25368b560a" /></p>
 
-factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other
+Moisture has a stronger link to the disease than temperature, showing that the two factors mostly act independently
   - **Missingness Plot: All Dataset Variables**
 <p align="center">
 <img width="2068" height="1042" alt="image" src="https://github.com/user-attachments/assets/9ae7da4a-6796-4173-ac65-183bf4b0d096" /></p>
@@ -59,7 +59,7 @@ there are no missing values across all variables, indicating a complete dataset 
 <p align="center">
 <img width="708" height="565" alt="image" src="https://github.com/user-attachments/assets/0271b64a-572b-45e5-bc33-3393fcee10be" /></p>
 
-strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
+strong class imbalance favors healthy samples, so balancing methods and metrics like Recall and F1-Score are needed for fair evaluation
   - **Box Plot of Rainfall by Disease Presence**
  <p align="center">   
 <img width="845" height="565" alt="image" src="https://github.com/user-attachments/assets/b2983b73-a8c0-430b-9d5c-e15503349197" /></p>
