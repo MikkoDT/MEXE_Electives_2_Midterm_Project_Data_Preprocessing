@@ -14,7 +14,8 @@
   - Plant Diseases
 - **Source (URL or reference):**
   - https://www.kaggle.com/datasets/turakut/plant-disease-classification
-- **License/Attribution:**  
+- **License/Attribution:**
+  - https://creativecommons.org/publicdomain/zero/1.0
 - **Objective:** (1–2 sentences about what you want to show with this dataset)
 - Data Acquisition and Exploration
 - Data Visualization and Relationship Analysis
