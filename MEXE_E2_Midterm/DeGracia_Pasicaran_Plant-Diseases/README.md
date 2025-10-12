@@ -35,6 +35,7 @@ plant diseases tend to appear more often in areas with high humidity and frequen
 <img width="1332" height="629" alt="image" src="https://github.com/user-attachments/assets/5157f464-a91d-47ff-840c-7c00cc5f1dac" /></p>
 
 humidity has a bimodal distribution, with most values clustering toward the higher end, indicating generally high humidity levels
+
    - **Scatter Plot - Temperature vs. Humidity**
 <p align="center">
 <img width="854" height="552" alt="image" src="https://github.com/user-attachments/assets/48383969-7f26-48d1-b6f6-06661260ef6c" /></p>
