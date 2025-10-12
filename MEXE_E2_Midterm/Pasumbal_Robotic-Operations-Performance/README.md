@@ -50,16 +50,16 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/ed472eaa-103f-4442-9bed-0fc3778736c6" width="800">
 
-<p align="center"> The density curve reveals that most tasks share a common processing-time range and a moderate spread and there are fewer runs at the extreme low and high ends.
+<p align="center"> The density curve reveals that most tasks share a common processing-time range and a moderate spread, and there are fewer runs at the extreme low and high ends.
 
 ---
 
 ### 3. Scatter Plot — `Accuracy (%)`, `Processing_Time (s)`, `Energy_Consumption (kWh)`  
  - Visualizes the relationship between accuracy, speed, and energy use.
 <p align="center"> 
-<img src="https://github.com/user-attachments/assets/15901a51-9584-4bb5-a5f4-c98369648709" width="800">
+<img src="https://github.com/user-attachments/assets/15901a51-9584-4bb5-a5f4-c98369648709" width="1000">
 
-<p align="center"> Points are fairly scattered rather than forming a clear line, indicating no strong linear relationship between processing time and accuracy; task types occupy overlapping but slightly shifted regions.
+<p align="center"> Points are fairly scattered rather than forming a clear line, indicating no strong linear relationship between processing time and accuracy. Task types occupy overlapping but slightly shifted regions.
 
 ---
 
@@ -68,7 +68,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/95865833-e6bc-4e1a-8f3b-c0af9c8c9a6d" width="800">
 
-<p align="center"> Pairwise plots show mostly weak, dispersed relationships between metrics; sensor-type coloring highlights subtle clusters where certain sensors tend to group together in the metric space.
+<p align="center"> Pairwise plots show mostly weak, dispersed relationships between metrics. Sensor-type coloring highlights subtle clusters where certain sensors tend to group together in the metric space.
 
 ---
 
@@ -86,7 +86,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/aae1751e-b95d-413a-afcb-91aae344b973" width="800">
 
-<p align="center"> The missingness visualization indicates that columns are effectively complete—there are no prominent gaps or patterns of missing data to address.
+<p align="center"> The missingness visualization indicates that columns are effectively complete. There are no prominent gaps or patterns of missing data to address.
 
 ---
 
@@ -95,7 +95,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/d8dafcaa-1667-4617-9745-a28f356fe9c5" width="800">
 
-<p align="center"> The count plot reveals which task types are most frequent and how sensor usage is distributed across tasks; task-sensor pairings show clear differences in prevalence.
+<p align="center"> The count plot reveals which task types are most frequent and how sensor usage is distributed across tasks. Task-sensor pairings show clear differences in prevalence.
 
 ---
 
@@ -104,7 +104,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 <p align="center"> 
 <img src="https://github.com/user-attachments/assets/c920dbda-c27c-407c-ae4e-48e64aa80256" width="800">
 
-<p align="center"> The violins show distributional differences in energy consumption by sensor type; some sensor types have greater variability, while others are more tightly concentrated.
+<p align="center"> The violins show distributional differences in energy consumption by sensor type. Some sensor types have greater variability, while others are more tightly concentrated.
 
 ---
 
@@ -119,9 +119,10 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 
 ### 10. Grouped Heatmap — `Task_Type`, `Obstacle_Detected`, `Accuracy (%)`
  - Displays average accuracy grouped by task type and obstacle detection status.  
+<p align="center"> 
 <img src="https://github.com/user-attachments/assets/b47ceba8-2489-4223-9a95-76937be3dc6e" width="800">
 
-<p align="center"> The heatmap highlights which task type and obstacle detection combinations have relatively higher or lower average accuracy; color contrasts reveal where performance differs when obstacles are present versus absent.
+<p align="center"> The heatmap highlights which task type and obstacle detection combinations have relatively higher or lower average accuracy. Color contrasts reveal where performance differs when obstacles are present versus absent.
 
 ---
 
@@ -130,7 +131,7 @@ Below are the 10 visualizations included in the analysis. Each plot includes a b
 - Robotic accuracy remains consistently high across sensor types.  
 - Processing times show moderate variability, but no strong trade-off with accuracy.
 - Energy consumption patterns vary slightly by sensor type.  
-- Environmental and operational conditions do not exhibit strong linear influence on performance metrics.  
+- Environmental and operational conditions do not exhibit a strong linear influence on performance metrics.  
 - Tasks encountering obstacles or defects show more irregular energy and accuracy behavior.
 
 ---
