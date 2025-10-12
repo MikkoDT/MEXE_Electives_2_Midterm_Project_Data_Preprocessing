@@ -45,3 +45,10 @@
 3. Significant Data Gaps: 10–20% missing values in early years and low-burden regions (Viz 6), biasing estimates toward Africa and affecting trend accuracy in Viz 4.
 4. Time and Geography Drive Patterns: Year and PLHIV show moderate correlation (r ~0.5, Viz 4 & 5); PCA (Viz 10) clusters regions distinctly, with ~75% variance captured, emphasizing spatio-temporal factors.
 5. Top Countries Dominate Impact: ~80% of PLHIV in top 10 nations (Viz 7), with greater outliers in high-burden areas (Viz 9), suggesting scalable lessons from successes like reduced deaths in Africa.
+
+## 6. How to Run
+- Open the notebook in Google Colab.  
+- Install dependencies from `requirements.txt`.
+- Upload the dataset.
+- Run all cells in sequence or select Run all to execute the notebook.
+- Save your progress in Google Drive and download the notebook to your device.
