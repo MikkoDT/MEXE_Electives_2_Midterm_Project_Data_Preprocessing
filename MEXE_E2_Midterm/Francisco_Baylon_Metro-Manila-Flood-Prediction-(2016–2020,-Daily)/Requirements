@@ -1,1 +1,12 @@
+# Install missing libraries (run once)
+!pip install pandas numpy matplotlib seaborn scikit-learn missingno
+
+
+# Import required libraries
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+import missingno as msno
+from sklearn.preprocessing import StandardScaler
 
