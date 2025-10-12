@@ -221,8 +221,6 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
  exhibit comparable overall performance. However, MABC generally achieves slightly higher Pathfinding Efficiency and Success Rate, while maintaining noticeably lower computation time compared to ABC.
 
 - The lack of strong correlation among the performance metrics can be attributed to the inherently nonlinear and complex nature of the pathfinding algorithms. Therefore, small changes in the environment can cause large, unpredictable changes in the resulting path.
-
-- The scatter plot and correlation heatmap both indicate a negative relationship between path length and energy efficiency. Longer paths require more energy, highlighting the importance of optimizing route length to improve the robot’s overall operational performance.
   
 - The bar and violin plots show that both algorithms achieve comparable collision avoidance rates and success outcomes. However, MABC demonstrates slightly more consistent performance, suggesting that its adaptive control contributes to steadier navigation even under varying obstacle conditions.
 
