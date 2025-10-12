@@ -61,7 +61,13 @@
 ---
 
 ### 🧩 6. Missingness Plot – Check missing data across all nutrition columns.
+* Identifies missing values across nutritional columns in the dataset.
+<p align="center"><img width="2083" height="1054" alt="image" src="https://github.com/user-attachments/assets/07018c7f-c5af-449a-b4f7-c15751e239ac" />
+<p align="center">The missingness plot confirms that the nutrition dataset is fully complete, with no null or missing entries detected across all 14 variables and 10,000 records.
 
+---
+
+### 🥗 7. Bar Plot – Average Calories per Food Category (Meat, Fruits, etc.).
 
 ## :five: 🗝️ Key Insights
 ### Consistent Nutrient Intake Across Meals
