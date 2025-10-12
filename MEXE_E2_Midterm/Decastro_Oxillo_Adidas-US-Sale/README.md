@@ -45,7 +45,6 @@ To analyze historical sales performance to identify key trends, measure product 
 
 ---
 
-## 4 Visualizations
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8c044618-e56e-4840-863a-cd8a13291157" 
        alt="output-onlinegiftools (10)" 
@@ -153,7 +152,12 @@ Insight: The PCA scatter plot shows some degree of separation and clustering amo
 
 ---
 
-## 5️ Key Insights
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/96d4bdd5-a35c-49c4-97c3-b82f5cb719e2" 
+       alt="output-onlinegiftools (11)" 
+       width="1100" height="290">
+</p>
+
 **💡 Major Findings:**
 - **Sales and Profit Distribution**: The majority of sales and operating profits are concentrated at lower values, with a long tail towards higher amounts, indicating that while many transactions are smaller, there are also a few significantly larger and more profitable sales.
 - **Price and Units Sold Relationship**: There is a general inverse relationship between the price per unit and the number of units sold, meaning that as the price increases, the quantity sold tends to decrease.
