@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib.pyplot
+seaborn
+sklearn.preprocessing
+math
+warnings
+itertools
