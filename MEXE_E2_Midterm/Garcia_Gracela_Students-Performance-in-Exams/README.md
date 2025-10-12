@@ -67,8 +67,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** The heatmap visualizes the correlation coefficients among Math, Reading, and Writing scores. The values range from 0.80 to 0.95, showing strong positive relationships across all subjects. The highest correlation (0.95) is observed between Reading and Writing scores, indicating that students who perform well in Reading also tend to perform well in Writing. |
-| **Insight:** The strong correlations suggest that language-related skills (Reading and Writing) are closely linked, likely due to shared comprehension and communication abilities. Meanwhile, the moderately strong correlation between Math and the other two subjects implies that while mathematical and language skills are related, they also reflect distinct cognitive strengths. These insights can help educators design integrated learning approaches that reinforce overlapping skills while addressing unique subject challenges. |
+| **Description:** The heatmap shows strong positive correlations (0.80–0.95) among Math, Reading, and Writing scores, with the highest (0.95) between Reading and Writing. |
+| **Insight:** The strong correlations show that Reading and Writing are closely linked through shared language skills, while Math relates moderately, reflecting distinct strengths. This suggests integrated teaching can support both shared and unique skills. |
 
 ---
 
@@ -77,8 +77,8 @@
 
 | **Key Findings and Analysis** |
 | :--- |
-| **Description:** The box plot compares Reading scores between female and male students. Female students generally have a higher median score and less variation in performance compared to males. Male students show a slightly lower median and wider distribution, suggesting more variability in Reading achievement. |
-| **Insight:** Female students tend to outperform male students in Reading, displaying stronger and more consistent results. This may be influenced by differences in reading habits, language engagement, or classroom participation. Understanding these patterns can help educators develop targeted interventions to support male students and sustain female students’ high performance. |
+| **Description:** The box plot shows females have higher median Reading scores and less variation, while males show lower medians and greater score variability. |
+| **Insight:** Females outperform males in Reading with more consistent results, possibly due to stronger reading habits or engagement. Targeted support can help improve male performance. |
 
 ---
 
