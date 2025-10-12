@@ -45,12 +45,12 @@ how temperature and humidity relate to each other, with colors representing the 
 <img width="1118" height="1023" alt="image" src="https://github.com/user-attachments/assets/7786f6de-dffa-494b-8009-81da72ab2488" /></p>
 
 humidity and rainfall, both linked to moisture, are the main factors influencing the disease, while temperature appears to have the lowest association
-  - **Correlation Heatmap: Temperature, Humidity, Rainfall Soilph, and Disease Presence**
+  - **Correlation Heatmap: Temperature, Humidity, Rainfall, Soil pH, and Disease Presence**
 <p align="center">
 <img width="961" height="617" alt="image" src="https://github.com/user-attachments/assets/00834b42-37bc-4a17-8d28-9a25368b560a" /></p>
 
-emphasizes that factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other
-  - **Missingness plot: All Dataset Variables**
+factors related to moisture are the key indicators of the disease, while temperature has little influence. It also verifies that the variables are mostly independent from each other
+  - **Missingness Plot: All Dataset Variables**
 <p align="center">
 <img width="2068" height="1042" alt="image" src="https://github.com/user-attachments/assets/9ae7da4a-6796-4173-ac65-183bf4b0d096" /></p>
 
@@ -60,18 +60,21 @@ there are no missing values across all variables, indicating a complete dataset 
 <img width="708" height="565" alt="image" src="https://github.com/user-attachments/assets/0271b64a-572b-45e5-bc33-3393fcee10be" /></p>
 
 strong class imbalance, with far more healthy samples than infected ones, which may bias the model. Balancing techniques and metrics like Recall and F1-Score are needed for fair evaluation.
-  - Box plot shows the
+  - **Box Plot of Rainfall by Disease Presence**
  <p align="center">   
+<img width="845" height="565" alt="image" src="https://github.com/user-attachments/assets/b2983b73-a8c0-430b-9d5c-e15503349197" /></p>
 
-rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence.
-  - Violin plot shows how
+rainfall distribution for healthy (0) and infected (1) plants, clearly highlighting rainfall as a key environmental factor influencing the disease’s occurrence
+  - **Violin Plot of Soil pH by Disease Presence**
 <p align="center">
-  
-soil pH varies between healthy and infected plants, revealing its relationship with disease presence.  
-  - Clustering
+  <img width="837" height="565" alt="image" src="https://github.com/user-attachments/assets/a766772e-78ff-486d-9bc0-1657106c9ee9" /></p>
+
+soil pH varies between healthy and infected plants, revealing its relationship with disease presence 
+  - **Clustering: Temperature, Humidity, Rainfall, and Soil pH**
 <p align="center">
-  
-grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters.
+  <img width="844" height="561" alt="image" src="https://github.com/user-attachments/assets/ef4c7675-31a8-461b-808d-a0c04e46dc30" /></p>
+
+grouped the data into three distinct profiles mainly influenced by humidity and rainfall, while temperature and soil pH remained consistent across clusters
 
 ## 5. Key Insights
 - for histogram
