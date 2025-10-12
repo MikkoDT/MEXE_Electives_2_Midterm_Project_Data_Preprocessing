@@ -1,21 +1,45 @@
 ## 1. Group Information
-- **Group Name:**  GG
-- **Members:**  Garcia, Ron Ivan & Gracela, Jharry
-- **Assigned Theme:** School
-- **Topic:** Students Performance in Exams
+- **Group Name:**
+
+  GG
+
+- **Members:**  
+
+  Garcia, Ron Ivan
+
+  Gracela, Jharry
+
+- **Assigned Theme:**
+
+  School
+
+- **Topic:** 
+
+  Students Performance in Exams
 
 ## 2. Project Overview
-- **Dataset Title:**  Students Performance in Exams
+- **Dataset Title:** 
+
+  Students Performance in Exams
+
 - **Source (URL or reference):**  
+
+  https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
+
 - **License/Attribution:**  
+
+  SP Scientist
+
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
-## 3. Preprocessing Summary
-- List preprocessing steps you applied.  
+  The core objective of scrutinizing the dataset: Students Performance in Exams is to identify the non-academic factors that may have an impact on students exam success. This data set aims to assess how socio-economic variables affects overall studentachievement.
 
+## 3. Preprocessing Summary
+- **Feature Engineering** - Creates composite scores and binary column to indicate if students passed all three subjects.
+- **Data Cleaning** - Handles missing values, numerical scores, and categorical features.
+- **Categorical Encoding** - Converts non-ordinal variables into numerical format. 
 ## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+  Visualization 1:
 
 ## 5. Key Insights
 - 3–5 main findings from your data.  
