@@ -153,11 +153,16 @@
 
   
 ## 5. Key Insights
-
-  
-    
-</dl>
-
+- Reading and writing scores are strongly correlated — students who perform well in reading tend to also perform well in writing.
+- Completion of test preparation courses is associated with modestly higher average scores, particularly in reading and writing.
+- Higher levels of parental education generally correspond with higher average student performance across all subjects. 
+- Gender differences exist for specific subjects (e.g., reading) but magnitude should be reported with sample statistics (median, IQR) and significance tests.
+- A non-negligible number of students fall below the *passed_all* threshold, indicating potential areas for targeted academic interventions.
+- 
 ## 6. How to Run
 - Open the notebook in Google Colab.  
-- Install dependencies from `requirements.txt`. 
+- Install dependencies from `requirements.txt`.
+- Place the file **`StudentPerformance.csv`** in the `data/` folder.  
+- If your file is somewhere else, update the file path in the notebook.
+- Go through the cells one by one to see the analysis and results.
+- You’ll find plots, score summaries, and insights right inside the notebook.
