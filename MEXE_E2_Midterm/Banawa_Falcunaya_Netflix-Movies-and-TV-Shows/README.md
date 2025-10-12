@@ -147,11 +147,16 @@ Genres like “Drama” and “Comedy” dominate both types, but “Documentari
 
 
 ## 5. Key Insights
-- ##**Rapid Growth in Recent Years** – The number of titles on Netflix increased significantly after 2015, showing a strong expansion in its content library.
-- ##**Movies Dominate the Platform** – Movies make up the majority of Netflix’s catalog, though TV shows have been steadily increasing in recent years.
-- ##**Typical Movie Length** – Most Netflix movies have durations between 90 to 120 minutes, aligning with standard feature-length formats.
-- ##**Global Content Variety** – The majority of titles come from the United States, but there’s a growing number of productions from India, the UK, and other countries, reflecting Netflix’s global strategy.
-- ##**Popular Genres** – Drama and Comedy are the most common genres, dominating both movies and TV shows, followed by Documentaries and Action titles. 
+- ## **Rapid Growth in Recent Years** –
+  The number of titles on Netflix increased significantly after 2015, showing a strong expansion in its content library.
+- ## **Movies Dominate the Platform** –
+  Movies make up the majority of Netflix’s catalog, though TV shows have been steadily increasing in recent years.
+- ## **Typical Movie Length** –
+  Most Netflix movies have durations between 90 to 120 minutes, aligning with standard feature-length formats.
+- ## **Global Content Variety** –
+  The majority of titles come from the United States, but there’s a growing number of productions from India, the UK, and other countries, reflecting Netflix’s global strategy.
+- ## **Popular Genres** –
+  Drama and Comedy are the most common genres, dominating both movies and TV shows, followed by Documentaries and Action titles. 
 
 
 
