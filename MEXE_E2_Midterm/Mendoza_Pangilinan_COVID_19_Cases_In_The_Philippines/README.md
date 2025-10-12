@@ -110,11 +110,8 @@
 ### 10. Province vs. Status (Group Heatmap)
 **Description:** Heatmap comparing province-level distributions of active, recovered, and death cases.  
 
-<img width="923" height="753" alt="image" src="https://github.com/user-attachments/assets/f6ee9ac4-81d4-412c-8f53-fab25dbee16f" />
+<img width="1190" height="2390" alt="image" src="https://github.com/user-attachments/assets/dff39436-7c25-4893-a913-336b6f4de1cf" />
 
-<img width="924" height="754" alt="image" src="https://github.com/user-attachments/assets/200d6aea-aeea-4452-87cd-8b5fe18ab36a" />
-
-<img width="922" height="290" alt="image" src="https://github.com/user-attachments/assets/677e6ba1-ba0c-4c1d-a31d-710b85db35a1" />
 
 
 
