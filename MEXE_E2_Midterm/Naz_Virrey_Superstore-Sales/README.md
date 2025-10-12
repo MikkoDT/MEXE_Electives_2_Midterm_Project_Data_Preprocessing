@@ -20,11 +20,13 @@
   
 - **Encoding** - Categorical variables such as Ship Mode and Segment were converted into numerical form using encoding techniques so they could be used in further statistical analysis or machine learning models.
 
-## 4. Visualizations
-- Total: **10**  
-- Short description + insight for each plot.  
+## 4. Visualizations 
 
 **1. Histogram: Distribution of Sales**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eaba7276-553d-42e5-bab5-49f9849622c0" />
+" height="30"></p>
 
 
 **Description:** Shows how frequently different sales amounts occur in the dataset.
