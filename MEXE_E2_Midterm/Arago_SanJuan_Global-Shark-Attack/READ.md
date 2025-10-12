@@ -29,7 +29,7 @@ To explore and visualize global shark attack data from the following century, id
 **🧹 Data Cleaning Steps Applied:**
 - Handled missing and inconsistent values.  
 - Removed duplicates and irrelevant columns.  
-- Standardized categorical values (e.g., country names, activity types).  
+- Standardized categorical values (e.g., country names).  
 
 
 ---
