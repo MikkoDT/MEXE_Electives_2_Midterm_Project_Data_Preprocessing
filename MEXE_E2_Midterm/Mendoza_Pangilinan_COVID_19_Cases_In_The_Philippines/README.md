@@ -19,9 +19,9 @@
 ## 3. Preprocessing Summary
   <p align="justify"> Data Cleaning - The dataset was checked for inconsistencies and unnecessary information. Duplicate entries and irrelevant records were removed to ensure that only valid COVID-19 case data were retained for analysis.
     
-   Feature Selection – Only the most relevant columns such as date, location, confirmed cases, deaths, and recoveries were kept. This reduction eliminated unrelated variables and simplified the dataset for clearer insights. 
+   Encoding Categorical Features – Only the most relevant columns such as date, location, confirmed cases, deaths, and recoveries were kept. This reduction eliminated unrelated variables and simplified the dataset for clearer insights. 
    
-   Handling Missing Data – Missing or incomplete values were addressed by either filling them with appropriate defaults  or removing rows with insufficient data. This ensured accuracy and consistency throughout the dataset.
+   Handling Missing Values – Missing or incomplete values were addressed by either filling them with appropriate defaults  or removing rows with insufficient data. This ensured accuracy and consistency throughout the dataset.
 </p>
 
 ## 4. Visualizations
@@ -29,7 +29,8 @@
 ### 1. Daily Trends: Cases, Recoveries, Deaths (Temporal Plot)
 **Description:** Displays the progression of daily cases, recoveries, and deaths over time.
 
-<img width="944" height="530" alt="image" src="https://github.com/user-attachments/assets/ef257f13-7e2e-4476-a487-1ada8780d4f2" />
+
+<img width="960" height="540" alt="newplot (1)" src="https://github.com/user-attachments/assets/be0894a4-fdab-40dd-9331-b3fab7ea7234" />
 
 
 **Insight:** Case numbers spiked sharply during outbreak peaks, with recoveries following at a slower pace. Deaths remained comparatively low, highlighting high survival rates.
@@ -39,7 +40,8 @@
 ### 2. Age Group Distribution (Histogram)
 **Description:** Shows how cases are distributed across age groups.  
 
-<img width="950" height="530" alt="image" src="https://github.com/user-attachments/assets/24ffbd3d-2bc5-4ebf-b726-d869060ed61c" />
+
+<img width="960" height="540" alt="newplot (2)" src="https://github.com/user-attachments/assets/31e882df-4d04-4abf-9315-b5abf2b1259f" />
 
 
 **Insight:** Most infections occurred among working-age adults, reflecting greater exposure risks compared to children or the elderly.
@@ -49,8 +51,8 @@
 ### 3. Top 10 Provinces by Cases (Horizontal Bar Plot)
 **Description:** Identifies provinces with the highest reported cases.
 
-<img width="950" height="530" alt="image" src="https://github.com/user-attachments/assets/a7941fc9-0a25-4354-ad70-61096d8cca85" />
 
+<img width="960" height="540" alt="newplot (3)" src="https://github.com/user-attachments/assets/ffc11457-ea47-4be6-8f2e-4aaa30cca419" />
 
 **Insight:** Highly urbanized and densely populated provinces had the most cases, linking infection spread to population concentration.
 
@@ -59,7 +61,7 @@
 ### 4. Age vs. Date Announced (Scatter Plot by Status)
 **Description:** Plots patient age against case announcement date, categorized by outcome (recovered, death, active).  
 
-<img width="1087" height="607" alt="image" src="https://github.com/user-attachments/assets/fedebb82-3995-42ef-a74c-172675b93593" />
+<img width="1097" height="617" alt="newplot (4)" src="https://github.com/user-attachments/assets/ca57befc-0052-46a9-a922-4adf4534b99e" />
 
 
 **Insight:** While younger patients made up most cases, severe outcomes (deaths) were concentrated among older age groups, consistent with global COVID-19 patterns.
@@ -69,7 +71,8 @@
 ### 5. Age by Outcome (Box Plot)
 **Description:** Compares age distribution for recovered, active, and deceased cases.  
 
-<img width="1526" height="607" alt="image" src="https://github.com/user-attachments/assets/8f1ac6df-9746-4309-8ac5-702f39000aa7" />
+
+<img width="1671" height="720" alt="newplot (5)" src="https://github.com/user-attachments/assets/e9927016-242f-48eb-8a02-4b6e6cb2a8eb" />
 
 
 **Insight:** Median age for deaths was much higher than for recoveries, reinforcing age as a key mortality risk factor.
@@ -79,7 +82,7 @@
 ### 6. Announcements Over Time (2D KDE Plot)
 **Description:** Heat-density plot of case announcements by date and age.  
 
-<img width="950" height="530" alt="image" src="https://github.com/user-attachments/assets/120088ca-fc64-48c0-a47e-63e44d6a5758" />
+<img width="960" height="540" alt="newplot (6)" src="https://github.com/user-attachments/assets/c7ffdf46-25dc-42b4-88a4-e18d84c81141" />
 
 
 **Insight:** Middle-aged adults were most represented during outbreak peaks, while reports among children and elderly were less dense.
@@ -89,8 +92,8 @@
 ### 7. Pair Plot of Numeric Features
 **Description:** Pairwise relationships among numeric variables (age, timing, outcomes).  
 
-<img width="3139" height="1225" alt="image" src="https://github.com/user-attachments/assets/7a3661c9-2f37-41c6-b049-b6d3c3489377" />
 
+<img width="1660" height="1536" alt="newplot (7)" src="https://github.com/user-attachments/assets/8389a75e-a4ee-40aa-a458-4dfc0116a347" />
 
 **Insight:** Clear patterns showed age linked to death probability, while timing variables revealed clustered outbreak waves.
 
@@ -99,7 +102,7 @@
 ### 8. Correlation Heatmap (Age, Recovery, Death)
 **Description:** Correlation matrix of age and outcomes.  
 
-<img width="866" height="530" alt="image" src="https://github.com/user-attachments/assets/6dc2836d-40f7-412e-961b-33011143c665" />
+<img width="960" height="540" alt="newplot (8)" src="https://github.com/user-attachments/assets/b0cae38b-8f55-4302-ad72-4754cec820c6" />
 
 
 **Insight:** Age showed strong positive correlation with death and negative correlation with recovery, validating age as a key epidemiological predictor.
@@ -109,7 +112,8 @@
 ### 9. Missingness Plot (Across Columns)
 **Description:** Visualizes missing vs. complete data across key variables.  
 
-<img width="790" height="540" alt="image" src="https://github.com/user-attachments/assets/b7054986-272a-491f-828e-39284b6b9e9c" />
+/><img width="960" height="617" alt="newplot (9)" src="https://github.com/user-attachments/assets/fe8e059d-70c0-4f39-9d52-f70beabbd143" />
+
 
 
 **Insight:** Certain fields recovery/death dates were often missing, requiring careful handling to avoid bias in results.
@@ -119,8 +123,8 @@
 ### 10. Province vs. Status (Group Heatmap)
 **Description:** Heatmap comparing province-level distributions of active, recovered, and death cases.  
 
-<img width="1190" height="2390" alt="image" src="https://github.com/user-attachments/assets/dff39436-7c25-4893-a913-336b6f4de1cf" />
 
+<img width="1200" height="2400" alt="newplot (10)" src="https://github.com/user-attachments/assets/f9fa0136-e97b-4ac5-a285-d93af57e5cdd" />
 
 
 
