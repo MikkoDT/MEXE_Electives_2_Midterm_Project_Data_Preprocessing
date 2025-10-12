@@ -222,7 +222,8 @@ Applied one-hot encoding to categorical variables such as Pathfinding Algorithm 
 
 - The number of static and dynamic obstacles directly influences the robot’s pathfinding success rate. As obstacle density increases, the complexity of the navigation environment also rises, which can reduce the likelihood of successful path completion.
 
-- The pathfinding algorithms MABC and ABC exhibit comparable overall performance. However, MABC generally achieves slightly higher Pathfinding Efficiency and Daily Success Rate, while maintaining noticeably lower computation time compared to ABC.
+- The pathfinding algorithms MABC (Modified Artificial Bee Colony) and ABC (Artificial Bee Colony)
+ exhibit comparable overall performance. However, MABC generally achieves slightly higher Pathfinding Efficiency and Daily Success Rate, while maintaining noticeably lower computation time compared to ABC.
 
 - 
 
