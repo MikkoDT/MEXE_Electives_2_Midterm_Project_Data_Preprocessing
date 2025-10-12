@@ -127,13 +127,21 @@ Apply One-Hot Encoding using OneHotEncoder from sklearn.preprocessing to represe
 <img width="859" height="534" alt="image" src="https://github.com/user-attachments/assets/3a9e53c7-516b-410d-8dde-87a98c914ea0" />
 
 
-**9. Line Plot** - Trend of Schools by Region (Ranked) Illustrates the ranked trend of school counts across regions, showing relative differences.
-
+**9. Line Plot** - Trend of Schools by Region (Ranked)
+- **Description:** Shows the ranked trend of school counts by region, highlighting differences in the number of schools across the country.
+- **Insight:**
+  - Region IV-A has the highest number of schools.
+  - Regions III, VI, and VII also show high school counts.
+  - Car and Caraga have the fewest schools, indicating lower school density.
 <img width="859" height="521" alt="image" src="https://github.com/user-attachments/assets/8c241f51-802f-4f0d-bc39-9d742e1f8ad3" />
 
 
-**10. Scatter Plot (PCA)** - Clustering of Schools by Sector Shows a 2D projection of encoded categorical variables using PCA to visualize clustering patterns by sector.
-
+**10. Scatter Plot (PCA)** - Clustering of Schools by Sector 
+- **Description:** Displays the clustering of schools by sector (Public, Private, SUCs/LUCs) using PCA to show patterns and separation among categories in a 2D space.
+- **Insight:**
+  - Each school sector forms a distinct cluster, showing clear separation.
+  - Public, private, and SUCs/LUCs schools have different attribute patterns.
+  - Minimal overlap indicates consistent classification among sectors.
 <img width="702" height="547" alt="image" src="https://github.com/user-attachments/assets/fbf647c9-0967-4a98-8674-60ec70936778" />
 
 
