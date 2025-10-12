@@ -74,9 +74,9 @@
  <p align="center">
   <img src="https://github.com/user-attachments/assets/9906376e-ad5b-4550-999c-1066e7537fe3"></p>
   
-- **Description:** Displays missing data count per column.
+- **Description:** Visualizes the amount of missing data across key columns to assess data completeness.
 
-- **Insight:** Only the Postal Code column has missing values, indicating minimal data cleaning required.
+- **Insight:** Only the Postal Code column initially had missing values, but these have already been filled during preprocessing, resulting to fully cleaned dataset.
 
 **7. Bar Plot: Total Sales by Category**
 
