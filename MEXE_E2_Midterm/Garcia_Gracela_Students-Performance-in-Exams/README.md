@@ -32,7 +32,7 @@
 
 - **Objective:** (1–2 sentences about what you want to show with this dataset)  
 
-  The core objective of scrutinizing the dataset: Students Performance in Exams is to identify the non-academic factors that may have an impact on students exam success. This data set aims to assess how socio-economic variables affects overall studentachievement.
+  This project aims to identify patterns in students’ exam results and see how factors like parental education or test preparation impact their performance
 
 ## 3. Preprocessing Summary
 - **Feature Engineering**
