@@ -67,7 +67,7 @@ Transformations done specifically to support visual insights.
   
  <img width="980" height="484" alt="Histogramplot" src="https://github.com/user-attachments/assets/f1a470ce-2916-4ff6-bd6c-73f676efe312" />
 
-   This histogram shows that the salary distribution is slightly right-skewed, indicating that while most average salaries cluster around  $90Kto $130K, there is a longer tail of high-paying jobs pushing the average up.
+   This histogram shows that the salary distribution is slightly right-skewed, indicating that while most average salaries cluster around  $80Kto $120K, there is a longer tail of high-paying jobs pushing the average up.
 
 ---
 
