@@ -145,11 +145,11 @@ This bar chart identifies the top job markets. California (CA) and Texas (TX) le
 ---
 
 ## 5. Key Insights
-1. Data-related and AI-focused roles offer the highest salaries.  
-2. Python, SQL, and AWS are the most in-demand skills.  
-3. Experience level strongly influences salary growth.  
-4. Tech hubs (e.g., California, New York, Texas) dominate job availability.  
-5. Skill-based clustering reveals clear specialization trends across engineering fields.  
+1. Data Engineer salaries cluster around $80K–$120K, with an overall average of about $100K.
+2. High-paying roles consistently require skills like Python, SQL, AWS, and Spark.
+3. Larger or well-established companies offer higher salaries, especially in IT, finance, and consulting sectors.
+4. Higher company ratings generally align with higher salary ranges, indicating stronger employer quality.
+5. Clustering shows clear job segments, separating senior high-salary roles, mid-level positions, and entry-level listings.
 
 ---
 
