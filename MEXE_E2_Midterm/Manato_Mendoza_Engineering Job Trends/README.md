@@ -22,6 +22,7 @@ To analyze job trends, salary patterns, career progression patterns, and regiona
 
 ## 3. Preprocessing Summary
 **Data Cleaning**
+
 These steps ensure the dataset is free from errors, inconsistencies, and unusable formats.
 - Removed placeholder values (“-1”) and converted them to NaN.
 - Cleaned the Salary Estimate column by removing symbols and text labels.
@@ -30,6 +31,7 @@ These steps ensure the dataset is free from errors, inconsistencies, and unusabl
 - Verified company-related fields (Size, Revenue, Founded) for consistency.
 
 **Data Transformation**
+
 These steps convert raw data into structured, meaningful features.
 - Created new numeric salary features: min_salary, max_salary, and avg_salary.
 - Converted text columns to lowercase for uniformity.
@@ -37,17 +39,20 @@ These steps convert raw data into structured, meaningful features.
 - Ensured proper data types for numeric and categorical columns.
 
 **Handling Missing Values**
+
 These steps ensure that missing information does not corrupt the analysis.
 - Identified all missing values (including those hidden as “-1”).
 - Replaced missing categorical values with NaN.
 - Prepared the dataset for future imputation or removal strategies.
 
-**Feature Engineering (Light)**
+**Feature Engineering**
+
 We created new meaningful information from existing columns.
 - Generated the average salary, which becomes the target variable for linear regression.
 - Prepared job descriptions for potential keyword extraction (skills frequency visualization).
 
 **Visualization Preparation**
+
 Transformations done specifically to support visual insights.
 - Cleaned and formatted salary data for histograms and boxplots.
 - Organized text data for keyword bar charts (e.g., Python, SQL, AWS counts).
