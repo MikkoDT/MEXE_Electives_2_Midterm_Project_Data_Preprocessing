@@ -22,21 +22,37 @@ To analyze job trends, salary patterns, career progression patterns, and regiona
 
 ## 3. Preprocessing Summary
 **Data Cleaning**
-- Removed duplicates and standardized column names.  
-- Handled missing values using median (numeric) and most frequent (categorical) imputation.  
-- Cleaned salary data and extracted numeric values from text.  
-- Converted text data to lowercase for uniformity.  
+These steps ensure the dataset is free from errors, inconsistencies, and unusable formats.
+- Removed placeholder values (“-1”) and converted them to NaN.
+- Cleaned the Salary Estimate column by removing symbols and text labels.
+- Extracted min, max, and average salary from salary strings.
+- Standardized text fields (e.g., removing line breaks, fixing spacing).
+- Verified company-related fields (Size, Revenue, Founded) for consistency.
 
 **Data Transformation**
-- Created a new `salary_median` feature using `salary_min` and `salary_max`.  
-- Parsed and converted experience text into numeric values.  
-- Encoded categorical variables for analysis.  
-- Ensured correct data types for numeric and categorical fields.  
+These steps convert raw data into structured, meaningful features.
+- Created new numeric salary features: min_salary, max_salary, and avg_salary.
+- Converted text columns to lowercase for uniformity.
+- Converted categorical fields (Industry, Sector, Ownership Type, Easy Apply) into numeric encodings.
+- Ensured proper data types for numeric and categorical columns.
 
-**Data Visualization Preparation**
-- Aggregated average salary per job title and location.  
-- Filtered top skills and regions for clearer visualizations.  
-- Exported processed data (`processed_jobs.csv`) for visualization.  
+**Handling Missing Values**
+These steps ensure that missing information does not corrupt the analysis.
+- Identified all missing values (including those hidden as “-1”).
+- Replaced missing categorical values with NaN.
+- Prepared the dataset for future imputation or removal strategies.
+
+**Feature Engineering (Light)**
+We created new meaningful information from existing columns.
+- Generated the average salary, which becomes the target variable for linear regression.
+- Prepared job descriptions for potential keyword extraction (skills frequency visualization).
+
+**Visualization Preparation**
+Transformations done specifically to support visual insights.
+- Cleaned and formatted salary data for histograms and boxplots.
+- Organized text data for keyword bar charts (e.g., Python, SQL, AWS counts).
+- Structured numeric fields (Rating, Salary) for scatter plots and correlations.
+
 
 ---
 
