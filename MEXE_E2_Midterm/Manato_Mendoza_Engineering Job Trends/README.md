@@ -14,7 +14,7 @@
 ## 2. Project Overview
 **Dataset Title:** DataEngineer  
 **Source:** [Kaggle – Data Engineer Jobs](https://www.kaggle.com/datasets/andrewmvd/data-engineer-jobs) 
-**License/Attribution:** CC BY-SA 4.0 
+**License/Attribution:** N/A
 
 **Objective:**  
 To analyze job trends, salary patterns, career progression patterns, and regional differences in demand in the U.S. Data Engineering industry using data preprocessing and visualization techniques.
@@ -154,7 +154,7 @@ This bar chart identifies the top job markets. California (CA) and Texas (TX) le
 ---
 
 ## 6. How to Run
-<p>1. Download the file located at the "notebooks" folder then open the notebook in Google Colab</p>
+<p>1. Download the file located at the "Notebook" folder then open the notebook in Google Colab</p>
 <p>2. Install dependencies from requirements.txt.</p>
 <p>3. Run All cells</p>
-<p>4. Upload Data Set named 'dice_com-job_us_sample.csv' found in the data folder</p>
+<p>4. Upload Data Set named 'DataEngineer.csv' found in the data folder</p>
