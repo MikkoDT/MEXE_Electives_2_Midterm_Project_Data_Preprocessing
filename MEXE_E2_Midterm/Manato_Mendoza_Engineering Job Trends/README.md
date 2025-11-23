@@ -76,6 +76,7 @@ Transformations done specifically to support visual insights.
    <img width="701" height="479" alt="KDEplot" src="https://github.com/user-attachments/assets/5b0c5f20-71b2-4ae8-bd13-657425dfe46e" />
 
    The KDE plot highlights that the vast majority of Data Engineer job postings originate from companies with high ratings, primarily concentrated between 3.5 and 4.5 stars.
+   
 ---
 
 ### 3. **Violin Plot –  Salary Spread by Job Seniority** 
